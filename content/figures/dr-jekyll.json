@@ -71,5 +71,6 @@
   "relatedFigureIds": [],
   "relatedStoryIds": [],
   "articleIds": [],
-  "sourceIds": ["stevenson-jekyll-hyde"]
+  "sourceIds": ["stevenson-jekyll-hyde"],
+  "imageId": "figure-dr-jekyll"
 }
