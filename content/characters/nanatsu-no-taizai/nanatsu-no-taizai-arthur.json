@@ -1,0 +1,77 @@
+{
+  "id": "nanatsu-no-taizai-arthur",
+  "slug": "nanatsu-no-taizai-arthur",
+  "name": "アーサー・ペンドラゴン",
+  "reading": "あーさー・ぺんどらごん",
+  "alternativeNames": [],
+  "workId": "nanatsu-no-taizai",
+  "description": {
+    "text": "新興国キャメロットの若き王。突如現れた大岩に刺さっていた剣「エクスカリバー」を引き抜いて王座についた16歳の少年で、〈七つの大罪〉を英雄として尊敬している。",
+    "claimIds": ["nnt-ar-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "arthur",
+      "label": "岩から抜いた剣",
+      "inWork": {
+        "text": "アーサーは、キャメロットに突如出現した大岩に刺さっていた、自分よりも大きな剣「エクスカリバー」を引き抜いたことで王座についた。",
+        "claimIds": ["nnt-ar-work"]
+      },
+      "inMyth": {
+        "text": "マロリーによれば、教会の庭の石と鉄床に刺さった剣には「この剣を抜く者こそ、生まれながらのイングランドの正しき王」と記されており、アーサーがそれを抜いた。",
+        "claimIds": ["nnt-ar-myth-sword"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "merlin",
+      "label": "マーリンとの絆",
+      "inWork": {
+        "text": "〈七つの大罪〉のマーリンはアーサー王の側近として仕え、アーサーからは「友であり、師でもある」と信頼されている。",
+        "claimIds": ["nnt-ar-work-merlin"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝説では、石から抜いた剣と、湖の乙女から授かったエクスカリバーは別の剣として語られる。本作では、岩に刺さった剣そのものがエクスカリバーとされている。",
+      "claimIds": ["nnt-ar-myth-sword", "nnt-ar-work", "nnt-ar-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nnt-ar-work",
+      "text": "アーサー＝ペンドラゴンは、新興国キャメロットにおいて、突如出現した大岩に刺さっていた自分よりも大きな剣「エクスカリバー」を引き抜いたことから王座に就いた新王。16歳。〈七つの大罪〉を英雄視して尊敬しており、強大な魔力を持つが、その性質を知らず扱えずにいる。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "nnt-ar-work-merlin",
+      "text": "〈暴食の罪〉マーリンは、キャメロットに身を寄せてアーサー王の側近として傍に控えており、アーサーからは「友であり、師でもある」として信頼されている。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "nnt-ar-myth-sword",
+      "text": "教会の庭の石と鉄床に刺さった剣には「この剣を石と鉄床から抜く者こそ、生まれながらのイングランドの正しき王」と金文字で記されており、アーサーがそれを抜いた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第5章"
+    },
+    {
+      "id": "nnt-ar-cmp-1",
+      "text": "伝説では、石から抜いた剣と、湖の乙女から授かったエクスカリバーは別の剣として語られる。本作では、岩に刺さった剣そのものがエクスカリバーとされている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-nanatsu-no-taizai", "malory-morte-darthur"],
+  "articleIds": []
+}

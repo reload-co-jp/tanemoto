@@ -1,0 +1,89 @@
+{
+  "id": "clash-of-the-titans-medusa",
+  "slug": "clash-of-the-titans-medusa",
+  "name": "メデューサ",
+  "reading": "めでゅーさ",
+  "alternativeNames": [],
+  "workId": "clash-of-the-titans",
+  "description": {
+    "text": "冥界に棲むゴルゴン。その首が、海の怪物クラーケンを倒す武器になると明かされ、ペルセウスたちはその神殿に乗り込む。",
+    "claimIds": ["cot10-me-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "medusa",
+      "label": "盾に映して首を斬る",
+      "inWork": {
+        "text": "メデューサはペルセウス以外の仲間を皆殺しにするが、ペルセウスは盾の裏側に映る姿を見ながら近づき、首を斬り落とす。",
+        "claimIds": ["cot10-me-work"]
+      },
+      "inMyth": {
+        "text": "アポロドロスによれば、ペルセウスは眠っているゴルゴンたちのそばに立ち、アテナに手を導かれながら、青銅の盾に映る姿を見てメドゥーサの首を切った。",
+        "claimIds": ["cot10-me-myth-shield"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "medusa",
+      "label": "石に変える首",
+      "inWork": {
+        "text": "ペルセウスはアルゴスに戻り、メデューサの首をクラーケンに向けて石に変え、崩れ落ちさせる。",
+        "claimIds": ["cot10-me-work-kraken"]
+      },
+      "inMyth": {
+        "text": "ゴルゴンたちは、見た者を石に変えた。",
+        "claimIds": ["cot10-me-myth-stone"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話では、ペルセウスはゴルゴンたちが眠っているあいだに首を斬る。本作では、メデューサは仲間を次々に石にする強敵として描かれ、盾に映す戦法が激しい戦いの中で使われる。",
+      "claimIds": ["cot10-me-myth-shield", "cot10-me-work", "cot10-me-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "cot10-me-work",
+      "text": "ストュクスの魔女たちは、クラーケンを倒す武器として、冥界に棲むゴルゴンのメデューサの首を明かす。ペルセウスと仲間たちはメデューサの神殿に入るが、メデューサはペルセウス以外の全員を殺す。ペルセウスは盾の裏側の反射を使って姿を見ながら、ついに首を斬り落とす。",
+      "classification": "creative",
+      "sourceIds": ["work-clash-of-the-titans"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Clash of the Titans (2010 film)」の記述で確認。"
+    },
+    {
+      "id": "cot10-me-work-kraken",
+      "text": "冥王ハデスがクラーケンを解き放ち、アンドロメダが生贄にされようとするとき、ペガサスに乗って駆けつけたペルセウスはメデューサの首をクラーケンに向け、クラーケンは石になって崩れ落ちる。",
+      "classification": "creative",
+      "sourceIds": ["work-clash-of-the-titans"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Clash of the Titans (2010 film)」の記述で確認。"
+    },
+    {
+      "id": "cot10-me-myth-shield",
+      "text": "ペルセウスは眠っているゴルゴンたちのそばに立ち、アテナに手を導かれながら、青銅の盾に映るゴルゴンの姿を見て、メドゥーサの首を切った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "cot10-me-myth-stone",
+      "text": "ゴルゴンたちは、見た者を石に変えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "cot10-me-cmp-1",
+      "text": "神話では、ペルセウスはゴルゴンたちが眠っているあいだに首を斬る。本作では、メデューサは仲間を次々に石にする強敵として描かれ、盾に映す戦法が激しい戦いの中で使われる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-clash-of-the-titans", "apollodorus-library"],
+  "articleIds": []
+}

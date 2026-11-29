@@ -1,0 +1,81 @@
+{
+  "id": "valkyrie-profile-loki",
+  "slug": "valkyrie-profile-loki",
+  "name": "ロキ",
+  "reading": "ろき",
+  "alternativeNames": [],
+  "workId": "valkyrie-profile",
+  "description": {
+    "text": "アース神族の一員で、ひそかにオーディンを倒して王となる野望を進める神。秘宝ドラゴンオーブを奪い、ヴァン神族の王スルトとオーディンを討って、神界を滅ぼしていく。",
+    "claimIds": ["vp-lk-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "personality",
+      "figureId": "loki",
+      "label": "神々を欺く者",
+      "inWork": {
+        "text": "ロキは人間ルシオを手助けするふりをして操り、オーディンの秘宝ドラゴンオーブを奪わせ、その罪をルシオに着せる。",
+        "claimIds": ["vp-lk-work"]
+      },
+      "inMyth": {
+        "text": "『散文エッダ』によれば、ロキは狡知にすぐれ、神々を大きな窮地に陥れては悪知恵で救い出した。",
+        "claimIds": ["vp-lk-myth-cunning"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "loki",
+      "label": "神々の滅び",
+      "inWork": {
+        "text": "ロキはヴァン神族の王スルトをだまし討ちにし、オーディンをも討ち取って、ヴァルハラもヨツンヘイムも破壊しつくしてしまう。",
+        "claimIds": ["vp-lk-work"]
+      },
+      "inMyth": {
+        "text": "『散文エッダ』によれば、ロキはヤドリギを盲目のヘズに渡して投げさせ、バルドルを死なせた。",
+        "claimIds": ["vp-lk-myth-baldr"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のロキは、バルドルの死を招き、ラグナロクで神々の敵となる。本作では、ロキ自身がオーディンとスルトを討って神界を滅ぼす、ラグナロクの張本人として描かれている。",
+      "claimIds": ["vp-lk-myth-baldr", "vp-lk-work", "vp-lk-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "vp-lk-work",
+      "text": "アース神族の一員であるロキは、ひそかにオーディンを倒して王となる野望を進めていた。ロキはルシオを手助けするという口実で操り、オーディンが持つ秘宝ドラゴンオーブを奪取して、その容疑をルシオになすりつける。さらにヴァン神族の王スルトをだまし討ちにし、オーディンをも討ち取り、ヴァルハラもヨツンヘイムも破壊しつくしてしまう。",
+      "classification": "creative",
+      "sourceIds": ["work-valkyrie-profile"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ヴァルキリープロファイル」の記述で確認。"
+    },
+    {
+      "id": "vp-lk-myth-cunning",
+      "text": "ロキは狡知にすぐれ、神々を大きな窮地に陥れては悪知恵で救い出した。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 33章"
+    },
+    {
+      "id": "vp-lk-myth-baldr",
+      "text": "ロキはヤドリギを取ってきて盲目のヘズに渡し、狙いを教えて投げさせた。ヤドリギはバルドルを貫いた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 49章"
+    },
+    {
+      "id": "vp-lk-cmp-1",
+      "text": "神話のロキは、バルドルの死を招き、ラグナロクで神々の敵となる。本作では、ロキ自身がオーディンとスルトを討って神界を滅ぼす、ラグナロクの張本人として描かれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-valkyrie-profile", "snorri-edda"],
+  "articleIds": []
+}

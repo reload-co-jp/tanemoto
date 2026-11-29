@@ -1,0 +1,60 @@
+{
+  "id": "wonder-woman-hippolyta",
+  "slug": "wonder-woman-hippolyta",
+  "name": "ヒッポリタ",
+  "reading": "ひっぽりた",
+  "alternativeNames": ["ヒッポリュテ"],
+  "workId": "wonder-woman",
+  "description": {
+    "text": "隠された島セミッシラに暮らすアマゾン族の女王で、主人公ダイアナの母。幼いダイアナに、軍神アレスが人間をねたんで滅ぼそうとした物語を語り聞かせる。",
+    "claimIds": ["ww17-hi-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "title",
+      "figureId": "hippolyta",
+      "label": "アマゾンの女王",
+      "inWork": {
+        "text": "ヒッポリタは、オリュンポスの神々が人類を守るために生み出した女戦士の一族アマゾンの女王で、セミッシラの島を治める。",
+        "claimIds": ["ww17-hi-work"]
+      },
+      "inMyth": {
+        "text": "アポロドロスによれば、アマゾンはテルモドン川のほとりに住む戦にすぐれた一族で、女王ヒッポリュテは、ほかの誰よりも優れているしるしとして軍神アレスの帯を持っていた。",
+        "claimIds": ["ww17-hi-myth-belt"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のヒッポリュテは、アレスから授かった帯をもつ女王で、ヘラクレスの功業の相手として登場する。本作のヒッポリタは、そのアレスを宿敵とする一族の女王として描かれている。",
+      "claimIds": ["ww17-hi-myth-belt", "ww17-hi-work", "ww17-hi-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ww17-hi-work",
+      "text": "ヒッポリタはセミッシラのアマゾンの女王で、ダイアナの母。アマゾンは、人類を守るためにオリュンポスの神々が創った女戦士の一族で、隠された島セミッシラに暮らす。ヒッポリタは幼いダイアナに、アレスが人間をねたんで滅ぼそうとし、それを止めようとした神々をゼウス以外すべて殺したという物語を語る。",
+      "classification": "creative",
+      "sourceIds": ["work-wonder-woman"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Wonder Woman (2017 film)」の記述で確認。"
+    },
+    {
+      "id": "ww17-hi-myth-belt",
+      "text": "アポロドロスによれば、ヘラクレスの第九の功業はアマゾンの女王ヒッポリュテの帯を持ち帰ることだった。アマゾンはテルモドン川のほとりに住む戦にすぐれた一族で、投げ槍の妨げにならないよう右の乳房を切り取っていた。ヒッポリュテはほかの誰よりも優れているしるしとしてアレスの帯を持ち、エウリュステウスの娘アドメテがそれを欲しがった。ヒッポリュテはテミスキュラの港を訪れたヘラクレスに帯を与えると約束したが、ヘラがアマゾンに化けて「よそ者が女王をさらおうとしている」と言いふらし、アマゾンたちは武装して馬で船に押し寄せた。裏切りを疑ったヘラクレスはヒッポリュテを殺して帯を奪った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.5.9"
+    },
+    {
+      "id": "ww17-hi-cmp-1",
+      "text": "神話のヒッポリュテは、アレスから授かった帯をもつ女王で、ヘラクレスの功業の相手として登場する。本作のヒッポリタは、そのアレスを宿敵とする一族の女王として描かれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-wonder-woman", "apollodorus-library"],
+  "articleIds": []
+}

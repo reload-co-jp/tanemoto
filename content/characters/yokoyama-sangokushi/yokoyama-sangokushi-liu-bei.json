@@ -1,0 +1,86 @@
+{
+  "id": "yokoyama-sangokushi-liu-bei",
+  "slug": "yokoyama-sangokushi-liu-bei",
+  "name": "劉備",
+  "reading": "りゅうび",
+  "alternativeNames": ["玄徳"],
+  "workId": "yokoyama-sangokushi",
+  "description": {
+    "text": "物語前半の主人公で、蜀の初代皇帝。字は玄徳。母と筵や草履を売って暮らしていた心やさしい青年で、漢王朝の一族の血を引くと知り、関羽・張飛と義兄弟の契りを結んで漢王朝の復興をめざす。",
+    "claimIds": ["yks-lb-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "liu-bei",
+      "label": "桃園の誓い",
+      "inWork": {
+        "text": "劉備は、豪傑の関羽・張飛と義兄弟の契りを結び、漢王朝の復興を目標に立ち上がる。",
+        "claimIds": ["yks-lb-work"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』では、劉備・関羽・張飛は桃園で天地をまつり、同年同月同日に死ぬことを願って義兄弟となった。",
+        "claimIds": ["yks-lb-myth-oath"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "liu-bei",
+      "label": "三顧の礼",
+      "inWork": {
+        "text": "40代後半で、軍略家の諸葛亮を三顧の礼で迎えたことをきっかけに、隆中策を軸に進むべき道を定める。",
+        "claimIds": ["yks-lb-work"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』では、劉備は諸葛亮の草庵を二度訪ねて会えず、三度目には昼寝から目覚めるまで階段の下で待ち続けた。",
+        "claimIds": ["yks-lb-myth-visit"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "本作の劉備は、『三国志演義』と同じく、桃園の誓いや三顧の礼を経て大成していく仁義の人として描かれ、ライバルの曹操と対照的な人物になっている。",
+      "claimIds": [
+        "yks-lb-myth-oath",
+        "yks-lb-myth-visit",
+        "yks-lb-work",
+        "yks-lb-cmp-1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yks-lb-work",
+      "text": "劉備は物語前半の主人公で、蜀の初代皇帝。字は玄徳。幽州涿郡涿県の楼桑村で母と筵や草履を売って暮らす心優しい青年だったが、母から漢王朝の一族に繋がる出生の秘密を聞き、義兄弟の契りを結んだ関羽・張飛とともに漢王朝復興をめざして立ち上がる。世渡りが不得意で長く雌伏したのち、40代後半で諸葛亮を得た三顧の礼を機に、隆中策を軸に進む道を定める。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「三国志 (横山光輝の漫画)」の記述で確認。"
+    },
+    {
+      "id": "yks-lb-myth-oath",
+      "text": "劉備・関羽・張飛は張飛の屋敷の裏の桃園で天地をまつり、「同年同月同日に生まれることは求めないが、同年同月同日に死ぬことを願う」と誓って義兄弟となった。劉備が長兄、関羽が次兄、張飛が末弟となった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "yks-lb-myth-visit",
+      "text": "劉備は隆中の諸葛亮の草庵を二度訪ねて会えず、三度目に行くと諸葛亮は昼寝の最中で、劉備は目覚めるまで階段の下に立って待ち続けた。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第37–38回"
+    },
+    {
+      "id": "yks-lb-cmp-1",
+      "text": "本作の劉備は、『三国志演義』と同じく、桃園の誓いや三顧の礼を経て大成していく仁義の人として描かれ、ライバルの曹操と対照的な人物になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yokoyama-sangokushi", "sanguo-yanyi"],
+  "articleIds": []
+}

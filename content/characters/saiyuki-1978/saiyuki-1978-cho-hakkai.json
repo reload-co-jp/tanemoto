@@ -1,0 +1,81 @@
+{
+  "id": "saiyuki-1978-cho-hakkai",
+  "slug": "saiyuki-1978-cho-hakkai",
+  "name": "猪八戒",
+  "reading": "ちょはっかい",
+  "alternativeNames": ["八戒"],
+  "workId": "saiyuki-1978",
+  "description": {
+    "text": "三蔵法師の弟子のひとりで、天蓬元帥の位にあった豚の妖怪。西田敏行が演じ、大食いで女性にめっぽう弱いが愛嬌のあるキャラクターとして人気を集めた。",
+    "claimIds": ["sy78-hk-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "personality",
+      "figureId": "zhu-bajie",
+      "label": "大食いで女好き",
+      "inWork": {
+        "text": "八戒は、大食いで女性にめっぽう弱いが愛嬌のある人物として描かれ、悟空や悟浄との軽妙な掛け合いが見どころになっている。",
+        "claimIds": ["sy78-hk-work"]
+      },
+      "inMyth": {
+        "text": "如来は旅の終わりに、八戒は道中も頑心があって色情がまだ消えていないが、荷を担いだ功があるとして浄壇使者に任じた。理由として、口が達者で体はものぐさ、食欲が大きいことを挙げた。",
+        "claimIds": ["sy78-hk-myth-end"]
+      }
+    },
+    {
+      "aspect": "title",
+      "figureId": "zhu-bajie",
+      "label": "天蓬元帥",
+      "inWork": {
+        "text": "本作の八戒は「天蓬元帥猪八戒」として、三蔵一行に加わる。",
+        "claimIds": ["sy78-hk-work"]
+      },
+      "inMyth": {
+        "text": "猪八戒はもとは天河の天蓬元帥で、酒に酔って嫦娥に戯れたため玉帝に二千回打たれて下界に落とされた。奪舎投胎しようとして道を誤り、母豚の胎に入ってこの姿になった。",
+        "claimIds": ["sy78-hk-myth-origin"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作でも八戒は食欲と色欲が抜けない人物として描かれ、最後には如来にその点を指摘される。本作は、その性格を演者の個性に合わせた愛嬌のあるキャラクターとして強調している。",
+      "claimIds": ["sy78-hk-myth-end", "sy78-hk-work", "sy78-hk-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "sy78-hk-work",
+      "text": "本作は、三蔵法師、捲簾大将沙悟浄、天蓬元帥猪八戒との出会いを経て、天竺への取経の旅を描く。演者の個性に合わせたキャラクター設定がなされ、八戒は大食いで女性にめっぽう弱いが愛嬌のある人物として描かれた。八戒は西田敏行が演じた。",
+      "classification": "creative",
+      "sourceIds": ["work-saiyuki-1978"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「西遊記 (1978年のテレビドラマ)」の記述で確認。"
+    },
+    {
+      "id": "sy78-hk-myth-end",
+      "text": "如来は旅の終わりに、八戒は道中も頑心があって色情がまだ消えていないが、荷を担いだ功があるとして浄壇使者に任じた。理由として、口が達者で体はものぐさ、食欲が大きいことを挙げた。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第100回"
+    },
+    {
+      "id": "sy78-hk-myth-origin",
+      "text": "猪八戒はもとは天河の天蓬元帥で、酒に酔って嫦娥に戯れたため玉帝に二千回打たれて下界に落とされた。奪舎投胎しようとして道を誤り、母豚の胎に入ってこの姿になった。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第8回"
+    },
+    {
+      "id": "sy78-hk-cmp-1",
+      "text": "原作でも八戒は食欲と色欲が抜けない人物として描かれ、最後には如来にその点を指摘される。本作は、その性格を演者の個性に合わせた愛嬌のあるキャラクターとして強調している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-saiyuki-1978", "xiyouji"],
+  "articleIds": []
+}

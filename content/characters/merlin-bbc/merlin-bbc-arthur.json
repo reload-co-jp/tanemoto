@@ -1,0 +1,60 @@
+{
+  "id": "merlin-bbc-arthur",
+  "slug": "merlin-bbc-arthur",
+  "name": "アーサー・ペンドラゴン",
+  "reading": "あーさー・ぺんどらごん",
+  "alternativeNames": [],
+  "workId": "merlin-bbc",
+  "description": {
+    "text": "キャメロットの王子で、のちに王となる。騎士たちを率いる指揮官。初めはマーリンと反目するが、命を救われたことをきっかけにマーリンを従者とし、やがて互いに信頼しあうようになる。",
+    "claimIds": ["mlbbc-ar-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "arthur",
+      "label": "ユーサーの子",
+      "inWork": {
+        "text": "アーサーはキャメロットの王ユーサーの息子。父の厳しい命令を執行する立場にあるが、ずっと思いやりのある人物で、ときに父に逆らって無実の者をかばう。",
+        "claimIds": ["mlbbc-ar-work"]
+      },
+      "inMyth": {
+        "text": "マロリーによれば、アーサーはユーサー・ペンドラゴン王とイグレインの子として生まれ、マーリンの手で騎士エクターに預けられて育てられた。",
+        "claimIds": ["mlbbc-ar-myth-birth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝説のアーサーは、マーリンの手で幼いうちに父のもとから離されて育つ。本作のアーサーは、父ユーサーのもとで王子として育ち、魔法を憎む父の宮廷で、正体を隠したマーリンに支えられる。",
+      "claimIds": ["mlbbc-ar-myth-birth", "mlbbc-ar-work", "mlbbc-ar-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "mlbbc-ar-work",
+      "text": "アーサー・ペンドラゴンはキャメロットの王子で、のちに王となり、王国の騎士たちを指揮する。父の厳しい命令を執行する立場にありながら、父よりずっと思いやりのある人物として描かれ、無実の者をかばってときに父に逆らう。マーリンとは最初反目するが、命を救われたことでマーリンを従者とし、多くの冒険を経て互いに信頼しあうようになる。",
+      "classification": "creative",
+      "sourceIds": ["work-merlin-bbc"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Merlin (2008 TV series)」の記述で確認。"
+    },
+    {
+      "id": "mlbbc-ar-myth-birth",
+      "text": "アーサーはユーサー・ペンドラゴン王とイグレインの子として生まれ、マーリンの手で騎士エクターに預けられ、エクターの妻に育てられた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第2〜3章"
+    },
+    {
+      "id": "mlbbc-ar-cmp-1",
+      "text": "伝説のアーサーは、マーリンの手で幼いうちに父のもとから離されて育つ。本作のアーサーは、父ユーサーのもとで王子として育ち、魔法を憎む父の宮廷で、正体を隠したマーリンに支えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-merlin-bbc", "malory-morte-darthur"],
+  "articleIds": []
+}

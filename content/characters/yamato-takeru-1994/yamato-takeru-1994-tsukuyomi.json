@@ -1,0 +1,81 @@
+{
+  "id": "yamato-takeru-1994-tsukuyomi",
+  "slug": "yamato-takeru-1994-tsukuyomi",
+  "name": "ツクヨミ",
+  "reading": "つくよみ",
+  "alternativeNames": [],
+  "workId": "yamato-takeru-1994",
+  "description": {
+    "text": "月に宮殿を築いて世界の覇権をねらう邪神。アマノムラクモノツルギを取り戻して完全に復活し、地上を皆既日食と天変地異で覆う。追いつめられるとヤマタノオロチに変身する。",
+    "claimIds": ["ym94-tk-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "setting",
+      "figureId": "tsukuyomi",
+      "label": "月の神",
+      "inWork": {
+        "text": "ツクヨミは月面に激突した氷塊から復活し、月に宮殿を築いて世界の覇権をねらう。",
+        "claimIds": ["ym94-tk-work"]
+      },
+      "inMyth": {
+        "text": "『古事記』では、イザナギが禊で右の目を洗うと月読命が生まれ、夜の食国を治めるよう命じられた。",
+        "claimIds": ["ym94-tk-myth-birth"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "tsukuyomi",
+      "label": "日の神との対立",
+      "inWork": {
+        "text": "ツクヨミの復活で地上は皆既日食に見舞われ、アマテラスの化身であるオトタチバナがオウスとともにツクヨミと戦う。",
+        "claimIds": ["ym94-tk-work"]
+      },
+      "inMyth": {
+        "text": "『日本書紀』の一書では、月夜見尊が保食神を斬り殺したため、怒った天照大神は二度と会わないと言い、日と月は一日一夜を隔てて住むようになった。",
+        "claimIds": ["ym94-tk-myth-split"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話の月読命は、日の神アマテラスと仲たがいして昼と夜を分けるに至った神で、邪神ではない。本作は、その日と月の対立を、太陽を覆う日食と、アマテラスの化身との戦いとして描き直している。",
+      "claimIds": ["ym94-tk-myth-split", "ym94-tk-work", "ym94-tk-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ym94-tk-work",
+      "text": "月面に激突した氷塊より復活したツクヨミは、ツキノワからアマノムラクモノツルギを取り戻して完全復活し、地上は皆既日食による天変地異に見舞われる。月に宮殿を築き世界の覇権を狙うツクヨミに、アマノシラトリに乗って現れたオウスと、アマテラスの化身であるオトタチバナが応戦する。ツクヨミは追いつめられるとヤマタノオロチに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-yamato-takeru-1994"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ヤマトタケル (映画)」の記述で確認。"
+    },
+    {
+      "id": "ym94-tk-myth-birth",
+      "text": "イザナギが禊で右の目を洗うと月読命が生まれ、夜の食国を治めるよう命じられた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（三貴子の分治）"
+    },
+    {
+      "id": "ym94-tk-myth-split",
+      "text": "月夜見尊は口から出した食べ物でもてなした保食神を斬り殺し、怒った天照大神は二度と会わないと言って、日と月は一日一夜を隔てて住むようになった。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』神代上 第五段 一書第十一"
+    },
+    {
+      "id": "ym94-tk-cmp-1",
+      "text": "神話の月読命は、日の神アマテラスと仲たがいして昼と夜を分けるに至った神で、邪神ではない。本作は、その日と月の対立を、太陽を覆う日食と、アマテラスの化身との戦いとして描き直している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yamato-takeru-1994", "kojiki", "nihon-shoki"],
+  "articleIds": []
+}

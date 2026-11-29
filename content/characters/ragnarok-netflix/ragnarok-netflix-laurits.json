@@ -1,0 +1,60 @@
+{
+  "id": "ragnarok-netflix-laurits",
+  "slug": "ragnarok-netflix-laurits",
+  "name": "ラウリッツ・セイエル",
+  "reading": "らうりっつ・せいえる",
+  "alternativeNames": ["ロキ"],
+  "workId": "ragnarok-netflix",
+  "description": {
+    "text": "主人公マグネの異父弟で、巨人族の一家ユトゥル家の長ヴィダルの実の息子。いたずらの神ロキの生まれ変わりとして描かれる。",
+    "claimIds": ["rgnf-la-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "loki",
+      "label": "巨人の血を引くいたずら者",
+      "inWork": {
+        "text": "ラウリッツは、巨人族ユトゥル家の長ヴィダルの実の息子で、いたずらの神ロキの生まれ変わりとして描き直されている。",
+        "claimIds": ["rgnf-la-work"]
+      },
+      "inMyth": {
+        "text": "『散文エッダ』によれば、ロキは巨人ファールバウティの子で、アース神族に数えられ、「アース神族の悪だくみの張本人」と呼ばれる。",
+        "claimIds": ["rgnf-la-myth-origin"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のロキは、巨人の子でありながら神々の側にいる。本作のラウリッツも、トールの生まれ変わりである兄マグネの弟でありながら、巨人の一家の血を引くという二重の立場に置かれている。",
+      "claimIds": ["rgnf-la-myth-origin", "rgnf-la-work", "rgnf-la-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "rgnf-la-work",
+      "text": "ラウリッツ・セイエルは、マグネの年下の異父弟で、ユトゥル・インダストリーズのCEOヴィダルの実の息子。いたずらの神ロキの生まれ変わりとして描き直された存在である。",
+      "classification": "creative",
+      "sourceIds": ["work-ragnarok-netflix"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Ragnarok (TV series)」の記述で確認。"
+    },
+    {
+      "id": "rgnf-la-myth-origin",
+      "text": "ロキ（ロプト）は巨人ファールバウティの子で、母はラウフェイまたはナール。アース神族に数えられ、「アース神族の悪だくみの張本人」「偽りの祖」と呼ばれる。見た目は美しいが心は邪悪で移り気である。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 33章"
+    },
+    {
+      "id": "rgnf-la-cmp-1",
+      "text": "神話のロキは、巨人の子でありながら神々の側にいる。本作のラウリッツも、トールの生まれ変わりである兄マグネの弟でありながら、巨人の一家の血を引くという二重の立場に置かれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-ragnarok-netflix", "snorri-edda"],
+  "articleIds": []
+}

@@ -1,0 +1,93 @@
+{
+  "id": "nihon-tanjo-susanoo",
+  "slug": "nihon-tanjo-susanoo",
+  "name": "須佐之男命",
+  "reading": "すさのおのみこと",
+  "alternativeNames": ["スサノオ"],
+  "workId": "nihon-tanjo",
+  "description": {
+    "text": "劇中劇として描かれる神代の英雄。天照大神の弟で、乱暴を重ねて天岩戸の騒動を引き起こす。のちに八岐大蛇を退治する。主演の三船敏郎が、主人公の日本武尊と二役で演じた。",
+    "claimIds": ["nt59-su-work", "nt59-su-work-orochi"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "susanoo",
+      "label": "八岐大蛇退治",
+      "inWork": {
+        "text": "倭姫の語る劇中劇として、須佐之男による八岐大蛇退治が描かれる。大蛇は8本の首をもち、特撮で映像化された。",
+        "claimIds": ["nt59-su-work-orochi"]
+      },
+      "inMyth": {
+        "text": "『古事記』では、須佐之男命は八塩折の酒でヤマタノオロチを酔わせ、腰に帯びた十拳剣で斬り散らした。",
+        "claimIds": ["nt59-su-myth-orochi"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "susanoo",
+      "label": "天岩戸のきっかけ",
+      "inWork": {
+        "text": "語り部の媼は、高天原で弟の須佐之男がいたずらを繰り返したため、天照大神が天岩戸に隠れ、災いが起こった話をする。",
+        "claimIds": ["nt59-su-work"]
+      },
+      "inMyth": {
+        "text": "『古事記』では、須佐之男命は海原を治めるよう命じられたが従わず、「母の国、根の堅州国に行きたい」と泣き続けて追放された。",
+        "claimIds": ["nt59-su-myth-weep"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "同じ三船敏郎がスサノオとヤマトタケルを演じることで、八岐大蛇の尾から出た剣が、のちにヤマトタケルの手に渡るという神話のつながりが、俳優の顔によっても示されている。",
+      "claimIds": [
+        "nt59-su-myth-orochi",
+        "nt59-su-work-orochi",
+        "nt59-su-cmp-1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nt59-su-work",
+      "text": "劇中で語り部の媼は、天照大神が高天原にいた時、弟の須佐之男がいたずらを繰り返したため天岩戸に隠れてしまい、災いが起こった話をする。倭姫は、須佐之男が父の伊邪那岐から疎まれていた話をする。",
+      "classification": "creative",
+      "sourceIds": ["work-nihon-tanjo"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「日本誕生」の記述で確認。"
+    },
+    {
+      "id": "nt59-su-work-orochi",
+      "text": "倭姫の語りによる劇中劇として、須佐之男による八岐大蛇退治が描かれる。大蛇は8本の首をもつ。須佐之男を演じた三船敏郎は、主人公の日本武尊との二役を務め、大蛇との戦いはブルーバック合成で表現された。",
+      "classification": "creative",
+      "sourceIds": ["work-nihon-tanjo"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「日本誕生」の記述で確認。"
+    },
+    {
+      "id": "nt59-su-myth-orochi",
+      "text": "須佐之男命は八塩折の酒でヤマタノオロチを酔わせ、腰に帯びた十拳剣で斬り散らした。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）"
+    },
+    {
+      "id": "nt59-su-myth-weep",
+      "text": "『古事記』は須佐之男命を建速須佐之男命・速須佐之男命と記す。海原を治めるよう命じられたが従わず、「母の国、根の堅州国に行きたい」と泣き続けて追放された。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊〜三貴子の分治）"
+    },
+    {
+      "id": "nt59-su-cmp-1",
+      "text": "同じ三船敏郎がスサノオとヤマトタケルを演じることで、八岐大蛇の尾から出た剣が、のちにヤマトタケルの手に渡るという神話のつながりが、俳優の顔によっても示されている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-nihon-tanjo", "kojiki"],
+  "articleIds": []
+}

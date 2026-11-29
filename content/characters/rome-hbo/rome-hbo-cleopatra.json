@@ -1,0 +1,85 @@
+{
+  "id": "rome-hbo-cleopatra",
+  "slug": "rome-hbo-cleopatra",
+  "name": "クレオパトラ",
+  "reading": "くれおぱとら",
+  "alternativeNames": [],
+  "workId": "rome-hbo",
+  "description": {
+    "text": "エジプトの共同統治者の女王。快楽を好む人物として描かれ、弟を退けるためカエサルを誘惑して援助と保護を得ようとする。カエサルの死後はマルクス・アントニウスの庇護を求める。",
+    "claimIds": ["romehbo-cl-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "cleopatra",
+      "label": "カエサルとの出会い",
+      "inWork": {
+        "text": "クレオパトラは、弟を王位から退けるため、カエサルを誘惑して援助と保護を得ようと画策する。",
+        "claimIds": ["romehbo-cl-work"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、クレオパトラは寝具袋の中に身を横たえ、アポロドロスがそれを縛ってカエサルのもとへ運び込んだ。カエサルはこの策略にまず心を奪われたという。",
+        "claimIds": ["romehbo-cl-myth-carpet"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "cleopatra",
+      "label": "アントニウスとの結びつき",
+      "inWork": {
+        "text": "カエサルの死後、クレオパトラはマルクス・アントニウスの保護を求め、アティアの競争相手になる。",
+        "claimIds": ["romehbo-cl-work"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、クレオパトラはアフロディテのように装い、金の船尾に紫の帆を張った船でキュドノス川をさかのぼってアントニウスに会いに行った。",
+        "claimIds": ["romehbo-cl-myth-barge"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "プルタルコスのクレオパトラは、知略と演出でカエサルとアントニウスの心をつかむ女王として描かれる。本作は、その計算高さを、快楽を好み生き残りのために権力者に近づく人物像として描いている。",
+      "claimIds": [
+        "romehbo-cl-myth-carpet",
+        "romehbo-cl-work",
+        "romehbo-cl-cmp-1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "romehbo-cl-work",
+      "text": "クレオパトラは、快楽を好むエジプトの共同統治者として描かれ、弟を退けるためにカエサルを誘惑し、その援助と保護を得ようと画策する。カエサルの死後はマルクス・アントニウスの保護を求め、アティアの競争相手となる。",
+      "classification": "creative",
+      "sourceIds": ["work-rome-hbo"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Rome (TV series)」の記述で確認。"
+    },
+    {
+      "id": "romehbo-cl-myth-carpet",
+      "text": "プルタルコスによれば、クレオパトラは寝具袋の中に身を長く横たえ、シチリア人アポロドロスがそれを紐で縛って、戸口からカエサルのもとへ運び込んだ。カエサルはこの策略に、まず心を奪われたという。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』カエサル伝 49章"
+    },
+    {
+      "id": "romehbo-cl-myth-barge",
+      "text": "プルタルコスによれば、クレオパトラは金色の船尾に紫の帆を張り、銀の櫂で漕がせた船でキュドノス川をさかのぼった。女王自身はアフロディテのように装い、金の刺繍をほどこした天蓋の下に横たわっていた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アントニウス伝 26章"
+    },
+    {
+      "id": "romehbo-cl-cmp-1",
+      "text": "プルタルコスのクレオパトラは、知略と演出でカエサルとアントニウスの心をつかむ女王として描かれる。本作は、その計算高さを、快楽を好み生き残りのために権力者に近づく人物像として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-rome-hbo", "plutarch-lives"],
+  "articleIds": []
+}

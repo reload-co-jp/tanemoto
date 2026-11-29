@@ -1,0 +1,81 @@
+{
+  "id": "cleopatra-1963-caesar",
+  "slug": "cleopatra-1963-caesar",
+  "name": "ユリウス・カエサル",
+  "reading": "ゆりうす・かえさる",
+  "alternativeNames": ["カエサル"],
+  "workId": "cleopatra-1963",
+  "description": {
+    "text": "ファルサロスの戦いののちエジプトに渡ったローマの将軍。クレオパトラに説得されて弟プトレマイオスから王位を取り戻させ、のちに終身独裁官となってクレオパトラをローマへ呼び寄せる。紀元前44年3月15日に暗殺される。",
+    "claimIds": ["cl63-cs-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "julius-caesar",
+      "label": "内戦の勝者",
+      "inWork": {
+        "text": "カエサルは紀元前48年のファルサロスの戦いののち、エジプト王の遺言の執行者という名目でエジプトに渡る。",
+        "claimIds": ["cl63-cs-work"]
+      },
+      "inMyth": {
+        "text": "スエトニウスによれば、ルビコン川のほとりでためらったカエサルは、「賽は投げられた」と言って川を渡り、内戦を始めた。",
+        "claimIds": ["cl63-cs-myth-rubicon"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "julius-caesar",
+      "label": "クレオパトラとの出会い",
+      "inWork": {
+        "text": "クレオパトラはカエサルを説得して、弟プトレマイオスから王位を取り戻させる。",
+        "claimIds": ["cl63-cs-work"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、クレオパトラは寝具袋の中に身を横たえてカエサルのもとへ運び込まれ、カエサルはこの策略にまず心を奪われた。",
+        "claimIds": ["cl63-cs-myth-carpet"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "本作のカエサルは、クレオパトラとともに世界の支配を夢見る人物として描かれる。史料が伝えるのは、内戦を勝ち抜き、その勝利のあとに寛容を示した政治家としての姿である。",
+      "claimIds": ["cl63-cs-myth-rubicon", "cl63-cs-work", "cl63-cs-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl63-cs-work",
+      "text": "紀元前48年のファルサロスの戦いののち、カエサルはファラオの遺言の執行者という名目でエジプトに渡る。クレオパトラはカエサルを説得して弟プトレマイオスから王位を取り戻させ、自らは女王となってカエサルとともに世界を支配することを夢見る。終身独裁官となったカエサルはクレオパトラをローマに呼び寄せるが、紀元前44年3月15日に共謀者たちに暗殺される。",
+      "classification": "creative",
+      "sourceIds": ["work-cleopatra-1963"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Cleopatra (1963 film)」の記述で確認。"
+    },
+    {
+      "id": "cl63-cs-myth-rubicon",
+      "text": "スエトニウスによれば、ルビコン川のほとりでためらったカエサルは、「進もう、神々の示すところ、敵の不正の呼ぶところへ。賽は投げられた」と言って川を渡った。",
+      "classification": "fact",
+      "sourceIds": ["suetonius-julius"],
+      "verificationStatus": "verified",
+      "sourceLocation": "スエトニウス『神君カエサル伝』31–33章"
+    },
+    {
+      "id": "cl63-cs-myth-carpet",
+      "text": "プルタルコスによれば、クレオパトラは寝具袋の中に身を長く横たえ、シチリア人アポロドロスがそれを紐で縛って、戸口からカエサルのもとへ運び込んだ。カエサルはこの策略に、まず心を奪われたという。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』カエサル伝 49章"
+    },
+    {
+      "id": "cl63-cs-cmp-1",
+      "text": "本作のカエサルは、クレオパトラとともに世界の支配を夢見る人物として描かれる。史料が伝えるのは、内戦を勝ち抜き、その勝利のあとに寛容を示した政治家としての姿である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-cleopatra-1963", "suetonius-julius", "plutarch-lives"],
+  "articleIds": []
+}

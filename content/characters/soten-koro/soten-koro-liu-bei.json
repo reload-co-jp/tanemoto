@@ -1,0 +1,81 @@
+{
+  "id": "soten-koro-liu-bei",
+  "slug": "soten-koro-liu-bei",
+  "name": "劉備",
+  "reading": "りゅうび",
+  "alternativeNames": ["玄徳"],
+  "workId": "soten-koro",
+  "description": {
+    "text": "非常に長い腕と大きな耳をもち、江戸っ子のべらんめえ口調で話す男。昼は草鞋を売り、夜は侠の頭として民を助けていた。関羽・張飛と義兄弟の契りを交わし、徒手空拳から天下を狙う。",
+    "claimIds": ["stk-lb-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "liu-bei",
+      "label": "大きな耳",
+      "inWork": {
+        "text": "本作の劉備は、非常に長い腕と大きな耳の持ち主として描かれる。",
+        "claimIds": ["stk-lb-work"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』では、白門楼で劉備の一言によって処刑されることになった呂布が、最後に劉備を「この大耳め」とののしった。",
+        "claimIds": ["stk-lb-myth-ears"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "liu-bei",
+      "label": "義兄弟の契り",
+      "inWork": {
+        "text": "劉備は関羽と張飛から「長兄」と呼ばれ、義兄弟として天下をめざす。",
+        "claimIds": ["stk-lb-work"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』では、桃園で義兄弟の誓いを立て、劉備が長兄、関羽が次兄、張飛が末弟となった。",
+        "claimIds": ["stk-lb-myth-oath"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『三国志演義』の劉備は徳の人として描かれる。本作の劉備は、民に担がれるほどの人気をもちながら、「梟雄」「大うつけ」とも非難される、型破りな人物に描き直されている。",
+      "claimIds": ["stk-lb-myth-oath", "stk-lb-work", "stk-lb-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "stk-lb-work",
+      "text": "劉備は、非常に長い腕と大きな耳の持ち主で、一人称は「おいら」、江戸っ子のべらんめえ口調で話す。関羽と張飛には「長兄」と呼ばれる。初登場時は、昼は草鞋を売りながら、夜は侠の頭「鬼嚢」として民草を助けていた。関羽・張飛と義兄弟の契りを交わし、徒手空拳から天下を狙う。民草に戴かれるほどの人気をもつ一方、「梟雄」「鼠賊」「大うつけ」とも非難される。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「蒼天航路」の記述で確認。"
+    },
+    {
+      "id": "stk-lb-myth-ears",
+      "text": "白門楼で劉備が「丁原と董卓のことをお忘れか」と言うと、曹操は呂布を絞め殺させた。呂布は最後に劉備を「この大耳め」とののしった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第19回"
+    },
+    {
+      "id": "stk-lb-myth-oath",
+      "text": "劉備・関羽・張飛は張飛の屋敷の裏の桃園で天地をまつり、「同年同月同日に生まれることは求めないが、同年同月同日に死ぬことを願う」と誓って義兄弟となった。劉備が長兄、関羽が次兄、張飛が末弟となった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "stk-lb-cmp-1",
+      "text": "『三国志演義』の劉備は徳の人として描かれる。本作の劉備は、民に担がれるほどの人気をもちながら、「梟雄」「大うつけ」とも非難される、型破りな人物に描き直されている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-soten-koro", "sanguo-yanyi"],
+  "articleIds": []
+}

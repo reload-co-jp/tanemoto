@@ -1,0 +1,60 @@
+{
+  "id": "merlin-bbc-morgana",
+  "slug": "merlin-bbc-morgana",
+  "name": "モルガナ・ペンドラゴン",
+  "reading": "もるがな・ぺんどらごん",
+  "alternativeNames": ["モルガナ"],
+  "workId": "merlin-bbc",
+  "description": {
+    "text": "ユーサー王の被後見人で、のちにユーサーの隠し子だったと明かされる女性。はじめは心やさしいが、魔法を憎むユーサーへの反発から陰謀をめぐらせ、アーサーの王座をねらう最大の敵となる。",
+    "claimIds": ["mlbbc-mg-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "morgan-le-fay",
+      "label": "アーサーの姉妹で敵",
+      "inWork": {
+        "text": "モルガナは、ユーサーの隠し子、つまりアーサーの異母姉妹であることが明かされる。第3シーズンには物語の主な敵役となり、アーサーの王座をねらう。",
+        "claimIds": ["mlbbc-mg-work"]
+      },
+      "inMyth": {
+        "text": "マロリーでは、モルガン・ル・フェイは眠る弟アーサーから鞘を盗み、追われると湖の深みに投げ込んだ。",
+        "claimIds": ["mlbbc-mg-myth-scabbard"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝説のモルガン・ル・フェイは、アーサーの姉妹でありながら魔法で彼を陥れようとする。本作のモルガナも、アーサーと血を分けた魔法使いの敵として、その役回りを受け継いでいる。",
+      "claimIds": ["mlbbc-mg-myth-scabbard", "mlbbc-mg-work", "mlbbc-mg-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "mlbbc-mg-work",
+      "text": "モルガナ・ペンドラゴンはユーサーの被後見人で、のちにユーサーの隠し子であることが明らかになる。初めは心やさしく共感力のある若い女性だったが、魔法への偏見をもつユーサーを憎むようになり、自分の魔力を知れば決して受け入れられないと悟って、ひそかに陰謀をめぐらせる。第3シーズンには物語の主な敵役となり、アーサーの王座をねらう。",
+      "classification": "creative",
+      "sourceIds": ["work-merlin-bbc"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Merlin (2008 TV series)」の記述で確認。"
+    },
+    {
+      "id": "mlbbc-mg-myth-scabbard",
+      "text": "モルガン・ル・フェイは眠る弟アーサーから鞘を盗み、追われると湖の深みに投げ込んだ。自分と家来たちを魔法で大きな石に変えて逃れた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第4巻第14章"
+    },
+    {
+      "id": "mlbbc-mg-cmp-1",
+      "text": "伝説のモルガン・ル・フェイは、アーサーの姉妹でありながら魔法で彼を陥れようとする。本作のモルガナも、アーサーと血を分けた魔法使いの敵として、その役回りを受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-merlin-bbc", "malory-morte-darthur"],
+  "articleIds": []
+}
