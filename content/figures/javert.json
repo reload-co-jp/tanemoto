@@ -53,5 +53,6 @@
   "relatedFigureIds": ["jean-valjean"],
   "relatedStoryIds": [],
   "articleIds": [],
-  "sourceIds": ["hugo-les-miserables"]
+  "sourceIds": ["hugo-les-miserables"],
+  "imageId": "figure-javert"
 }
