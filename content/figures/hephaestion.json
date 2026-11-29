@@ -1,0 +1,57 @@
+{
+  "id": "hephaestion",
+  "slug": "hephaestion",
+  "name": "ヘファイスティオン",
+  "reading": "へふぁいすてぃおん",
+  "originalName": "Ἡφαιστίων",
+  "romanized": "Hephaestion",
+  "alternativeNames": ["ヘパイスティオン"],
+  "type": "historical",
+  "roles": ["マケドニアの将軍", "アレクサンドロスの親友"],
+  "mythologyIds": ["classical-antiquity"],
+  "description": "マケドニアの貴族・将軍（紀元前356年頃〜前324年）。アレクサンドロス大王の幼なじみで、生涯もっとも親しい友だった。東方遠征で騎兵隊を率い、のちに千人隊長（宰相格）となる。前324年、エクバタナで病没し、大王は深く嘆き悲しんだ。二人の友情は、しばしばアキレウスとパトロクロスになぞらえられる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "王の友"
+    },
+    {
+      "type": "paragraph",
+      "text": "プルタルコスによれば、アレクサンドロスは、ヘファイスティオンを「アレクサンドロスを愛する者」、クラテロスを「王を愛する者」と呼んで、二人の側近を比べていました。",
+      "claimIds": ["fg-hephaestion-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "大王の嘆き"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘファイスティオンがエクバタナで病死すると、アレクサンドロスは悲しみのあまり、治療にあたった医師を磔にし、喪のしるしとして馬やラバのたてがみを切らせ、近くの町の城壁を取り壊させました。",
+      "claimIds": ["fg-hephaestion-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-hephaestion-1",
+      "text": "アレクサンドロスは、ヘファイスティオンを「アレクサンドロスを愛する者（フィラレクサンドロス）」、クラテロスを「王を愛する者（フィロバシレウス）」と呼んでいた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 47章"
+    },
+    {
+      "id": "fg-hephaestion-2",
+      "text": "ヘファイスティオンがエクバタナで熱病により死ぬと、アレクサンドロスは悲嘆のあまり医師グラウキアスを磔にし、喪のしるしとして馬やラバのたてがみを切らせ、近隣の町の城壁を取り壊させた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 72章"
+    }
+  ],
+  "relatedFigureIds": ["alexander"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["plutarch-lives"]
+}

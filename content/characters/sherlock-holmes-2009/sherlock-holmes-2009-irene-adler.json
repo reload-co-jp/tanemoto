@@ -1,0 +1,68 @@
+{
+  "id": "sherlock-holmes-2009-irene-adler",
+  "slug": "sherlock-holmes-2009-irene-adler",
+  "name": "アイリーン・アドラー",
+  "reading": "あいりーん・あどらー",
+  "alternativeNames": [],
+  "workId": "sherlock-holmes-2009",
+  "description": {
+    "text": "ホームズのかつての好敵手。ホームズを訪ね、行方不明の男を探してほしいと依頼する。ある「教授」のもとで働いており、事件の最中にもホームズを出し抜こうとする。",
+    "claimIds": ["sh09-ia-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "irene-adler",
+      "label": "ホームズの好敵手",
+      "inWork": {
+        "text": "アイリーンは、ホームズのかつての敵として登場する。ホームズは彼女のあとをつけ、彼女がある教授のために働かされていると推理する。",
+        "claimIds": ["sh09-ia-work"]
+      },
+      "inMyth": {
+        "text": "原作「ボヘミアの醜聞」では、アイリーン・アドラーはホームズの計略を見抜いて逃げ切った。ホームズにとって彼女はいつも「あの女性」だった。",
+        "claimIds": ["sh09-ia-myth-woman", "sh09-ia-myth-escape"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のアイリーンは1作にしか登場せず、モリアーティとの関わりもない。本作は、彼女をモリアーティ教授の手先として描き、ホームズとの駆け引きを続編へつなげている。",
+      "claimIds": ["sh09-ia-myth-escape", "sh09-ia-work", "sh09-ia-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "sh09-ia-work",
+      "text": "アイリーン・アドラーは、ホームズのかつての敵。ホームズのもとを訪れ、ルーク・リオーダンという行方不明の男を探すよう依頼する。ホームズは彼女のあとをつけ、彼女がある男のために働いていること、その男が教授であり、アドラーを威圧していることを推理する。終盤、アドラーは議会を狙った毒ガス装置を制御された爆発で止め、シアン化物の容器を持ち去る。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-holmes-2009"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Sherlock Holmes (2009 film)」の記述で確認。"
+    },
+    {
+      "id": "sh09-ia-myth-woman",
+      "text": "シャーロック・ホームズにとって、アイリーン・アドラーはいつも「あの女性（the woman）」であり、ホームズがほかの名で彼女を呼ぶことはほとんどなかった。",
+      "classification": "fact",
+      "sourceIds": ["doyle-scandal-in-bohemia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ボヘミアの醜聞」第1節冒頭"
+    },
+    {
+      "id": "sh09-ia-myth-escape",
+      "text": "アイリーン・アドラーはホームズの計略を見抜き、写真を持って夫とともにイギリスを去った。ホームズは事件の報酬として、彼女が残した写真を王に求めた。",
+      "classification": "fact",
+      "sourceIds": ["doyle-scandal-in-bohemia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ボヘミアの醜聞」第3節"
+    },
+    {
+      "id": "sh09-ia-cmp-1",
+      "text": "原作のアイリーンは1作にしか登場せず、モリアーティとの関わりもない。本作は、彼女をモリアーティ教授の手先として描き、ホームズとの駆け引きを続編へつなげている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-sherlock-holmes-2009", "doyle-scandal-in-bohemia"],
+  "articleIds": []
+}

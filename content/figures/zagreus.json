@@ -1,0 +1,57 @@
+{
+  "id": "zagreus",
+  "slug": "zagreus",
+  "name": "ザグレウス",
+  "reading": "ざぐれうす",
+  "originalName": "Ζαγρεύς",
+  "romanized": "Zagreus",
+  "alternativeNames": [],
+  "type": "god",
+  "roles": ["角のある幼子神", "最初のディオニュソス"],
+  "mythologyIds": ["greek"],
+  "description": "ギリシャの密儀宗教（オルペウス教）などで語られる神。ゼウスとペルセポネの子で、ゼウスの後継者とされたが、ヘラにそそのかされたティタンたちに八つ裂きにされた。その後、ディオニュソスとして生まれ変わったとされる。ホメロスやヘシオドスには見えず、まとまった物語は5世紀の詩人ノンノスの『ディオニュソス譚』などに残る。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "雷を振るう幼子"
+    },
+    {
+      "type": "paragraph",
+      "text": "ノンノスによれば、ゼウスは蛇の姿でペルセポネに近づき、角のある子ザグレウスが生まれました。幼いザグレウスはゼウスの玉座にのぼり、小さな手で雷を振りかざしたといいます。",
+      "claimIds": ["fg-zagreus-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ティタンの刃"
+    },
+    {
+      "type": "paragraph",
+      "text": "しかしヘラの怒りにそそのかされたティタンたちが、顔を白い石膏で塗って忍びより、鏡に映る自分の姿に見入っていたザグレウスを刃で斬りつけました。ザグレウスはさまざまな姿に変じて抵抗しましたが、牡牛の姿のときに八つ裂きにされてしまいます。",
+      "claimIds": ["fg-zagreus-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-zagreus-1",
+      "text": "ゼウスは蛇の姿でペルセポネと交わり、角のある子ザグレウスが生まれた。幼いザグレウスはゼウスの玉座にのぼり、小さな手で雷を振りかざした。",
+      "classification": "fact",
+      "sourceIds": ["nonnus-dionysiaca"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ノンノス『ディオニュソス譚』第6巻155–168行"
+    },
+    {
+      "id": "fg-zagreus-2",
+      "text": "ヘラにそそのかされたティタンたちは顔を石膏で白く塗って忍びより、鏡に映る自分の姿を見つめていたザグレウスに斬りつけた。ザグレウスはさまざまな姿に変じて抵抗したが、牡牛の姿のときに八つ裂きにされた。",
+      "classification": "fact",
+      "sourceIds": ["nonnus-dionysiaca"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ノンノス『ディオニュソス譚』第6巻169–205行"
+    }
+  ],
+  "relatedFigureIds": ["persephone", "zeus", "hades"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["nonnus-dionysiaca"]
+}

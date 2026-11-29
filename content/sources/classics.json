@@ -1027,5 +1027,49 @@
     "url": "https://www.gutenberg.org/ebooks/author/1060",
     "urlLabel": "Project Gutenberg（ハクルート『主要な航海』英語原文）",
     "notes": "ドレイクの世界周航（1577〜1580年）の記録。ハクルートの航海記集『イギリス国民の主要な航海』に収められた。"
+  },
+  {
+    "id": "helmold-chronica-slavorum",
+    "title": "スラヴ年代記",
+    "originalTitle": "Chronica Slavorum",
+    "author": "ボーザウのヘルモルト",
+    "type": "primary",
+    "publishedPeriod": "12世紀後半（1170年代）",
+    "url": "https://la.wikisource.org/wiki/Chronica_Slavorum",
+    "urlLabel": "Wikisource（ラテン語原文）",
+    "notes": "北ドイツの司祭ヘルモルトが、エルベ川以東のスラヴ人へのキリスト教布教を記した年代記。第1巻第52章に、スラヴ人が「黒い神」ツェルネボクを悪の神として呼んだという記述がある。"
+  },
+  {
+    "id": "rattray-akan-ashanti",
+    "title": "アカン＝アシャンティ民話集",
+    "originalTitle": "Akan-Ashanti Folk-Tales",
+    "author": "R. S. ラットレイ編訳",
+    "type": "primary",
+    "publishedPeriod": "1930年",
+    "publisher": "Clarendon Press",
+    "notes": "英領ゴールド・コースト（現ガーナ）の人類学者ラットレイが、アシャンティの語り手から採録した民話を、トウィ語原文と英訳で収める。第1話が、天空神の物語が「蜘蛛の物語（アナンセセム）」と呼ばれるようになったいきさつを語る。"
+  },
+  {
+    "id": "nonnus-dionysiaca",
+    "title": "ディオニュソス譚",
+    "originalTitle": "Dionysiaca",
+    "author": "ノンノス",
+    "translator": "W. H. D. ラウス英訳（ローブ古典叢書、1940年）",
+    "type": "primary",
+    "publishedPeriod": "5世紀",
+    "url": "https://www.theoi.com/Text/NonnusDionysiaca6.html",
+    "urlLabel": "Theoi Classical Texts（英訳 第6巻）",
+    "notes": "エジプト出身の詩人ノンノスによる全48巻の叙事詩。第6巻で、ゼウスとペルセポネの子ザグレウスがティタンたちに殺される話を語る。"
+  },
+  {
+    "id": "doyle-scandal-in-bohemia",
+    "title": "ボヘミアの醜聞",
+    "originalTitle": "A Scandal in Bohemia",
+    "author": "アーサー・コナン・ドイル",
+    "type": "primary",
+    "publishedPeriod": "1891年（『ストランド・マガジン』掲載）",
+    "url": "https://www.gutenberg.org/ebooks/1661",
+    "urlLabel": "Project Gutenberg（『シャーロック・ホームズの冒険』英語原文）",
+    "notes": "シャーロック・ホームズの短編第1作。ホームズを出し抜いた女性アイリーン・アドラーが登場する。"
   }
 ]

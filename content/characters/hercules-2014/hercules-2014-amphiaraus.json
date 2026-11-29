@@ -1,0 +1,60 @@
+{
+  "id": "hercules-2014-amphiaraus",
+  "slug": "hercules-2014-amphiaraus",
+  "name": "アムピアラオス",
+  "reading": "あむぴあらおす",
+  "alternativeNames": ["アンピアラオス"],
+  "workId": "hercules-2014",
+  "description": {
+    "text": "ヘラクレスが率いる傭兵団の一員で、アルゴスの王から予言者になった男。囚われたヘラクレスに、自分自身を信じるよう励ます。",
+    "claimIds": ["hc14-am-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "amphiaraus",
+      "label": "アルゴスの予言者",
+      "inWork": {
+        "text": "アムピアラオスは、王から予言者になったアルゴスの男として、ヘラクレスの傭兵団に加わっている。",
+        "claimIds": ["hc14-am-work"]
+      },
+      "inMyth": {
+        "text": "アポロドロスによれば、アムピアラオスは予言者で、遠征に加わればアドラストス以外の全員が死ぬと見通していたが、妻に説得されてテーバイ攻めに出陣した。",
+        "claimIds": ["hc14-am-myth-seer"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のアムピアラオスは、自分の死を予見しながらテーバイ攻めに加わり、大地に飲みこまれて姿を消す。本作では、ヘラクレスとともに戦う傭兵の予言者として描かれる。",
+      "claimIds": ["hc14-am-myth-seer", "hc14-am-work", "hc14-am-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hc14-am-work",
+      "text": "ヘラクレスは、王から予言者に転じたアルゴスのアムピアラオス、スパルタの盗賊アウトリュコス、テーバイの口のきけない野性の戦士テュデウス、スキタイのアマゾンの射手アタランテ、ヘラクレスの甥で語り部のイオラオスからなる傭兵団を率いる。鎖につながれたヘラクレスを、アムピアラオスは自分自身を信じるよう励ます。",
+      "classification": "creative",
+      "sourceIds": ["work-hercules-2014"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Hercules (2014 film)」の記述で確認。"
+    },
+    {
+      "id": "hc14-am-myth-seer",
+      "text": "アムピアラオスは予言者で、遠征に加わればアドラストスを除く全員が死ぬと見通して出陣をこばんだが、ポリュネイケスからハルモニアの首飾りを贈られた妻エリピュレに説得され、出陣することになった。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.6.2"
+    },
+    {
+      "id": "hc14-am-cmp-1",
+      "text": "神話のアムピアラオスは、自分の死を予見しながらテーバイ攻めに加わり、大地に飲みこまれて姿を消す。本作では、ヘラクレスとともに戦う傭兵の予言者として描かれる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-hercules-2014", "apollodorus-library"],
+  "articleIds": []
+}

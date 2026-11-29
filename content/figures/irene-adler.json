@@ -1,0 +1,57 @@
+{
+  "id": "irene-adler",
+  "slug": "irene-adler",
+  "name": "アイリーン・アドラー",
+  "reading": "あいりーん・あどらー",
+  "originalName": "Irene Adler",
+  "romanized": "Irene Adler",
+  "alternativeNames": ["あの女性"],
+  "type": "fictional",
+  "roles": ["オペラ歌手", "冒険家"],
+  "mythologyIds": ["sherlock-holmes"],
+  "description": "コナン・ドイルの短編「ボヘミアの醜聞」（1891年）に登場する女性。ニュージャージー生まれの元オペラ歌手で、ボヘミア王とのスキャンダル写真をめぐり、シャーロック・ホームズの計略を見抜いて逃げ切った。ホームズにとってはいつも「あの女性（ザ・ウーマン）」であり、彼が出し抜かれた数少ない相手として知られる。登場するのはこの1作だけだが、後世の作品ではホームズの好敵手として繰り返し描かれる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "あの女性"
+    },
+    {
+      "type": "paragraph",
+      "text": "「ボヘミアの醜聞」は、ワトソンの「シャーロック・ホームズにとって、彼女はいつも『あの女性』だった」という一文で始まります。ホームズは彼女の名をほかの呼び方で口にすることはほとんどなかったといいます。",
+      "claimIds": ["fg-irene-adler-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ホームズを出し抜く"
+    },
+    {
+      "type": "paragraph",
+      "text": "ホームズは火事騒ぎを装って写真の隠し場所を突き止めますが、アイリーンは計略を見破り、夫とともに写真を持ってイギリスを去ってしまいました。事件の報酬として、ホームズは王に、彼女が残していった写真を求めました。",
+      "claimIds": ["fg-irene-adler-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-irene-adler-1",
+      "text": "シャーロック・ホームズにとって、アイリーン・アドラーはいつも「あの女性（the woman）」であり、ホームズがほかの名で彼女を呼ぶことはほとんどなかった。",
+      "classification": "fact",
+      "sourceIds": ["doyle-scandal-in-bohemia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ボヘミアの醜聞」第1節冒頭"
+    },
+    {
+      "id": "fg-irene-adler-2",
+      "text": "アイリーン・アドラーはホームズの計略を見抜き、写真を持って夫とともにイギリスを去った。ホームズは事件の報酬として、彼女が残した写真を王に求めた。",
+      "classification": "fact",
+      "sourceIds": ["doyle-scandal-in-bohemia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ボヘミアの醜聞」第3節"
+    }
+  ],
+  "relatedFigureIds": ["sherlock-holmes", "moriarty"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["doyle-scandal-in-bohemia"]
+}

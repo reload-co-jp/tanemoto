@@ -1,0 +1,77 @@
+{
+  "id": "yokoyama-sangokushi-guan-yu",
+  "slug": "yokoyama-sangokushi-guan-yu",
+  "name": "関羽",
+  "reading": "かんう",
+  "alternativeNames": ["雲長"],
+  "workId": "yokoyama-sangokushi",
+  "description": {
+    "text": "劉備の義弟で、義兄弟の中では次兄。字は雲長。大きな体と立派なあごひげの豪傑で、のちに青龍偃月刀を振るう。張飛と違って理知的な性格で、蜀の五虎大将軍の筆頭となる。",
+    "claimIds": ["yks-gy-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "guan-yu",
+      "label": "五関に六将を斬る",
+      "inWork": {
+        "text": "曹操のもとから劉備のもとへ戻る関羽は、通り抜ける五つの関の太守たちをことごとく斬る。",
+        "claimIds": ["yks-gy-work-pass"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』では、劉備の行方を知った関羽は、曹操から贈られた財宝を残して旅立ち、五つの関所で六人の将を斬った。",
+        "claimIds": ["yks-gy-myth-pass"]
+      }
+    },
+    {
+      "aspect": "appearance",
+      "figureId": "guan-yu",
+      "label": "見事なひげ",
+      "inWork": {
+        "text": "関羽は、大きな体と立派なあごひげが特徴の豪傑として描かれる。",
+        "claimIds": ["yks-gy-work"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "本作の関羽は、『三国志演義』の名場面をほぼそのまま描く。ただし、学問を教える塾を開いていたという前歴など、細部には独自の脚色も見られる。",
+      "claimIds": ["yks-gy-myth-pass", "yks-gy-work", "yks-gy-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yks-gy-work",
+      "text": "関羽は玄徳の義弟で、義兄弟の中では次兄にあたる。蜀の五虎大将軍の筆頭。字は雲長。大きな体躯と立派な顎鬚が特徴の豪傑で、徐州で王忠と戦う以前は刀剣を、それ以降は青龍偃月刀を武器とする。義弟の張飛とは異なり理知的な性格。当初は子供を相手に塾を開き学問を教えていたが、桃園の誓いにより玄徳の義兄弟となる。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「三国志 (横山光輝の漫画)」の記述で確認。"
+    },
+    {
+      "id": "yks-gy-work-pass",
+      "text": "関羽が曹操のもとから玄徳のもとへ戻る際に通った五関の太守たちは、いずれも関羽に斬られる。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「三国志 (横山光輝の漫画)」の記述で確認。"
+    },
+    {
+      "id": "yks-gy-myth-pass",
+      "text": "劉備の行方を知った関羽は、曹操から贈られた財宝を残して劉備の夫人たちを守って旅立ち、五つの関所で行く手をはばむ六人の将を斬った。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第27回"
+    },
+    {
+      "id": "yks-gy-cmp-1",
+      "text": "本作の関羽は、『三国志演義』の名場面をほぼそのまま描く。ただし、学問を教える塾を開いていたという前歴など、細部には独自の脚色も見られる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yokoyama-sangokushi", "sanguo-yanyi"],
+  "articleIds": []
+}

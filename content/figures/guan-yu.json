@@ -13,5 +13,45 @@
   "relatedStoryIds": ["peach-garden-oath", "three-heroes-against-lu-bu"],
   "articleIds": [],
   "sourceIds": ["sanguo-yanyi", "sanguozhi"],
-  "imageId": "figure-guan-yu"
+  "imageId": "figure-guan-yu",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "酒が冷めぬうちに"
+    },
+    {
+      "type": "paragraph",
+      "text": "『三国志演義』によれば、反董卓連合軍の諸侯が、董卓配下の猛将華雄に次々と将を討たれて青ざめていたとき、まだ無名の弓手にすぎなかった関羽が出陣を申し出ました。曹操が温めた酒を勧めると、関羽は「戻ってから飲む」と言って出て行き、まもなく華雄の首を提げて戻ってきました。酒はまだ温かかったといいます。",
+      "claimIds": ["fg-guan-yu-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "五関に六将を斬る"
+    },
+    {
+      "type": "paragraph",
+      "text": "曹操のもとに身を寄せていた関羽は、劉備の行方を知ると、曹操から贈られた財宝を封じて残し、劉備の夫人たちを守って旅立ちました。通行証を持たない関羽は、行く手をはばむ五つの関所で六人の将を斬って進んだとされます。",
+      "claimIds": ["fg-guan-yu-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-guan-yu-1",
+      "text": "関羽は華雄討伐を申し出て、曹操が勧めた温かい酒を「戻ってから飲む」と言って出陣し、華雄の首を提げて戻った。そのとき酒はまだ温かかった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第5回"
+    },
+    {
+      "id": "fg-guan-yu-2",
+      "text": "劉備の行方を知った関羽は、曹操から贈られた財宝を残して劉備の夫人たちを守って旅立ち、五つの関所で行く手をはばむ六人の将を斬った。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第27回"
+    }
+  ]
 }

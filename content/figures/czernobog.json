@@ -1,0 +1,39 @@
+{
+  "id": "czernobog",
+  "slug": "czernobog",
+  "name": "チェルノボグ",
+  "reading": "ちぇるのぼぐ",
+  "originalName": "Чернобог",
+  "romanized": "Chernobog",
+  "alternativeNames": ["ツェルネボク", "黒い神"],
+  "type": "god",
+  "roles": ["悪の神", "闇の神"],
+  "mythologyIds": ["slavic"],
+  "description": "スラヴの「黒い神」。名は「黒い（チョールヌイ）神（ボグ）」を意味する。12世紀のヘルモルトの年代記に、エルベ川以東のスラヴ人が宴の席で善い神と悪い神の名を唱え、不幸をもたらす悪い神を「ツェルネボク」と呼んだと記されている。これと対になる「白い神（ベロボグ）」の存在は、後世の研究者によって推定されたもので、同時代の記録には見えない。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "黒い神"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘルモルトの『スラヴ年代記』によれば、スラヴ人たちは宴の席で杯を回し、善い神と悪い神の名において言葉を唱えました。彼らは、幸運はすべて善い神から、不運はすべて悪い神から来ると信じ、その悪い神を彼らの言葉で「ディアボル」または「ツェルネボク」、すなわち「黒い神」と呼んだといいます。",
+      "claimIds": ["fg-czernobog-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-czernobog-1",
+      "text": "スラヴ人は宴の席で杯を回して善い神と悪い神の名において言葉を唱え、幸運は善い神から、不運は悪い神から来ると信じた。その悪い神を「ディアボル」または「ツェルネボク」、すなわち「黒い神」と呼んだ。",
+      "classification": "fact",
+      "sourceIds": ["helmold-chronica-slavorum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘルモルト『スラヴ年代記』第1巻第52章"
+    }
+  ],
+  "relatedFigureIds": ["perun", "veles"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["helmold-chronica-slavorum"]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "crixus",
+  "slug": "crixus",
+  "name": "クリクスス",
+  "reading": "くりくすす",
+  "originalName": "Crixus",
+  "romanized": "Crixus",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["剣闘士", "スパルタクスの反乱の指導者"],
+  "mythologyIds": ["classical-antiquity"],
+  "description": "紀元前73年に始まったスパルタクスの反乱の指導者のひとり（?〜前72年）。ガリア人の剣闘士で、カプアの剣闘士養成所から脱走し、スパルタクス、オエノマウスとともに反乱軍を率いた。前72年、スパルタクス本隊から離れて行動していたところを、執政官ゲッリウスの軍にガルガヌス山の近くで討たれた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "反乱の副将"
+    },
+    {
+      "type": "paragraph",
+      "text": "アッピアノスによれば、スパルタクスは、同じく剣闘士だったオエノマウスとクリクススを副将として反乱軍を率いました。",
+      "claimIds": ["fg-crixus-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ガルガヌス山の戦い"
+    },
+    {
+      "type": "paragraph",
+      "text": "前72年、クリクススは3万の兵を率いていましたが、ガルガヌス山の近くで執政官ゲッリウスに攻められ、軍の3分の2とともに討たれました。",
+      "claimIds": ["fg-crixus-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-crixus-1",
+      "text": "スパルタクスは、剣闘士のオエノマウスとクリクススを副将として反乱軍を率いた。",
+      "classification": "fact",
+      "sourceIds": ["appian-civil-wars"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アッピアノス『内乱記』1.116"
+    },
+    {
+      "id": "fg-crixus-2",
+      "text": "ガルガヌス山の近くでクリクススの率いる3万の兵が執政官ゲッリウスに攻められ、クリクスス自身と軍の3分の2が討たれた。",
+      "classification": "fact",
+      "sourceIds": ["appian-civil-wars"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アッピアノス『内乱記』1.117"
+    }
+  ],
+  "relatedFigureIds": ["spartacus"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["appian-civil-wars"]
+}

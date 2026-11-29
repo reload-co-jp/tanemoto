@@ -1,0 +1,60 @@
+{
+  "id": "american-gods-czernobog",
+  "slug": "american-gods-czernobog",
+  "name": "チェルノボグ",
+  "reading": "ちぇるのぼぐ",
+  "alternativeNames": [],
+  "workId": "american-gods",
+  "description": {
+    "text": "ウェンズデイが集める古い神々のひとりで、スラヴの闇の神。光の神ベロボグの双子の兄弟とされる。ゾーリャ三姉妹とともに暮らしている。",
+    "claimIds": ["amg-cz-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "czernobog",
+      "label": "黒い神",
+      "inWork": {
+        "text": "チェルノボグはスラヴの闇の神で、光の神ベロボグの双子の兄弟とされる。",
+        "claimIds": ["amg-cz-work"]
+      },
+      "inMyth": {
+        "text": "12世紀のヘルモルトの年代記によれば、スラヴ人は不運をもたらす悪い神を「ツェルネボク」、すなわち「黒い神」と呼んだ。",
+        "claimIds": ["amg-cz-myth-black"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "「黒い神」の名は12世紀の年代記に見えるが、対になる「白い神」ベロボグは、後世の研究者が推定した神で、同時代の記録には現れない。本作は、その二神一対の説を取り入れている。",
+      "claimIds": ["amg-cz-myth-black", "amg-cz-work", "amg-cz-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "amg-cz-work",
+      "text": "チェルノボグはスラヴの闇の神で、光の神ベロボグの双子の兄弟。シャドウはチェルノボグと、その身内である三人のゾーリャ姉妹に出会う。のちにシャドウは仮釈放違反で逮捕されるが、チェルノボグとミスター・ナンシーの助けで脱出する。",
+      "classification": "creative",
+      "sourceIds": ["work-american-gods"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「American Gods」の記述で確認。"
+    },
+    {
+      "id": "amg-cz-myth-black",
+      "text": "スラヴ人は宴の席で杯を回して善い神と悪い神の名において言葉を唱え、幸運は善い神から、不運は悪い神から来ると信じた。その悪い神を「ディアボル」または「ツェルネボク」、すなわち「黒い神」と呼んだ。",
+      "classification": "fact",
+      "sourceIds": ["helmold-chronica-slavorum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘルモルト『スラヴ年代記』第1巻第52章"
+    },
+    {
+      "id": "amg-cz-cmp-1",
+      "text": "「黒い神」の名は12世紀の年代記に見えるが、対になる「白い神」ベロボグは、後世の研究者が推定した神で、同時代の記録には現れない。本作は、その二神一対の説を取り入れている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-american-gods", "helmold-chronica-slavorum"],
+  "articleIds": []
+}

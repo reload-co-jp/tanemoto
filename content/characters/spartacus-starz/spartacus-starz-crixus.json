@@ -1,0 +1,89 @@
+{
+  "id": "spartacus-starz-crixus",
+  "slug": "spartacus-starz-crixus",
+  "name": "クリクスス",
+  "reading": "くりくすす",
+  "alternativeNames": [],
+  "workId": "spartacus-starz",
+  "description": {
+    "text": "バティアトゥスの剣闘士養成所のガリア人剣闘士。最初は見下されていた新入りから、ガンニクスに次ぐ名声をもつ剣闘士にのしあがる。のちにスパルタクスとともに養成所への反乱に加わる。",
+    "claimIds": ["spz-cx-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "crixus",
+      "label": "ガリア人の剣闘士",
+      "inWork": {
+        "text": "クリクススはガリア人で、だらしない新入りとして買われ、嘲りや死の脅しに耐えて、名高い剣闘士へと成長する。",
+        "claimIds": ["spz-cx-work"]
+      },
+      "inMyth": {
+        "text": "アッピアノスによれば、スパルタクスは剣闘士のオエノマウスとクリクススを副将として反乱軍を率いた。",
+        "claimIds": ["spz-cx-myth-lieutenant"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "crixus",
+      "label": "スパルタクスとの共闘",
+      "inWork": {
+        "text": "スパルタクスは、復讐のためにクリクススや剣闘士たちの助けを得て、バティアトゥスの家を倒そうとする。",
+        "claimIds": ["spz-cx-work-revolt"]
+      },
+      "inMyth": {
+        "text": "のちにクリクススは本隊から離れて行動し、ガルガヌス山の近くで執政官ゲッリウスの軍に討たれた。",
+        "claimIds": ["spz-cx-myth-death"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史料のクリクススは、スパルタクスと並ぶ反乱の指導者として名が残るだけで、その人柄はほとんどわからない。本作は、彼をスパルタクスのライバルから同志となる剣闘士として、大きくふくらませて描いている。",
+      "claimIds": ["spz-cx-myth-lieutenant", "spz-cx-work", "spz-cx-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "spz-cx-work",
+      "text": "ガリア人のクリクススは、規律のないだらしない新入りとして第1話で買われ、嘲りや死の脅しに耐えたのち、ガンニクスに次ぐ技量と名声をもつ剣闘士へとのしあがる。",
+      "classification": "creative",
+      "sourceIds": ["work-spartacus-starz"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Spartacus (TV series)」の記述で確認。"
+    },
+    {
+      "id": "spz-cx-work-revolt",
+      "text": "復讐を果たすため、スパルタクスはクリクススや他の剣闘士たちの助けを得て、バティアトゥスの家を倒そうとする。ルドゥスではカプアの有力者たちのために、クリクススとスパルタクスの死闘が組まれる。",
+      "classification": "creative",
+      "sourceIds": ["work-spartacus-starz"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Spartacus (TV series)」の記述で確認。"
+    },
+    {
+      "id": "spz-cx-myth-lieutenant",
+      "text": "スパルタクスは、剣闘士のオエノマウスとクリクススを副将として反乱軍を率いた。",
+      "classification": "fact",
+      "sourceIds": ["appian-civil-wars"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アッピアノス『内乱記』1.116"
+    },
+    {
+      "id": "spz-cx-myth-death",
+      "text": "ガルガヌス山の近くでクリクススの率いる3万の兵が執政官ゲッリウスに攻められ、クリクスス自身と軍の3分の2が討たれた。",
+      "classification": "fact",
+      "sourceIds": ["appian-civil-wars"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アッピアノス『内乱記』1.117"
+    },
+    {
+      "id": "spz-cx-cmp-1",
+      "text": "史料のクリクススは、スパルタクスと並ぶ反乱の指導者として名が残るだけで、その人柄はほとんどわからない。本作は、彼をスパルタクスのライバルから同志となる剣闘士として、大きくふくらませて描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-spartacus-starz", "appian-civil-wars"],
+  "articleIds": []
+}

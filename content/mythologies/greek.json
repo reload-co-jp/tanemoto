@@ -23,7 +23,9 @@
     "athena",
     "persephone",
     "medusa",
-    "apollo"
+    "apollo",
+    "amphiaraus",
+    "zagreus"
   ],
   "storyIds": [
     "division-of-the-world",
@@ -34,7 +36,8 @@
     "hesiod-theogony",
     "homer-iliad",
     "homer-odyssey",
-    "apollodorus-library"
+    "apollodorus-library",
+    "nonnus-dionysiaca"
   ],
   "order": 1
 }

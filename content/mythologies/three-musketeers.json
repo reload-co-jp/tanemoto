@@ -16,7 +16,7 @@
       "text": "銃士たちの最大の敵が、枢機卿の密偵ミレディです。美しさと冷酷さをあわせもつ彼女は、物語屈指の悪女として知られています。"
     }
   ],
-  "figureIds": ["milady"],
+  "figureIds": ["milady", "dartagnan"],
   "storyIds": ["milady-judged"],
   "sourceIds": ["dumas-three-musketeers"],
   "kind": "literature",

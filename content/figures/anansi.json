@@ -1,0 +1,40 @@
+{
+  "id": "anansi",
+  "slug": "anansi",
+  "name": "アナンシ",
+  "reading": "あなんし",
+  "originalName": "Ananse",
+  "romanized": "Kwaku Ananse",
+  "alternativeNames": ["アナンセ", "クワク・アナンセ", "蜘蛛のアナンシ"],
+  "type": "god",
+  "roles": ["トリックスター", "物語の持ち主"],
+  "mythologyIds": ["akan"],
+  "description": "西アフリカ、現在のガーナに住むアカン（アシャンティ）の人々の民話に登場する蜘蛛。小さく弱いが、知恵と悪だくみで強い者を出し抜くトリックスターである。天空神ニャメから物語を買い取ったことから、アシャンティの昔話は「アナンセセム（蜘蛛の物語）」と呼ばれる。奴隷貿易によってカリブ海やアメリカ大陸にも伝わり、「アナンシ」「ナンシー」などの名で語り継がれた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "天空神の物語を買う"
+    },
+    {
+      "type": "paragraph",
+      "text": "ラットレイが採録した民話によれば、昔、すべての物語は天空神ニャメのものでした。蜘蛛のクワク・アナンセが物語を買いたいと申し出ると、ニャメは、ニシキヘビのオニニ、豹のオセボ、スズメバチのムモボロ、妖精ムモアティアを連れてくることを値として求めます。アナンセは知恵を働かせてそのすべてを捕らえ、天空神に差し出しました。ニャメは、これからは物語を「蜘蛛の物語」と呼ぶと宣言したといいます。",
+      "claimIds": ["fg-anansi-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-anansi-1",
+      "text": "蜘蛛のクワク・アナンセは、天空神ニャメの持つ物語を買うため、ニシキヘビのオニニ、豹のオセボ、スズメバチのムモボロ、妖精ムモアティアを捕らえて差し出した。天空神は、それ以来物語を「蜘蛛の物語（アナンセセム）」と呼ぶと宣言した。",
+      "classification": "fact",
+      "sourceIds": ["rattray-akan-ashanti"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アカン＝アシャンティ民話集』第1話"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": ["anansi-buys-the-stories"],
+  "articleIds": [],
+  "sourceIds": ["rattray-akan-ashanti"],
+  "imageId": "figure-anansi"
+}

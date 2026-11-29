@@ -1,0 +1,81 @@
+{
+  "id": "alexander-2004-hephaestion",
+  "slug": "alexander-2004-hephaestion",
+  "name": "ヘファイスティオン",
+  "reading": "へふぁいすてぃおん",
+  "alternativeNames": [],
+  "workId": "alexander-2004",
+  "description": {
+    "text": "アレクサンドロスの幼なじみで、もっとも親しい友。自分たちをアキレウスとパトロクロスになぞらえる。アレクサンドロスがロクサネと結婚すると強い嫉妬を見せる。インドからの帰途にかかった病で死に、アレクサンドロスを深く悲しませる。",
+    "claimIds": ["alx04-hp-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "hephaestion",
+      "label": "アキレウスとパトロクロス",
+      "inWork": {
+        "text": "ヘファイスティオンがアレクサンドロスをアキレウスにたとえると、アレクサンドロスは、ヘファイスティオンは自分のパトロクロスだと答え、もし彼が先に死ねば自分もあとを追うと誓う。",
+        "claimIds": ["alx04-hp-work"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、アレクサンドロスはトロイアでアキレウスの墓に香油を注ぎ、生前に忠実な友を得たアキレウスを幸いだとたたえた。",
+        "claimIds": ["alx04-hp-myth-achilles"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "hephaestion",
+      "label": "友の死",
+      "inWork": {
+        "text": "ヘファイスティオンはインドから持ち帰ったチフスで死に、アレクサンドロスは深く悲しむ。",
+        "claimIds": ["alx04-hp-work"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、ヘファイスティオンが死ぬと、アレクサンドロスは悲嘆のあまり医師を磔にし、馬やラバのたてがみを切らせた。",
+        "claimIds": ["alx04-hp-myth-death"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史料の伝えるアレクサンドロスの悲嘆は激しく、本作もその深い絆を物語の軸にしている。一方、ロクサネへの嫉妬は、本作が人物関係を描くために加えた要素である。",
+      "claimIds": ["alx04-hp-myth-death", "alx04-hp-work", "alx04-hp-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "alx04-hp-work",
+      "text": "ヘファイスティオンはアレクサンドロスの幼なじみで、ヘファイスティオンがアレクサンドロスをアキレウスにたとえると、アレクサンドロスはヘファイスティオンこそ自分のパトロクロスだと答え、もしヘファイスティオンが先に死んだら、アキレウスがそうしたように自分もあとを追うと誓う。アレクサンドロスがロクサネと結婚すると、ヘファイスティオンは強い嫉妬を見せる。のちにヘファイスティオンはインドから持ち帰ったチフスで死に、アレクサンドロスを深く悲しませる。",
+      "classification": "creative",
+      "sourceIds": ["work-alexander-2004"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Alexander (2004 film)」の記述で確認。"
+    },
+    {
+      "id": "alx04-hp-myth-achilles",
+      "text": "アレクサンドロスはトロイアでアキレウスの墓石に香油を注ぎ、生前には忠実な友を、死後には名声を伝える偉大な詩人を得たアキレウスを幸いだとたたえた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 15"
+    },
+    {
+      "id": "alx04-hp-myth-death",
+      "text": "ヘファイスティオンがエクバタナで熱病により死ぬと、アレクサンドロスは悲嘆のあまり医師グラウキアスを磔にし、喪のしるしとして馬やラバのたてがみを切らせ、近隣の町の城壁を取り壊させた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 72章"
+    },
+    {
+      "id": "alx04-hp-cmp-1",
+      "text": "史料の伝えるアレクサンドロスの悲嘆は激しく、本作もその深い絆を物語の軸にしている。一方、ロクサネへの嫉妬は、本作が人物関係を描くために加えた要素である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-alexander-2004", "plutarch-lives"],
+  "articleIds": []
+}

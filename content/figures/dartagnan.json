@@ -1,0 +1,58 @@
+{
+  "id": "dartagnan",
+  "slug": "dartagnan",
+  "name": "ダルタニャン",
+  "reading": "だるたにゃん",
+  "originalName": "d'Artagnan",
+  "romanized": "d'Artagnan",
+  "alternativeNames": [],
+  "type": "fictional",
+  "roles": ["ガスコーニュの青年", "銃士"],
+  "mythologyIds": ["three-musketeers"],
+  "description": "アレクサンドル・デュマの小説『三銃士』（1844年）の主人公。銃士になる夢を抱いてガスコーニュから都パリに出てきた18歳の青年で、着いたその日に三銃士アトス・ポルトス・アラミスとそれぞれ決闘の約束をしてしまう。ところが決闘の場に枢機卿の護衛士が現れると、三人の側について戦い、彼らの仲間となった。実在の銃士隊長シャルル・ダルタニャンがモデルである。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ガスコーニュの若者"
+    },
+    {
+      "type": "paragraph",
+      "text": "物語は、18歳のダルタニャンが、黄色いみすぼらしい馬に乗って故郷ガスコーニュを出るところから始まります。父から渡されたのは、わずかな金と馬、そして銃士隊長トレヴィル殿への紹介状でした。",
+      "claimIds": ["fg-dartagnan-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "三つの決闘"
+    },
+    {
+      "type": "paragraph",
+      "text": "パリに着いたダルタニャンは、同じ日のうちに、アトス、ポルトス、アラミスの三人の銃士とそれぞれ決闘の約束をしてしまいます。ところが約束の場所に枢機卿の護衛士たちが現れると、ダルタニャンは三銃士の側について戦い、勝利します。これをきっかけに、四人は固い友情で結ばれました。",
+      "claimIds": ["fg-dartagnan-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-dartagnan-1",
+      "text": "18歳のダルタニャンは、黄色い馬に乗ってガスコーニュを出た。父は彼に、わずかな金と馬、銃士隊長トレヴィル殿への紹介状を与えた。",
+      "classification": "fact",
+      "sourceIds": ["dumas-three-musketeers"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三銃士』第1章"
+    },
+    {
+      "id": "fg-dartagnan-2",
+      "text": "ダルタニャンは同じ日にアトス、ポルトス、アラミスとそれぞれ決闘の約束をしたが、約束の場に枢機卿の護衛士たちが現れると、三銃士の側について戦い、ともに勝利した。",
+      "classification": "fact",
+      "sourceIds": ["dumas-three-musketeers"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三銃士』第4〜5章"
+    }
+  ],
+  "relatedFigureIds": ["milady"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["dumas-three-musketeers"],
+  "imageId": "figure-dartagnan"
+}

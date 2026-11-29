@@ -1,0 +1,86 @@
+{
+  "id": "hades-zagreus",
+  "slug": "hades-zagreus",
+  "name": "ザグレウス",
+  "reading": "ざぐれうす",
+  "alternativeNames": [],
+  "workId": "hades",
+  "description": {
+    "text": "冥界の王子で、プレイヤーが操作する主人公。冷たい父ハデスのもとを逃れ、人間の世界にいる母ペルセポネに会うため、冥界からの脱出に何度も挑む。",
+    "claimIds": ["hd-zg-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "zagreus",
+      "label": "ザグレウスの名",
+      "inWork": {
+        "text": "主人公ザグレウスは冥界の王子として描かれ、母はペルセポネとされる。",
+        "claimIds": ["hd-zg-work"]
+      },
+      "inMyth": {
+        "text": "ノンノスによれば、ザグレウスはゼウスが蛇の姿でペルセポネと交わって生まれた角のある子で、幼いうちにゼウスの玉座で雷を振りかざした。",
+        "claimIds": ["hd-zg-myth-birth"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "zagreus",
+      "label": "何度でもよみがえる",
+      "inWork": {
+        "text": "ザグレウスは倒されると、ステュクスの川に運ばれてハデスの館に戻り、再び脱出に挑む。",
+        "claimIds": ["hd-zg-work"]
+      },
+      "inMyth": {
+        "text": "ノンノスによれば、ザグレウスはティタンたちに八つ裂きにされた。のちにディオニュソスとして生まれ変わったとされる。",
+        "claimIds": ["hd-zg-myth-death"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のザグレウスはゼウスとペルセポネの子で、ティタンに殺されて生まれ変わる神である。本作は父をハデスに置き換え、死んでは冥界の館からやり直すゲームの仕組みに、死と再生の神話を重ねている。",
+      "claimIds": [
+        "hd-zg-myth-birth",
+        "hd-zg-myth-death",
+        "hd-zg-work",
+        "hd-zg-cmp-1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hd-zg-work",
+      "text": "プレイヤーは冥界の王子ザグレウスを操作する。ザグレウスは、愛情を示さない父ハデスのもとを逃れ、人間の世界にいる母ペルセポネに会うため、冥界からの脱出をめざす。体力が尽きると、ステュクスの川によってハデスの館に連れ戻され、そこから再び脱出に挑む。",
+      "classification": "creative",
+      "sourceIds": ["work-hades"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Hades (video game)」の記述で確認。"
+    },
+    {
+      "id": "hd-zg-myth-birth",
+      "text": "ゼウスは蛇の姿でペルセポネと交わり、角のある子ザグレウスが生まれた。幼いザグレウスはゼウスの玉座にのぼり、小さな手で雷を振りかざした。",
+      "classification": "fact",
+      "sourceIds": ["nonnus-dionysiaca"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ノンノス『ディオニュソス譚』第6巻155–168行"
+    },
+    {
+      "id": "hd-zg-myth-death",
+      "text": "ヘラにそそのかされたティタンたちは顔を石膏で白く塗って忍びより、鏡に映る自分の姿を見つめていたザグレウスに斬りつけた。ザグレウスはさまざまな姿に変じて抵抗したが、牡牛の姿のときに八つ裂きにされた。",
+      "classification": "fact",
+      "sourceIds": ["nonnus-dionysiaca"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ノンノス『ディオニュソス譚』第6巻169–205行"
+    },
+    {
+      "id": "hd-zg-cmp-1",
+      "text": "神話のザグレウスはゼウスとペルセポネの子で、ティタンに殺されて生まれ変わる神である。本作は父をハデスに置き換え、死んでは冥界の館からやり直すゲームの仕組みに、死と再生の神話を重ねている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-hades", "nonnus-dionysiaca"],
+  "articleIds": []
+}

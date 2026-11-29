@@ -1,0 +1,60 @@
+{
+  "id": "american-gods-mr-nancy",
+  "slug": "american-gods-mr-nancy",
+  "name": "ミスター・ナンシー",
+  "reading": "みすたー・なんしー",
+  "alternativeNames": ["アナンシ"],
+  "workId": "american-gods",
+  "description": {
+    "text": "ウェンズデイが集める古い神々のひとり。正体は西アフリカ・ガーナの民話に登場するトリックスターの蜘蛛の神アナンシ。人の愚かさをからかうのが好きで、昔からの物語どおりの性格をしている。",
+    "claimIds": ["amg-mn-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "anansi",
+      "label": "アナンシ",
+      "inWork": {
+        "text": "ミスター・ナンシーの正体は、ガーナの民話のトリックスターの蜘蛛の神アナンシ。人の愚かさをよくからかうのは、古い物語でのアナンシの性格をそのまま受け継いでいる。",
+        "claimIds": ["amg-mn-work"]
+      },
+      "inMyth": {
+        "text": "アシャンティの民話では、蜘蛛のクワク・アナンセは知恵と悪だくみで獣たちを捕らえ、天空神ニャメから物語を買い取った。それ以来、昔話は「蜘蛛の物語」と呼ばれる。",
+        "claimIds": ["amg-mn-myth-stories"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "民話のアナンシは、物語そのものの持ち主になった蜘蛛である。本作のミスター・ナンシーも、移民とともにアメリカに渡り、語り継がれることで生き延びてきた古い神として描かれている。",
+      "claimIds": ["amg-mn-myth-stories", "amg-mn-work", "amg-mn-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "amg-mn-work",
+      "text": "ミスター・ナンシーは、ガーナの民話に登場するトリックスターの蜘蛛の神アナンシ。人の愚かさをよくからかい、それは古い物語に繰り返し現れる彼の性格でもある。シャドウは、ウェンズデイに集められた古い神々のひとりとしてナンシーと出会い、仮釈放違反で逮捕されたあと、チェルノボグとナンシーの助けで脱出する。",
+      "classification": "creative",
+      "sourceIds": ["work-american-gods"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「American Gods」の記述で確認。"
+    },
+    {
+      "id": "amg-mn-myth-stories",
+      "text": "蜘蛛のクワク・アナンセは、天空神ニャメの持つ物語を買うため、ニシキヘビのオニニ、豹のオセボ、スズメバチのムモボロ、妖精ムモアティアを捕らえて差し出した。天空神は、それ以来物語を「蜘蛛の物語（アナンセセム）」と呼ぶと宣言した。",
+      "classification": "fact",
+      "sourceIds": ["rattray-akan-ashanti"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アカン＝アシャンティ民話集』第1話"
+    },
+    {
+      "id": "amg-mn-cmp-1",
+      "text": "民話のアナンシは、物語そのものの持ち主になった蜘蛛である。本作のミスター・ナンシーも、移民とともにアメリカに渡り、語り継がれることで生き延びてきた古い神として描かれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-american-gods", "rattray-akan-ashanti"],
+  "articleIds": []
+}

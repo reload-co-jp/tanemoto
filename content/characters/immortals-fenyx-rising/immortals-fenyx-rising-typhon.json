@@ -1,0 +1,89 @@
+{
+  "id": "immortals-fenyx-rising-typhon",
+  "slug": "immortals-fenyx-rising-typhon",
+  "name": "テュポン",
+  "reading": "てゅぽん",
+  "alternativeNames": ["テュポーン"],
+  "workId": "immortals-fenyx-rising",
+  "description": {
+    "text": "ゼウスによって長いあいだ山の下に封じられていた怪物。脱出してオリュンポスの神々を襲い、その神としての力を奪う。人間の世界とタルタロスのあいだの壁を壊し、世界を自分の思うままに作り変えようとする。",
+    "claimIds": ["ifr-ty-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "typhon",
+      "label": "ゼウスとの戦い",
+      "inWork": {
+        "text": "テュポンは、ゼウスに長く山の下に封じられていたが、脱出してオリュンポスの神々を襲い、神々からその力を奪う。ゼウスは逃げ出してプロメテウスに助けを求める。",
+        "claimIds": ["ifr-ty-work"]
+      },
+      "inMyth": {
+        "text": "ヘシオドスによれば、ゼウスは雷と稲妻を手にオリュンポスから飛びかかってテュポエウスの頭をすべて焼き、広大なタルタロスへ投げこんだ。",
+        "claimIds": ["ifr-ty-myth-defeat"]
+      }
+    },
+    {
+      "aspect": "appearance",
+      "figureId": "typhon",
+      "label": "神々をおびやかす怪物",
+      "inWork": {
+        "text": "テュポンは、アキレウスやヘラクレスら英雄たちの魂をも堕落させ、主人公フェニックスの前に立ちはだかる。",
+        "claimIds": ["ifr-ty-work-heroes"]
+      },
+      "inMyth": {
+        "text": "ヘシオドスによれば、テュポエウスの肩からは百の蛇の頭が生え、目からは火がほとばしった。ゼウスがすばやく気づかなければ、その日のうちに神々と人間の王になっていただろうという。",
+        "claimIds": ["ifr-ty-myth-birth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話では、テュポンを倒すのはゼウス自身である。本作では、力を奪われたゼウスに代わって、人間のフェニックスがテュポンに立ち向かう。",
+      "claimIds": ["ifr-ty-myth-defeat", "ifr-ty-work", "ifr-ty-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ifr-ty-work",
+      "text": "ゼウスによって長いあいだ山の下に封じられていたテュポンは脱出し、人間の世界とタルタロスのあいだの壁を壊して、世界を自分の姿に作り変えようとする。テュポンはオリュンポスの神々を襲い、神々からその本質を切り離して力を奪う。ゼウスは逃げてプロメテウスに会い、テュポンとの戦いへの協力を求める。",
+      "classification": "creative",
+      "sourceIds": ["work-immortals-fenyx-rising"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Immortals Fenyx Rising」の記述で確認。"
+    },
+    {
+      "id": "ifr-ty-work-heroes",
+      "text": "フェニックスは、テュポンによって堕落させられたアキレウス、アタランテ、ヘラクレス、オデュッセウスの魂を打ち破る。",
+      "classification": "creative",
+      "sourceIds": ["work-immortals-fenyx-rising"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Immortals Fenyx Rising」の記述で確認。"
+    },
+    {
+      "id": "ifr-ty-myth-defeat",
+      "text": "ヘシオドス『神統記』によれば、ゼウスは雷と稲妻を手にオリュンポスから飛びかかって怪物の頭をすべて焼き、打ち倒した。ゼウスは怒りのうちにテュポエウスを広大なタルタロスへ投げこんだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』853–868行"
+    },
+    {
+      "id": "ifr-ty-myth-birth",
+      "text": "ヘシオドス『神統記』によれば、ゼウスがティタンたちを天から追い払ったのち、大地はタルタロスと交わって末子テュポエウスを産んだ。肩からは百の蛇の頭が生え、目からは火がほとばしり、頭からはあらゆる声が出た。ゼウスがすばやく気づかなければ、その日テュポエウスは死すべき者と不死の者の王になっていただろう。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』820–838行"
+    },
+    {
+      "id": "ifr-ty-cmp-1",
+      "text": "神話では、テュポンを倒すのはゼウス自身である。本作では、力を奪われたゼウスに代わって、人間のフェニックスがテュポンに立ち向かう。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-immortals-fenyx-rising", "hesiod-theogony"],
+  "articleIds": []
+}

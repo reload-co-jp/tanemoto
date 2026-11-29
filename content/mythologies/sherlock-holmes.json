@@ -16,12 +16,13 @@
       "text": "ドイルは1893年の「最後の事件」でホームズを宿敵モリアーティとともに滝つぼに消し、シリーズを終わらせようとしましたが、読者の強い要望に応えて1903年に復活させました。ホームズは、日本の推理漫画をはじめ、無数の作品の探偵像の原型になっています。"
     }
   ],
-  "figureIds": ["sherlock-holmes", "moriarty"],
+  "figureIds": ["sherlock-holmes", "moriarty", "irene-adler"],
   "storyIds": ["holmes-meets-watson", "reichenbach-falls"],
   "sourceIds": [
     "doyle-study-in-scarlet",
     "doyle-sign-of-four",
-    "doyle-final-problem"
+    "doyle-final-problem",
+    "doyle-scandal-in-bohemia"
   ],
   "kind": "literature",
   "order": 21

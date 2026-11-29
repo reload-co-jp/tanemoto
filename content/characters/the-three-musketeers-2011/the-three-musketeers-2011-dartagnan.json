@@ -1,0 +1,81 @@
+{
+  "id": "the-three-musketeers-2011-dartagnan",
+  "slug": "the-three-musketeers-2011-dartagnan",
+  "name": "ダルタニアン",
+  "reading": "だるたにあん",
+  "alternativeNames": ["ダルタニャン"],
+  "workId": "the-three-musketeers-2011",
+  "description": {
+    "text": "銃士だった父にならって銃士になることを夢見て、ガスコーニュの村からパリに出てきた若者。ところが銃士隊はすでに解散させられていた。パリでアトス、ポルトス、アラミスに次々とぶつかって決闘を挑まれる。",
+    "claimIds": ["tm11-da-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "dartagnan",
+      "label": "三つの決闘",
+      "inWork": {
+        "text": "パリに着いたダルタニアンは、アトス、ポルトス、アラミスに別々に出会い、うっかり3人全員を怒らせて、それぞれと決闘することになる。",
+        "claimIds": ["tm11-da-work"]
+      },
+      "inMyth": {
+        "text": "原作でも、ダルタニャンは同じ日に三銃士それぞれと決闘の約束をするが、その場に枢機卿の護衛士たちが現れると、三銃士の側について戦った。",
+        "claimIds": ["tm11-da-myth-duels"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "dartagnan",
+      "label": "ガスコーニュからの旅立ち",
+      "inWork": {
+        "text": "ダルタニアンは、銃士だった父のようになりたいと願って故郷ガスコーニュを旅立つ。途中の宿で枢機卿の護衛隊長ロシュフォールに侮辱され、決闘を挑むが撃たれてしまう。",
+        "claimIds": ["tm11-da-work"]
+      },
+      "inMyth": {
+        "text": "原作のダルタニャンは、18歳で黄色い馬に乗ってガスコーニュを出た。父からは、わずかな金と馬、トレヴィル殿への紹介状を与えられた。",
+        "claimIds": ["tm11-da-myth-leave"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "出会いの場面は原作の筋をほぼなぞっている。一方で、本作は銃士隊がすでに解散しているという設定を加え、ダ・ヴィンチの設計図にもとづく飛行船が飛びかう冒険活劇に仕立てている。",
+      "claimIds": ["tm11-da-myth-duels", "tm11-da-work", "tm11-da-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "tm11-da-work",
+      "text": "1年後、ダルタニアンは銃士だった父のように銃士になることを願ってガスコーニュの村を出てパリに向かうが、銃士隊が解散させられたことを知る。途中の宿で、自分を侮辱した枢機卿リシュリューの護衛隊長ロシュフォールに決闘を挑むが、気をそらしたすきに撃たれてしまう。パリに着いたダルタニアンは、アトス、ポルトス、アラミスに別々に出会い、うっかり3人全員を怒らせてしまう。",
+      "classification": "creative",
+      "sourceIds": ["work-the-three-musketeers-2011"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Three Musketeers (2011 film)」の記述で確認。"
+    },
+    {
+      "id": "tm11-da-myth-duels",
+      "text": "ダルタニャンは同じ日にアトス、ポルトス、アラミスとそれぞれ決闘の約束をしたが、約束の場に枢機卿の護衛士たちが現れると、三銃士の側について戦い、ともに勝利した。",
+      "classification": "fact",
+      "sourceIds": ["dumas-three-musketeers"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三銃士』第4〜5章"
+    },
+    {
+      "id": "tm11-da-myth-leave",
+      "text": "18歳のダルタニャンは、黄色い馬に乗ってガスコーニュを出た。父は彼に、わずかな金と馬、銃士隊長トレヴィル殿への紹介状を与えた。",
+      "classification": "fact",
+      "sourceIds": ["dumas-three-musketeers"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三銃士』第1章"
+    },
+    {
+      "id": "tm11-da-cmp-1",
+      "text": "出会いの場面は原作の筋をほぼなぞっている。一方で、本作は銃士隊がすでに解散しているという設定を加え、ダ・ヴィンチの設計図にもとづく飛行船が飛びかう冒険活劇に仕立てている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-the-three-musketeers-2011", "dumas-three-musketeers"],
+  "articleIds": []
+}

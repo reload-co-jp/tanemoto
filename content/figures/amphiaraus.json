@@ -1,0 +1,58 @@
+{
+  "id": "amphiaraus",
+  "slug": "amphiaraus",
+  "name": "アムピアラオス",
+  "reading": "あむぴあらおす",
+  "originalName": "Ἀμφιάραος",
+  "romanized": "Amphiaraos",
+  "alternativeNames": ["アンピアラオス", "アンフィアラオス"],
+  "type": "hero",
+  "roles": ["予言者", "アルゴスの王", "テーバイ攻めの七将"],
+  "mythologyIds": ["greek"],
+  "description": "ギリシャ神話のアルゴスの予言者・英雄。テーバイ攻めの七将のひとり。予言の力で遠征が失敗し、アドラストス以外の全員が死ぬことを知っていたため出陣をこばんだが、黄金の首飾りで買収された妻エリピュレに説得され、やむなく加わった。敗走のさなか、ゼウスが雷で大地を裂き、戦車ごと地中に飲みこまれて姿を消した。のちに神託の神としてまつられた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "避けられない出陣"
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスによれば、アムピアラオスは予言者だったので、遠征に加われば、アドラストスを除いて全員が死ぬことを見通していました。しかしポリュネイケスが、ハルモニアの首飾りを妻エリピュレに贈って夫を説得させたため、出陣せざるをえなくなります。",
+      "claimIds": ["fg-amphiaraus-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "大地に消える"
+    },
+    {
+      "type": "paragraph",
+      "text": "テーバイの攻撃に敗れて逃げるアムピアラオスに、追っ手のペリクリュメノスが背中から斬りつけようとしたそのとき、ゼウスが雷を投げて大地を裂きました。アムピアラオスは戦車と御者もろとも、その裂け目に消えたといいます。",
+      "claimIds": ["fg-amphiaraus-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-amphiaraus-1",
+      "text": "アムピアラオスは予言者で、遠征に加わればアドラストスを除く全員が死ぬと見通して出陣をこばんだが、ポリュネイケスからハルモニアの首飾りを贈られた妻エリピュレに説得され、出陣することになった。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.6.2"
+    },
+    {
+      "id": "fg-amphiaraus-2",
+      "text": "敗走するアムピアラオスにペリクリュメノスが背後から斬りつけようとしたとき、ゼウスが雷を投げて大地を裂き、アムピアラオスは戦車と御者もろとも姿を消した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.6.8"
+    }
+  ],
+  "relatedFigureIds": ["heracles"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["apollodorus-library"],
+  "imageId": "figure-amphiaraus"
+}
