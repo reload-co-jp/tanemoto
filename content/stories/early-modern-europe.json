@@ -1,0 +1,47 @@
+[
+  {
+    "id": "blackbeard-last-fight",
+    "title": "黒髭の最期",
+    "mythologyIds": ["early-modern-europe"],
+    "figureIds": ["blackbeard"],
+    "summary": "1718年11月、ノースカロライナのオクラコーク島沖に潜んでいた黒髭は、ヴァージニア総督が差し向けたメイナード大尉の2隻のスループ船に襲われた。黒髭は乗り込んで白兵戦をいどみ、メイナードと斬り結んだが、5発の銃弾と20か所の切り傷を受けて倒れた。その首はメイナードの船の舳先に吊るされた。",
+    "sourceIds": ["johnson-general-history-pyrates"],
+    "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+  },
+  {
+    "id": "drakes-circumnavigation",
+    "title": "ドレイクの世界周航",
+    "mythologyIds": ["early-modern-europe"],
+    "figureIds": ["francis-drake"],
+    "summary": "1577年、ドレイクは5隻の船隊を率いてプリマスを出航した。マゼラン海峡を抜けて太平洋に出ると、南米西岸でスペインの港や船を襲い、財宝船カカフエゴを捕らえた。北米西岸に上陸してその地をノヴァ・アルビオンと名づけたのち、太平洋とインド洋を横断し、1580年9月にプリマスへ帰り着いた。",
+    "sourceIds": ["hakluyt-famous-voyage"],
+    "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』"
+  },
+  {
+    "id": "mona-lisa-smile",
+    "title": "モナ・リザの微笑み",
+    "mythologyIds": ["early-modern-europe"],
+    "figureIds": ["leonardo-da-vinci"],
+    "summary": "レオナルドは、フィレンツェの商人フランチェスコ・デル・ジョコンドの妻モナ・リザの肖像を描き始め、4年かけてもなお未完のまま残した。描いている間、レオナルドは歌い手や楽士、道化を呼んで彼女を楽しませ、肖像画にありがちな憂いを帯びた表情にならないようにした。そのため、この肖像の微笑みは人間のものというより神のもののように見えた、とヴァザーリは記す。",
+    "sourceIds": ["vasari-lives"],
+    "sourceLocation": "『美術家列伝』レオナルド・ダ・ヴィンチ伝"
+  },
+  {
+    "id": "death-of-leonardo",
+    "title": "レオナルドの臨終",
+    "mythologyIds": ["early-modern-europe"],
+    "figureIds": ["leonardo-da-vinci"],
+    "summary": "晩年のレオナルドはフランスに移り、国王フランソワ1世に厚遇された。ヴァザーリによれば、病に伏したレオナルドを見舞った王がその頭を両腕に抱いたとき、レオナルドは発作を起こし、王の腕の中で息を引き取ったという。この逸話は史実としては疑われている。",
+    "sourceIds": ["vasari-lives"],
+    "sourceLocation": "『美術家列伝』レオナルド・ダ・ヴィンチ伝"
+  },
+  {
+    "id": "let-them-eat-brioche",
+    "title": "「ブリオッシュを食べればいい」",
+    "mythologyIds": ["early-modern-europe"],
+    "figureIds": ["marie-antoinette"],
+    "summary": "ルソーは自伝『告白』の中で、盗んだワインに添えるパンを買いに行こうとして、身なりがよすぎてパン屋に入りづらかったときのことを書いている。そのとき彼は、農民にパンがないと聞いて「それならブリオッシュを食べればいい」と答えた「さる大公妃」の言葉を思い出したという。のちにこの言葉はマリー・アントワネットのものとして広まったが、彼女が言ったという証拠はない。",
+    "sourceIds": ["rousseau-confessions"],
+    "sourceLocation": "『告白』第6巻"
+  }
+]

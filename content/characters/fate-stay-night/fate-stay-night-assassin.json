@@ -1,0 +1,93 @@
+{
+  "id": "fate-stay-night-assassin",
+  "slug": "fate-stay-night-assassin",
+  "name": "アサシン",
+  "reading": "あさしん",
+  "alternativeNames": ["佐々木小次郎"],
+  "workId": "fate-stay-night",
+  "description": {
+    "text": "キャスターが柳洞寺の山門を依り代に呼び出した、侍姿のサーヴァント。真名は佐々木小次郎だが、その正体は、佐々木小次郎という架空の英霊の殻をかぶった無名の剣士の亡霊。山門を離れられず、門の守りを命じられている。",
+    "claimIds": ["fsn-as-work"]
+  },
+  "nameOrigin": {
+    "text": "巌流島で宮本武蔵と戦ったとされる剣客・佐々木小次郎から。",
+    "claimIds": ["fsn-as-work", "fsn-as-myth-name"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "sasaki-kojiro",
+      "label": "「佐々木小次郎」という名",
+      "inWork": {
+        "text": "作中世界では佐々木小次郎は架空の人物で、アサシンは、その役を演じるのにもっとも適した無名の剣士の亡霊が、佐々木小次郎の殻をかぶった存在とされる。",
+        "claimIds": ["fsn-as-work"]
+      },
+      "inMyth": {
+        "text": "もっとも古い小倉碑文では、武蔵の相手は「岩流」とだけ記される。「佐々木小次郎」という姓名がそろうのは、決闘から160年あまりのちの『二天記』の注釈である。",
+        "claimIds": ["fsn-as-myth-name"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "sasaki-kojiro",
+      "label": "長い太刀",
+      "inWork": {
+        "text": "得物は5尺あまりの長い刀で、魔力を使わずに3つの斬撃をまったく同時に繰り出す秘剣「燕返し」を編み出している。",
+        "claimIds": ["fsn-as-work-sword"]
+      },
+      "inMyth": {
+        "text": "『二天記』では、小次郎は刃渡り三尺あまりの太刀を用い、武蔵は櫂を削った大きな木刀でこれを破ったとされる。",
+        "claimIds": ["fsn-as-myth-sword"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史料のうえでも、「岩流」の実像はほとんどわからず、姓名や長い太刀のイメージは後世の伝記で形づくられた。名前だけが先にあって中身は無名の剣士、という本作の設定は、その空白をうまく作品に取りこんでいる。",
+      "claimIds": ["fsn-as-myth-name", "fsn-as-work", "fsn-as-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fsn-as-work",
+      "text": "アサシンは、キャスターのルール違反によって、柳洞寺の山門を依り代に「マスターが存在しない」状態で召喚されたサーヴァントで、侍姿をしている。英霊としての真名は佐々木小次郎だが、作中世界では佐々木小次郎は架空の人物であり、彼を演じるのにもっとも適した無名の剣士の亡霊が、佐々木小次郎という架空の英霊の殻をかぶった存在である。依り代となった山門を離れることができないため、山門の護りを命じられている。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-stay-night"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+    },
+    {
+      "id": "fsn-as-work-sword",
+      "text": "アサシンの得物は5尺あまりの刀で、宝具は持たないが、磨き抜かれた剣技は「多重次元屈折現象」と呼ばれる魔法域に達し、魔力を使わず、まったく同時に3つの斬撃を繰り出す必殺の「燕返し」を編み出している。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-stay-night"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+    },
+    {
+      "id": "fsn-as-myth-name",
+      "text": "『二天記』の本文では決闘の相手を「岩流小次郎」、注釈では「佐々木小次郎」と記す。小倉碑文では相手は「岩流」とのみ記されている。",
+      "classification": "fact",
+      "sourceIds": ["nitenki", "kokura-hibun"],
+      "verificationStatus": "verified",
+      "sourceLocation": "nitenki: 『二天記』巌流島の決闘の条（本文・注釈）、kokura-hibun: 小倉碑文（巌流島の決闘の条）"
+    },
+    {
+      "id": "fsn-as-myth-sword",
+      "text": "小次郎は刃渡り三尺あまりの太刀を用い、武蔵は櫂を削った大きな木刀でこれを破った。",
+      "classification": "fact",
+      "sourceIds": ["nitenki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『二天記』巌流島の決闘の条"
+    },
+    {
+      "id": "fsn-as-cmp-1",
+      "text": "史料のうえでも、「岩流」の実像はほとんどわからず、姓名や長い太刀のイメージは後世の伝記で形づくられた。名前だけが先にあって中身は無名の剣士、という本作の設定は、その空白をうまく作品に取りこんでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-fate-stay-night", "nitenki", "kokura-hibun"],
+  "articleIds": []
+}

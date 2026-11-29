@@ -1,0 +1,47 @@
+[
+  {
+    "id": "battle-of-okehazama",
+    "title": "桶狭間の戦い",
+    "mythologyIds": ["early-modern-japan"],
+    "figureIds": ["oda-nobunaga"],
+    "summary": "永禄3年（1560年）5月、今川義元の大軍が尾張に攻め込み、丸根・鷲津の砦が攻撃された。知らせを受けた信長は「人間五十年、下天の内をくらぶれば、夢幻の如くなり」と敦盛を舞い、具足をつけて清洲城を飛び出した。熱田を経て兵を集めた信長は、桶狭間で義元の本隊を攻め、義元を討ち取った。",
+    "sourceIds": ["shincho-koki"],
+    "sourceLocation": "『信長公記』首巻「今川義元討死の事」"
+  },
+  {
+    "id": "honnoji-incident",
+    "title": "本能寺の変",
+    "mythologyIds": ["early-modern-japan"],
+    "figureIds": ["oda-nobunaga"],
+    "summary": "天正10年（1582年）6月2日の明け方、明智光秀の軍勢が京都の本能寺を囲んだ。謀反と知った信長は、誰の企てかを問い、明智の手の者と聞くと「是非に及ばず」と言った。弓と槍で戦ったが肘に傷を負い、女たちを逃がしたのち、火のかかった御殿の奥で自害した。",
+    "sourceIds": ["shincho-koki"],
+    "sourceLocation": "『信長公記』巻十五「信長公本能寺にて御腹めされ候事」"
+  },
+  {
+    "id": "musashi-sixty-duels",
+    "title": "武蔵の六十余度の勝負",
+    "mythologyIds": ["early-modern-japan"],
+    "figureIds": ["miyamoto-musashi"],
+    "summary": "武蔵は『五輪書』で、13歳で新当流の有馬喜兵衛に初めて勝ち、16歳で但馬の秋山という兵法者に勝ち、21歳で都に上って天下の兵法者と勝負したと記す。28、29歳までに60回あまり勝負して一度も負けなかったが、30歳を過ぎて振り返ると、それは兵法を極めたからではなかったと悟り、さらに道を求めて50歳のころに兵法の道にかなったという。",
+    "sourceIds": ["gorin-no-sho"],
+    "sourceLocation": "『五輪書』地の巻 序"
+  },
+  {
+    "id": "duel-at-ganryujima",
+    "title": "巌流島の決闘",
+    "mythologyIds": ["early-modern-japan"],
+    "figureIds": ["miyamoto-musashi", "sasaki-kojiro"],
+    "summary": "慶長17年（1612年）、長門と豊前の間に浮かぶ舟島で、宮本武蔵と「岩流」と呼ばれる剣客が決闘した。小倉碑文によれば、岩流は三尺の白刃を手に挑んだが、武蔵は木刀の一撃でこれを倒した。のちの『二天記』では、相手は佐々木小次郎という名で語られ、武蔵は櫂を削った大きな木刀で、小次郎の三尺あまりの太刀を破ったとされる。舟島はのちに「巌流島」と呼ばれるようになった。",
+    "sourceIds": ["kokura-hibun", "nitenki"],
+    "sourceLocation": "小倉碑文（巌流島の決闘の条）、『二天記』巌流島の決闘の条"
+  },
+  {
+    "id": "shimabara-rebellion",
+    "title": "島原・天草一揆",
+    "mythologyIds": ["early-modern-japan"],
+    "figureIds": ["amakusa-shiro"],
+    "summary": "寛永14年（1637年）、島原と天草の農民やキリシタンが重い年貢と弾圧に耐えかねて蜂起し、少年・天草四郎を総大将に担いで、廃城となっていた原城に籠城した。城内には「益田四郎　ふらんしすこ」の名で掟書が出された。3か月におよぶ籠城ののち、寛永15年2月の幕府軍の総攻撃で原城は落ち、細川勢が四郎の家を火矢で焼き、出てきた四郎を討ち取った。",
+    "sourceIds": ["shiro-hattosho", "hosokawa-tadatoshi-letter-1638"],
+    "sourceLocation": "四郎法度書（寛永15年2月1日付）、細川忠利書状（1638年3月1日付）"
+  }
+]

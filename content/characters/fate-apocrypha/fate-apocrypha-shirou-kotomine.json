@@ -1,0 +1,97 @@
+{
+  "id": "fate-apocrypha-shirou-kotomine",
+  "slug": "fate-apocrypha-shirou-kotomine",
+  "name": "シロウ・コトミネ",
+  "reading": "しろう・ことみね",
+  "alternativeNames": ["天草四郎時貞", "赤のアサシンのマスター"],
+  "workId": "fate-apocrypha",
+  "description": {
+    "text": "赤のアサシンのマスターで、聖堂教会から派遣された監督役を兼ねる若い神父。その正体は人間ではなく、第三次聖杯戦争で召喚されたルーラーのサーヴァント、天草四郎時貞。60年にわたって次の聖杯戦争を待ち続け、聖杯による「全人類の救済」を願う。",
+    "claimIds": ["fapo-sk-work"]
+  },
+  "nameOrigin": {
+    "text": "真名は、島原・天草一揆の総大将となった天草四郎時貞。",
+    "claimIds": ["fapo-sk-work", "fapo-sk-myth-hatto"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "amakusa-shiro",
+      "label": "天草四郎時貞",
+      "inWork": {
+        "text": "シロウ・コトミネの正体は、第三次聖杯戦争でアインツベルンが召喚したルーラーのサーヴァント、天草四郎時貞。大聖杯に触れて受肉し、監督役の言峰璃正の養子となって60年を過ごした。",
+        "claimIds": ["fapo-sk-work"]
+      },
+      "inMyth": {
+        "text": "原城に籠城した一揆勢には、寛永15年2月1日付で「益田四郎　ふらんしすこ」の名で掟書が出された。",
+        "claimIds": ["fapo-sk-myth-hatto"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "amakusa-shiro",
+      "label": "奇跡を成した両腕",
+      "inWork": {
+        "text": "生前に多くの奇跡を成したという両手が昇華された宝具「右腕・悪逆捕食」「左腕・天恵基盤」を持ち、あらゆる魔術基盤に接続できる。",
+        "claimIds": ["fapo-sk-work-arms"]
+      },
+      "inMyth": {
+        "text": "寛永15年、幕府軍の総攻撃で原城は落ち、細川勢が四郎の家を火矢で焼き、出てきたところを神野佐左衛門が討ち取った。",
+        "claimIds": ["fapo-sk-myth-death"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の四郎は、10代半ばで一揆の総大将に担がれ、原城で討ち取られた。本作は、救われなかった人々の記憶を背負った四郎が、聖杯で「全人類の救済」をめざすという筋立てで、その生涯を描き直している。",
+      "claimIds": ["fapo-sk-myth-death", "fapo-sk-work", "fapo-sk-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fapo-sk-work",
+      "text": "シロウ・コトミネは赤のアサシンのマスターで、聖堂教会から派遣された監督役を兼任する若い神父。その正体は人間ではなく16体目のサーヴァントで、第三次聖杯戦争にてアインツベルンが召喚したルーラーのサーヴァント、天草四郎時貞である。大聖杯に触れて受肉し、監督役の言峰璃正の支援を受けて養子の立場を得て、60年もの間次の聖杯戦争を待ち続けていた。聖杯にかける願いは「全人類の救済」だという。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+    },
+    {
+      "id": "fapo-sk-work-arms",
+      "text": "シロウ・コトミネは、生前に多くの奇跡を成したという両手が昇華された宝具「右腕・悪逆捕食（ライトハンド・イヴィルイーター）」と「左腕・天恵基盤（レフトハンド・キサナドゥマトリクス）」を持ち、古今東西のあらゆる魔術基盤に接続することで、あらゆる魔術の行使を可能とする。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+    },
+    {
+      "id": "fapo-sk-myth-hatto",
+      "text": "原城に籠城した一揆勢に対し、寛永15年2月1日付で「益田四郎　ふらんしすこ」の名義の掟書が出された。",
+      "classification": "fact",
+      "sourceIds": ["shiro-hattosho"],
+      "verificationStatus": "verified",
+      "sourceLocation": "四郎法度書（寛永15年2月1日付）"
+    },
+    {
+      "id": "fapo-sk-myth-death",
+      "text": "原城に乗り込んだ細川勢が四郎の家を火矢で焼き、出てきたところを神野佐左衛門が討ち取った。",
+      "classification": "fact",
+      "sourceIds": ["hosokawa-tadatoshi-letter-1638"],
+      "verificationStatus": "verified",
+      "sourceLocation": "細川忠利書状（1638年3月1日付、木下延俊宛）"
+    },
+    {
+      "id": "fapo-sk-cmp-1",
+      "text": "史実の四郎は、10代半ばで一揆の総大将に担がれ、原城で討ち取られた。本作は、救われなかった人々の記憶を背負った四郎が、聖杯で「全人類の救済」をめざすという筋立てで、その生涯を描き直している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-fate-apocrypha",
+    "shiro-hattosho",
+    "hosokawa-tadatoshi-letter-1638"
+  ],
+  "articleIds": []
+}

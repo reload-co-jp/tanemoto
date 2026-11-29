@@ -1,0 +1,56 @@
+{
+  "id": "oda-nobunaga",
+  "slug": "oda-nobunaga",
+  "name": "織田信長",
+  "reading": "おだのぶなが",
+  "alternativeNames": ["上総介", "右府", "第六天魔王"],
+  "type": "historical",
+  "roles": ["戦国大名", "天下人"],
+  "mythologyIds": ["early-modern-japan"],
+  "description": "尾張の戦国大名（1534〜1582年）。永禄3年（1560年）の桶狭間の戦いで今川義元を討って名を上げ、足利義昭を奉じて上洛。「天下布武」の印を用い、鉄砲の大量運用や楽市楽座などで知られる。天正10年（1582年）、京都の本能寺で家臣の明智光秀に襲われて自害した。家臣・太田牛一の『信長公記』が、その生涯を伝える基本的な史料である。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "桶狭間へ"
+    },
+    {
+      "type": "paragraph",
+      "text": "今川義元の大軍が尾張に攻め込み、丸根・鷲津の砦が攻撃されたという知らせを受けると、信長は幸若舞「敦盛」の一節「人間五十年、下天の内をくらぶれば、夢幻の如くなり」を舞い、具足をつけて清洲城から出陣しました。わずかな供だけを連れて駆け出した信長は、熱田を経て兵を集め、桶狭間で義元を討ち取ります。",
+      "claimIds": ["fg-oda-nobunaga-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "是非に及ばず"
+    },
+    {
+      "type": "paragraph",
+      "text": "天正10年6月2日の明け方、信長が宿所にしていた本能寺を明智光秀の軍勢が囲みました。物音を聞いた信長は「謀反か、誰のしわざか」と問い、森蘭丸が「明智の手の者と見えます」と答えると、「是非に及ばず」と言ったといいます。信長は弓を取り、弦が切れると槍で戦いましたが、肘に傷を負うと女たちを逃がし、火の回る御殿の奥で自害しました。",
+      "claimIds": ["fg-oda-nobunaga-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-oda-nobunaga-1",
+      "text": "丸根・鷲津の砦が攻撃されたとの知らせを受けた信長は、「人間五十年、下天の内をくらぶれば、夢幻の如くなり」と敦盛を舞い、具足をつけて清洲城から出陣した。桶狭間で今川義元を討ち取った。",
+      "classification": "fact",
+      "sourceIds": ["shincho-koki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『信長公記』首巻「今川義元討死の事」"
+    },
+    {
+      "id": "fg-oda-nobunaga-2",
+      "text": "本能寺を明智光秀の軍勢に囲まれた信長は、謀反と知って誰の企てかと問い、明智の手の者と聞くと「是非に及ばず」と言った。弓で戦い、弦が切れると槍で戦ったが、肘に傷を負って退き、女たちを逃がしたのち、御殿の奥で自害した。",
+      "classification": "fact",
+      "sourceIds": ["shincho-koki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『信長公記』巻十五「信長公本能寺にて御腹めされ候事」"
+    }
+  ],
+  "relatedFigureIds": ["miyamoto-musashi"],
+  "relatedStoryIds": ["battle-of-okehazama", "honnoji-incident"],
+  "articleIds": [],
+  "sourceIds": ["shincho-koki"],
+  "imageId": "figure-oda-nobunaga"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "fate-grand-order-da-vinci",
+  "slug": "fate-grand-order-da-vinci",
+  "name": "レオナルド・ダ・ヴィンチ",
+  "reading": "れおなるど・だ・う゛ぃんち",
+  "alternativeNames": ["ダ・ヴィンチちゃん", "キャスター"],
+  "workId": "fate-grand-order",
+  "description": {
+    "text": "キャスターのサーヴァントで、「ダ・ヴィンチちゃん」と呼ばれる。カルデアが過去に召喚に成功したサーヴァントの1体で、技術開発部部長として常駐し、主人公たちを頭脳面で支える。生前は男性だが、モナ・リザへの愛好が高じて、自らの体をモナ・リザを模した美女の姿にしている。",
+    "claimIds": ["fgo-dv-work"]
+  },
+  "nameOrigin": {
+    "text": "ルネサンスの画家・発明家レオナルド・ダ・ヴィンチ。",
+    "claimIds": ["fgo-dv-work", "fgo-dv-myth-mona"]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "leonardo-da-vinci",
+      "label": "モナ・リザの姿",
+      "inWork": {
+        "text": "生前の性別は史実と同じく男性だが、モナ・リザへの愛好が高じて、サーヴァントとなった際に自らの全身をモナ・リザを模した美女の姿に作り変えている。",
+        "claimIds": ["fgo-dv-work"]
+      },
+      "inMyth": {
+        "text": "ヴァザーリによれば、レオナルドはモナ・リザの肖像を4年かけて描き、未完のまま残した。描く間は楽士や道化を呼んで彼女を楽しませ、憂いのない表情を描こうとした。",
+        "claimIds": ["fgo-dv-myth-mona"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "leonardo-da-vinci",
+      "label": "万能の天才",
+      "inWork": {
+        "text": "並外れた才知にあふれ、カルデアの技術開発部部長として、回収した聖杯の管理・分析や通信による支援を担う。",
+        "claimIds": ["fgo-dv-work"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ヴァザーリは、レオナルドがモナ・リザを何年も手元で描き続けたと伝える。本作は、その執着を「自分がモナ・リザになる」という大胆な設定に変えている。",
+      "claimIds": ["fgo-dv-myth-mona", "fgo-dv-work", "fgo-dv-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fgo-dv-work",
+      "text": "レオナルド・ダ・ヴィンチはキャスターのサーヴァントで、ダ・ヴィンチちゃんと呼ばれることが多い。「カルデア」が過去に召喚に成功したサーヴァント3体のうちの1体で、技術開発部部長として常駐し、聖杯などの管理・分析や、通信による頭脳面でのサポートを担当する。並外れた才知にあふれるが性格には難がある変人。生前の性別は史実と同様に男性だが、モナ・リザへの愛好が高じて、サーヴァントとなった際に自らの全身をモナ・リザを模した美女の姿にしている。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「Fate/Grand Order」「Fate/Grand Orderの登場キャラクター」の記述で確認。"
+    },
+    {
+      "id": "fgo-dv-myth-mona",
+      "text": "レオナルドはフランチェスコ・デル・ジョコンドの妻モナ・リザの肖像を4年かけて描き、未完のまま残した。描く間は歌い手や楽士、道化を呼んで彼女を楽しませ、憂いを帯びた表情にならないようにした。",
+      "classification": "fact",
+      "sourceIds": ["vasari-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『美術家列伝』レオナルド・ダ・ヴィンチ伝"
+    },
+    {
+      "id": "fgo-dv-cmp-1",
+      "text": "ヴァザーリは、レオナルドがモナ・リザを何年も手元で描き続けたと伝える。本作は、その執着を「自分がモナ・リザになる」という大胆な設定に変えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-fate-grand-order", "vasari-lives"],
+  "articleIds": []
+}

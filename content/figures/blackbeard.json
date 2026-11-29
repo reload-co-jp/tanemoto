@@ -1,0 +1,58 @@
+{
+  "id": "blackbeard",
+  "slug": "blackbeard",
+  "name": "黒髭",
+  "reading": "くろひげ",
+  "originalName": "Blackbeard",
+  "romanized": "Edward Teach",
+  "alternativeNames": ["エドワード・ティーチ", "エドワード・サッチ"],
+  "type": "historical",
+  "roles": ["海賊"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "18世紀初めにカリブ海と北米植民地の沿岸を荒らしたイギリスの海賊（1680年頃〜1718年）。本名はエドワード・ティーチ（サッチとも）。奪ったフランスの奴隷船を「アン女王の復讐号」と名づけて旗艦とし、1718年にはサウスカロライナのチャールストン港を封鎖した。同年、ノースカロライナのオクラコーク島沖で、イギリス海軍のメイナード大尉の部隊との戦いで死んだ。長い黒ひげと恐ろしい風貌で、「海賊」のイメージを決定づけた人物のひとり。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "地獄から来た怒りの化身"
+    },
+    {
+      "type": "paragraph",
+      "text": "ジョンソンの『海賊史』によれば、黒髭という名は、顔をおおうほどの長い黒ひげに由来します。ひげはリボンで細い束に編まれ、戦いのときには肩から吊った帯に3対のピストルを下げ、帽子の下に火のついた導火線を差していました。その姿は、地獄から来た怒りの化身でもこれ以上恐ろしくは想像できないほどだったといいます。",
+      "claimIds": ["fg-blackbeard-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "オクラコークの最期"
+    },
+    {
+      "type": "paragraph",
+      "text": "1718年11月、黒髭はオクラコーク島沖でメイナード大尉の部隊と戦いました。『海賊史』によれば、黒髭は5発の銃弾と20か所の深い切り傷を受けてようやく倒れ、その首は船の舳先に吊るされたといいます。",
+      "claimIds": ["fg-blackbeard-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-blackbeard-1",
+      "text": "黒髭の名は、顔をおおう長い黒ひげに由来する。ひげはリボンで小さな束に編まれ、戦いのときには肩から吊った帯に3対のピストルを下げ、帽子の下に火のついた導火線を差していた。その姿は地獄の怒りの化身でもこれ以上恐ろしくは想像できないほどだったと記される。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+    },
+    {
+      "id": "fg-blackbeard-2",
+      "text": "1718年、オクラコーク島沖でメイナード大尉の部隊と戦った黒髭は、5発の銃弾と20か所の切り傷を受けて倒れ、その首はメイナードの船の舳先に吊るされた。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+    }
+  ],
+  "relatedFigureIds": ["francis-drake"],
+  "relatedStoryIds": ["blackbeard-last-fight"],
+  "articleIds": [],
+  "sourceIds": ["johnson-general-history-pyrates"],
+  "imageId": "figure-blackbeard"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "early-modern-europe",
+  "slug": "early-modern-europe",
+  "name": "近世ヨーロッパの偉人",
+  "reading": "きんせいよーろっぱのいじん",
+  "region": "イタリア・イギリス・フランス・カリブ海",
+  "period": "15〜18世紀（ルネサンス〜フランス革命）の人物。伝記や航海記、同時代の記録が残る",
+  "description": "モナ・リザを描いた万能の人レオナルド・ダ・ヴィンチ。世界をひと回りした私掠船長フランシス・ドレイク。帽子の下に火のついた導火線を差した海賊・黒髭。ギロチンに散った王妃マリー・アントワネット。ルネサンスから革命の時代まで、伝説に彩られた近世ヨーロッパの人物たち。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "ここで紹介する人物は、実在した歴史上の人物です。レオナルドについてはヴァザーリの『美術家列伝』が、ドレイクについてはハクルートが集めた航海記が、黒髭についてはチャールズ・ジョンソンの『海賊史』が、彼らの姿を伝える古典的な記録です。"
+    },
+    {
+      "type": "paragraph",
+      "text": "ただし、こうした記録には伝聞や誇張も含まれ、「パンがなければお菓子を」のように、まったく別の出典から本人の言葉とされるようになった話もあります。タネトモでは、記録が伝える姿と、のちの物語や作品での姿を分けて紹介します。"
+    }
+  ],
+  "figureIds": [
+    "blackbeard",
+    "francis-drake",
+    "leonardo-da-vinci",
+    "marie-antoinette"
+  ],
+  "storyIds": [
+    "blackbeard-last-fight",
+    "drakes-circumnavigation",
+    "mona-lisa-smile",
+    "death-of-leonardo",
+    "let-them-eat-brioche"
+  ],
+  "sourceIds": [
+    "johnson-general-history-pyrates",
+    "hakluyt-famous-voyage",
+    "vasari-lives",
+    "rousseau-confessions"
+  ],
+  "kind": "history",
+  "order": 34
+}

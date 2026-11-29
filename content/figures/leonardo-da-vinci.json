@@ -1,0 +1,58 @@
+{
+  "id": "leonardo-da-vinci",
+  "slug": "leonardo-da-vinci",
+  "name": "レオナルド・ダ・ヴィンチ",
+  "reading": "れおなるど・だ・う゛ぃんち",
+  "originalName": "Leonardo da Vinci",
+  "romanized": "Leonardo da Vinci",
+  "alternativeNames": ["レオナルド", "ダ・ヴィンチ"],
+  "type": "historical",
+  "roles": ["画家", "発明家", "万能の人"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "イタリア・ルネサンスの画家・技術者・科学者（1452〜1519年）。フィレンツェ近郊のヴィンチ村に生まれ、ヴェロッキオの工房で学んだ。『最後の晩餐』『モナ・リザ』などの絵画のほか、解剖学、飛行機械、兵器、水力などにわたる膨大な手稿を残し、「万能の人」の典型とされる。晩年はフランス王フランソワ1世に招かれ、アンボワーズ近郊のクロ・リュセで没した。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "モナ・リザの微笑み"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヴァザーリの『美術家列伝』によれば、レオナルドはフランチェスコ・デル・ジョコンドの妻モナ・リザの肖像を4年かけて描き、未完のまま残しました。描いている間は、歌い手や楽士、道化を呼んで彼女を楽しませ、肖像画にありがちな沈んだ表情にならないようにしたといいます。",
+      "claimIds": ["fg-leonardo-da-vinci-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "王の腕の中で"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヴァザーリは、レオナルドの臨終に居合わせたフランス王フランソワ1世が、その頭を両腕に抱き、レオナルドは王の腕の中で息を引き取ったと伝えています。ただし、この逸話の真偽は疑われています。",
+      "claimIds": ["fg-leonardo-da-vinci-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-leonardo-da-vinci-1",
+      "text": "レオナルドはフランチェスコ・デル・ジョコンドの妻モナ・リザの肖像を4年かけて描き、未完のまま残した。描く間は歌い手や楽士、道化を呼んで彼女を楽しませ、憂いを帯びた表情にならないようにした。",
+      "classification": "fact",
+      "sourceIds": ["vasari-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『美術家列伝』レオナルド・ダ・ヴィンチ伝"
+    },
+    {
+      "id": "fg-leonardo-da-vinci-2",
+      "text": "臨終の床で、フランソワ1世がレオナルドの頭を両腕で抱き、レオナルドは王の腕の中で息を引き取ったと記される。",
+      "classification": "fact",
+      "sourceIds": ["vasari-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『美術家列伝』レオナルド・ダ・ヴィンチ伝"
+    }
+  ],
+  "relatedFigureIds": ["marie-antoinette"],
+  "relatedStoryIds": ["mona-lisa-smile", "death-of-leonardo"],
+  "articleIds": [],
+  "sourceIds": ["vasari-lives"],
+  "imageId": "figure-leonardo-da-vinci"
+}

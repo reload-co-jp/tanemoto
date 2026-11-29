@@ -1,0 +1,56 @@
+{
+  "id": "amakusa-shiro",
+  "slug": "amakusa-shiro",
+  "name": "天草四郎",
+  "reading": "あまくさしろう",
+  "alternativeNames": ["益田四郎時貞", "天草四郎時貞", "フランシスコ"],
+  "type": "historical",
+  "roles": ["島原・天草一揆の総大将", "キリシタン"],
+  "mythologyIds": ["early-modern-japan"],
+  "description": "江戸時代初期のキリシタンの少年（1621年頃?〜1638年）。本名は益田時貞、洗礼名はフランシスコ。寛永14年（1637年）に起きた島原・天草一揆で、10代半ばにして一揆勢の総大将に担がれ、廃城となっていた原城に籠城した。幕府軍の総攻撃で寛永15年（1638年）に原城が落ち、四郎も討ち取られた。奇跡を起こす少年として語られ、のちに多くの物語の題材となった。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ふらんしすこの掟"
+    },
+    {
+      "type": "paragraph",
+      "text": "原城に籠城した一揆勢には、寛永15年2月1日付で「益田四郎　ふらんしすこ」の名で掟書が出されました。四郎法度書と呼ばれるこの文書は、四郎が一揆勢の信仰の中心として掲げられていたことを示しています。",
+      "claimIds": ["fg-amakusa-shiro-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原城の落城"
+    },
+    {
+      "type": "paragraph",
+      "text": "寛永15年2月、幕府軍の総攻撃で原城は落ちました。攻め手に加わった熊本藩主・細川忠利は、木下延俊に宛てた書状で、細川勢が四郎の家を火矢で焼き、出てきたところを神野佐左衛門が討ち取ったと伝えています。",
+      "claimIds": ["fg-amakusa-shiro-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-amakusa-shiro-1",
+      "text": "原城に籠城した一揆勢に対し、寛永15年2月1日付で「益田四郎　ふらんしすこ」の名義の掟書が出された。",
+      "classification": "fact",
+      "sourceIds": ["shiro-hattosho"],
+      "verificationStatus": "verified",
+      "sourceLocation": "四郎法度書（寛永15年2月1日付）"
+    },
+    {
+      "id": "fg-amakusa-shiro-2",
+      "text": "原城に乗り込んだ細川勢が四郎の家を火矢で焼き、出てきたところを神野佐左衛門が討ち取った。",
+      "classification": "fact",
+      "sourceIds": ["hosokawa-tadatoshi-letter-1638"],
+      "verificationStatus": "verified",
+      "sourceLocation": "細川忠利書状（1638年3月1日付、木下延俊宛）"
+    }
+  ],
+  "relatedFigureIds": ["miyamoto-musashi"],
+  "relatedStoryIds": ["shimabara-rebellion"],
+  "articleIds": [],
+  "sourceIds": ["shiro-hattosho", "hosokawa-tadatoshi-letter-1638"],
+  "imageId": "figure-amakusa-shiro"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "drifters-nobunaga",
+  "slug": "drifters-nobunaga",
+  "name": "織田信長",
+  "reading": "おだのぶなが",
+  "alternativeNames": ["織田前右府", "ノブ"],
+  "workId": "drifters",
+  "description": {
+    "text": "戦国時代に第六天魔王を自称し、「天下布武」を掲げて戦った英傑。本能寺の変ののち異世界に流れ着いた「漂流者（ドリフターズ）」のひとりで、島津豊久を「王」に立て、自らは参謀と汚れ役を引き受ける。",
+    "claimIds": ["dft-on-work", "dft-on-work-king"]
+  },
+  "nameOrigin": {
+    "text": "戦国大名・織田信長そのもの。",
+    "claimIds": ["dft-on-work", "dft-on-myth-honnoji"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "oda-nobunaga",
+      "label": "本能寺の変",
+      "inWork": {
+        "text": "信長は、49歳で迎えた本能寺の変から異世界に流れ着いた。初登場の時点で半年以上がたち、50歳になっている。",
+        "claimIds": ["dft-on-work"]
+      },
+      "inMyth": {
+        "text": "天正10年6月2日、本能寺を明智光秀の軍勢に囲まれた信長は「是非に及ばず」と言い、弓と槍で戦ったのち、御殿の奥で自害した。",
+        "claimIds": ["dft-on-myth-honnoji"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "oda-nobunaga",
+      "label": "人生五十年",
+      "inWork": {
+        "text": "自分の死後、嫡男が殉じて戦死したことや、自分の人生50年が無になったことに強い衝撃を受け、自分には君主の資格がないと感じている。",
+        "claimIds": ["dft-on-work-king"]
+      },
+      "inMyth": {
+        "text": "桶狭間への出陣の前、信長は「人間五十年、下天の内をくらぶれば、夢幻の如くなり」と敦盛を舞った。",
+        "claimIds": ["dft-on-myth-atsumori"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『信長公記』の信長は、敦盛の「人間五十年」を舞って桶狭間に出陣した。本作の信長は、まさにその50年を本能寺で失った男として、異世界でもう一度天下取りに挑む。",
+      "claimIds": ["dft-on-myth-atsumori", "dft-on-work-king", "dft-on-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "dft-on-work",
+      "text": "織田信長は、戦国時代に第六天魔王を自称し、「天下布武」を掲げて戦った英傑。49歳時の「本能寺の変」から初登場の時点で半年以上経過しているため年齢は50歳になる。本能寺の変に先立って辞した右大臣職をもって「織田前右府」とも名乗り、右目に眼帯を着けている。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ドリフターズ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "dft-on-work-king",
+      "text": "信長は、嫡男が自分に殉じて戦死したことや自分の人生50年が無になったこと、織田家の凋落といった自身の死後の出来事に大きな衝撃を受けた。自分には君主の資格が無いと感じ、器を見込んだ島津豊久を「王」にすると決め、自身は参謀兼汚れ役を全て受け持つことにしている。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ドリフターズ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "dft-on-myth-honnoji",
+      "text": "本能寺を明智光秀の軍勢に囲まれた信長は、謀反と知って誰の企てかと問い、明智の手の者と聞くと「是非に及ばず」と言った。弓で戦い、弦が切れると槍で戦ったが、肘に傷を負って退き、女たちを逃がしたのち、御殿の奥で自害した。",
+      "classification": "fact",
+      "sourceIds": ["shincho-koki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『信長公記』巻十五「信長公本能寺にて御腹めされ候事」"
+    },
+    {
+      "id": "dft-on-myth-atsumori",
+      "text": "丸根・鷲津の砦が攻撃されたとの知らせを受けた信長は、「人間五十年、下天の内をくらぶれば、夢幻の如くなり」と敦盛を舞い、具足をつけて清洲城から出陣した。桶狭間で今川義元を討ち取った。",
+      "classification": "fact",
+      "sourceIds": ["shincho-koki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『信長公記』首巻「今川義元討死の事」"
+    },
+    {
+      "id": "dft-on-cmp-1",
+      "text": "『信長公記』の信長は、敦盛の「人間五十年」を舞って桶狭間に出陣した。本作の信長は、まさにその50年を本能寺で失った男として、異世界でもう一度天下取りに挑む。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-drifters", "shincho-koki"],
+  "articleIds": []
+}

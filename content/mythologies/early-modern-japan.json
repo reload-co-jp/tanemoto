@@ -1,0 +1,42 @@
+{
+  "id": "early-modern-japan",
+  "slug": "early-modern-japan",
+  "name": "近世日本の偉人",
+  "reading": "きんせいにほんのいじん",
+  "region": "日本",
+  "period": "16〜17世紀（戦国時代〜江戸時代初期）の人物。同時代の記録や本人の著作が残る",
+  "description": "桶狭間で今川義元を討ち、本能寺に散った織田信長。六十余度の勝負に一度も負けなかったと記した宮本武蔵と、巌流島で彼に敗れた佐々木小次郎。原城に籠城した少年・天草四郎。ゲームや漫画でおなじみの、戦国から江戸初期の人物たち。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "ここで紹介する人物は、実在した歴史上の人物です。織田信長については家臣の太田牛一が書いた『信長公記』が、宮本武蔵については本人の著作『五輪書』と、養子の宮本伊織が建てた小倉碑文が、もっとも基本的な史料です。"
+    },
+    {
+      "type": "paragraph",
+      "text": "一方で、佐々木小次郎の姓名や「燕返し」、天草四郎の奇跡の逸話のように、のちの伝記や芝居、小説によって形づくられたイメージも数多くあります。タネトモでは、同時代に近い史料が伝える姿と、のちの物語や作品での姿を分けて紹介します。"
+    }
+  ],
+  "figureIds": [
+    "oda-nobunaga",
+    "miyamoto-musashi",
+    "sasaki-kojiro",
+    "amakusa-shiro"
+  ],
+  "storyIds": [
+    "battle-of-okehazama",
+    "honnoji-incident",
+    "musashi-sixty-duels",
+    "duel-at-ganryujima",
+    "shimabara-rebellion"
+  ],
+  "sourceIds": [
+    "shincho-koki",
+    "gorin-no-sho",
+    "kokura-hibun",
+    "nitenki",
+    "shiro-hattosho",
+    "hosokawa-tadatoshi-letter-1638"
+  ],
+  "kind": "history",
+  "order": 33
+}

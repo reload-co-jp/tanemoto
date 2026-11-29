@@ -1,0 +1,56 @@
+{
+  "id": "sasaki-kojiro",
+  "slug": "sasaki-kojiro",
+  "name": "佐々木小次郎",
+  "reading": "ささきこじろう",
+  "alternativeNames": ["岩流", "巌流"],
+  "type": "historical",
+  "roles": ["剣術家", "岩流の祖"],
+  "mythologyIds": ["early-modern-japan"],
+  "description": "江戸時代初期の剣術家（?〜1612年）。慶長17年（1612年）、関門海峡の舟島で宮本武蔵と決闘して敗れたとされる。舟島はのちにその流派名から「巌流島」と呼ばれるようになった。もっとも古い小倉碑文には「岩流」とだけ記され、「佐々木小次郎」という姓名や、長い太刀、秘剣「燕返し」などのイメージは、のちの伝記や芝居によって形づくられた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "名前の謎"
+    },
+    {
+      "type": "paragraph",
+      "text": "武蔵の死後まもなく建てられた小倉碑文では、決闘の相手は「岩流」とだけ書かれ、姓も名もわかりません。「佐々木小次郎」という姓名がそろって現れるのは、決闘から160年あまりのちの安永5年（1776年）に成立した伝記『二天記』の注釈です。",
+      "claimIds": ["fg-sasaki-kojiro-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "三尺の太刀と櫂の木刀"
+    },
+    {
+      "type": "paragraph",
+      "text": "『二天記』では、小次郎は刃渡り三尺あまりの長い太刀を使い、武蔵は船の櫂を削った大きな木刀でこれに立ち向かって勝ったとされます。小倉碑文も、岩流が「三尺の白刃」を手にしていたと伝えています。",
+      "claimIds": ["fg-sasaki-kojiro-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-sasaki-kojiro-1",
+      "text": "『二天記』の本文では決闘の相手を「岩流小次郎」、注釈では「佐々木小次郎」と記す。小倉碑文では相手は「岩流」とのみ記されている。",
+      "classification": "fact",
+      "sourceIds": ["nitenki", "kokura-hibun"],
+      "verificationStatus": "verified",
+      "sourceLocation": "nitenki: 『二天記』巌流島の決闘の条（本文・注釈）、kokura-hibun: 小倉碑文（巌流島の決闘の条）"
+    },
+    {
+      "id": "fg-sasaki-kojiro-2",
+      "text": "小次郎は刃渡り三尺あまりの太刀を用い、武蔵は櫂を削った大きな木刀でこれを破った。",
+      "classification": "fact",
+      "sourceIds": ["nitenki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『二天記』巌流島の決闘の条"
+    }
+  ],
+  "relatedFigureIds": ["miyamoto-musashi"],
+  "relatedStoryIds": ["duel-at-ganryujima"],
+  "articleIds": [],
+  "sourceIds": ["kokura-hibun", "nitenki"],
+  "imageId": "figure-sasaki-kojiro"
+}

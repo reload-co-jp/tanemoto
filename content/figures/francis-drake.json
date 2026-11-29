@@ -1,0 +1,58 @@
+{
+  "id": "francis-drake",
+  "slug": "francis-drake",
+  "name": "フランシス・ドレイク",
+  "reading": "ふらんしす・どれいく",
+  "originalName": "Francis Drake",
+  "romanized": "Sir Francis Drake",
+  "alternativeNames": ["サー・フランシス・ドレイク", "エル・ドラコ"],
+  "type": "historical",
+  "roles": ["航海者", "私掠船長", "イングランド海軍の提督"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "エリザベス1世時代のイングランドの航海者・私掠船長（1540年頃〜1596年）。1577〜1580年に、マゼランの艦隊に次いで史上2度目、イングランド人として初めての世界周航をなしとげ、スペインの財宝船を襲って莫大な富を持ち帰った。1581年にナイトに叙され、1588年にはスペイン無敵艦隊を迎え撃つイングランド艦隊の副司令官を務めた。スペインからは「竜（エル・ドラコ）」と恐れられた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "世界周航"
+    },
+    {
+      "type": "paragraph",
+      "text": "ハクルートの記録によれば、ドレイクは1577年、5隻の船を率いてプリマスを出航しました。マゼラン海峡を抜けて太平洋に出ると、南米の西岸でスペインの船や港を襲い、財宝を積んだ船「カカフエゴ」を捕らえます。さらに北上して北アメリカの西海岸に上陸し、その地を「ノヴァ・アルビオン」と名づけました。",
+      "claimIds": ["fg-francis-drake-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "プリマスへの帰還"
+    },
+    {
+      "type": "paragraph",
+      "text": "太平洋を横断し、モルッカ諸島、喜望峰を経て、ドレイクの船は1580年9月にプリマスへ帰り着きました。出航した船のうち、世界をひと回りして戻ったのは旗艦ただ1隻でした。",
+      "claimIds": ["fg-francis-drake-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-francis-drake-1",
+      "text": "ドレイクは1577年に5隻の船隊を率いてプリマスを出航し、マゼラン海峡を経て太平洋に出た。南米西岸でスペインの財宝船カカフエゴを捕らえ、北米西岸に上陸してその地をノヴァ・アルビオンと名づけた。",
+      "classification": "fact",
+      "sourceIds": ["hakluyt-famous-voyage"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』"
+    },
+    {
+      "id": "fg-francis-drake-2",
+      "text": "ドレイクの船は太平洋を横断して喜望峰を回り、1580年9月にプリマスへ帰着した。",
+      "classification": "fact",
+      "sourceIds": ["hakluyt-famous-voyage"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』末尾"
+    }
+  ],
+  "relatedFigureIds": ["blackbeard"],
+  "relatedStoryIds": ["drakes-circumnavigation"],
+  "articleIds": [],
+  "sourceIds": ["hakluyt-famous-voyage"],
+  "imageId": "figure-francis-drake"
+}

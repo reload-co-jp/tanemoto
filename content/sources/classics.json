@@ -931,5 +931,101 @@
     "url": "https://www.esotericarchives.com/solomon/goetia.htm",
     "urlLabel": "Esoteric Archives（J. H. Peterson による Sloane MS 3825 の校訂テキスト）",
     "notes": "ソロモン王が使役したとされる72の霊（悪魔）の名・位階・姿・能力を列挙する魔術書。箇所は「第21の霊（Morax）」のように霊の番号で示す。軍団数などは写本・版によって異なる。"
+  },
+  {
+    "id": "shincho-koki",
+    "title": "信長公記",
+    "author": "太田牛一",
+    "type": "primary",
+    "publishedPeriod": "江戸時代初期（17世紀初め）",
+    "url": "https://ja.wikisource.org/wiki/%E4%BF%A1%E9%95%B7%E5%85%AC%E8%A8%98",
+    "urlLabel": "Wikisource（原文）",
+    "notes": "信長の家臣だった太田牛一による織田信長の一代記。上洛前を首巻とし、永禄11年（1568年）の上洛から天正10年（1582年）の本能寺の変までを1年1巻で記す。箇所は「首巻『今川義元討死の事』」のように巻と章で示す。"
+  },
+  {
+    "id": "gorin-no-sho",
+    "title": "五輪書",
+    "author": "宮本武蔵",
+    "type": "primary",
+    "publishedPeriod": "寛永20年（1643年）〜正保2年（1645年）",
+    "url": "https://ja.wikisource.org/wiki/%E4%BA%94%E8%BC%AA%E6%9B%B8",
+    "urlLabel": "Wikisource（原文）",
+    "notes": "宮本武蔵が晩年に熊本で著した兵法書。地・水・火・風・空の5巻からなり、地の巻の序で自らの生涯を振り返る。"
+  },
+  {
+    "id": "kokura-hibun",
+    "title": "小倉碑文（新免武蔵玄信二天居士碑）",
+    "author": "宮本伊織",
+    "type": "primary",
+    "publishedPeriod": "承応3年（1654年）",
+    "notes": "武蔵の養子・宮本伊織が、武蔵の死後9年目に小倉の手向山に建てた顕彰碑。巌流島の決闘を伝えるもっとも古い記録のひとつで、相手の名を「岩流」とのみ記す。"
+  },
+  {
+    "id": "nitenki",
+    "title": "二天記",
+    "author": "豊田景英",
+    "type": "primary",
+    "publishedPeriod": "安永5年（1776年）",
+    "notes": "熊本藩の二天一流の門弟に伝わった武蔵の伝記『武公伝』を、豊田景英が再編集したもの。武蔵の死後130年ほどのちの成立で、「佐々木小次郎」の名や巌流島の決闘の細部は、この書によって広まった。"
+  },
+  {
+    "id": "shiro-hattosho",
+    "title": "四郎法度書",
+    "author": "島原・天草一揆の指導層",
+    "type": "primary",
+    "publishedPeriod": "寛永15年（1638年）2月1日付",
+    "notes": "原城に籠城した一揆勢に対して「益田四郎　ふらんしすこ」の名義で出された掟書。"
+  },
+  {
+    "id": "hosokawa-tadatoshi-letter-1638",
+    "title": "細川忠利書状（木下延俊宛）",
+    "author": "細川忠利",
+    "type": "primary",
+    "publishedPeriod": "寛永15年（1638年）",
+    "notes": "原城攻めに加わった熊本藩主・細川忠利が、1638年3月1日付で豊後日出藩主・木下延俊に送った書状。2024年に天草キリシタン館で確認され、四郎が討ち取られた状況を記す。"
+  },
+  {
+    "id": "johnson-general-history-pyrates",
+    "title": "海賊史（イギリスの海賊たちの強奪と殺人の歴史）",
+    "originalTitle": "A General History of the Robberies and Murders of the Most Notorious Pyrates",
+    "author": "チャールズ・ジョンソン",
+    "type": "primary",
+    "publishedPeriod": "1724年",
+    "url": "https://www.gutenberg.org/ebooks/40580",
+    "urlLabel": "Project Gutenberg（英語）",
+    "notes": "18世紀初めの海賊たちの経歴をまとめた書。黒髭（エドワード・ティーチ）の外見や最期についての有名な描写はこの書による。誇張を含むとされる。"
+  },
+  {
+    "id": "vasari-lives",
+    "title": "美術家列伝",
+    "originalTitle": "Le Vite de' più eccellenti pittori, scultori, e architettori",
+    "author": "ジョルジョ・ヴァザーリ",
+    "type": "primary",
+    "publishedPeriod": "1550年（初版）、1568年（第2版）",
+    "url": "https://www.gutenberg.org/ebooks/28420",
+    "urlLabel": "Project Gutenberg（英訳 第4巻）",
+    "notes": "ルネサンスの画家・建築家ヴァザーリによる芸術家の伝記集。レオナルド・ダ・ヴィンチ伝は、同時代に近い人物が書いたもっとも重要な伝記だが、伝聞や逸話も多く含む。"
+  },
+  {
+    "id": "rousseau-confessions",
+    "title": "告白",
+    "originalTitle": "Les Confessions",
+    "author": "ジャン＝ジャック・ルソー",
+    "type": "primary",
+    "publishedPeriod": "1765〜1770年執筆、1782年・1789年刊",
+    "url": "https://www.gutenberg.org/ebooks/3913",
+    "urlLabel": "Project Gutenberg（英訳）",
+    "notes": "思想家ルソーの自伝。第6巻に「パンがないならブリオッシュを食べればいい」と言った「さる大公妃」の話が出てくる。"
+  },
+  {
+    "id": "hakluyt-famous-voyage",
+    "title": "サー・フランシス・ドレイクの名高き航海",
+    "originalTitle": "The Famous Voyage of Sir Francis Drake into the South Sea, and therehence about the whole Globe of the Earth",
+    "author": "リチャード・ハクルート編",
+    "type": "primary",
+    "publishedPeriod": "1589年（『イギリス国民の主要な航海』所収）",
+    "url": "https://www.gutenberg.org/ebooks/author/1060",
+    "urlLabel": "Project Gutenberg（ハクルート『主要な航海』英語原文）",
+    "notes": "ドレイクの世界周航（1577〜1580年）の記録。ハクルートの航海記集『イギリス国民の主要な航海』に収められた。"
   }
 ]

@@ -1,0 +1,56 @@
+{
+  "id": "miyamoto-musashi",
+  "slug": "miyamoto-musashi",
+  "name": "宮本武蔵",
+  "reading": "みやもとむさし",
+  "alternativeNames": ["新免武蔵守藤原玄信", "二天"],
+  "type": "historical",
+  "roles": ["剣術家", "兵法家", "画家"],
+  "mythologyIds": ["early-modern-japan"],
+  "description": "江戸時代初期の剣術家・兵法家（1584年頃〜1645年）。二刀を用いる二天一流の開祖で、晩年に熊本で兵法書『五輪書』を著した。巌流島（舟島）で「岩流」と呼ばれる剣客を倒した決闘で名高い。水墨画にもすぐれ、「枯木鳴鵙図」などが残る。後世、吉川英治の小説『宮本武蔵』によって国民的な剣豪像が広まった。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "六十余度の勝負"
+    },
+    {
+      "type": "paragraph",
+      "text": "『五輪書』の地の巻で、武蔵は自らの若き日を振り返っています。13歳で新当流の有馬喜兵衛という兵法者に初めて勝ち、16歳で但馬の秋山という強力の兵法者に勝ち、21歳で都に上って天下の兵法者と何度も勝負しました。28、29歳までに60回あまりの勝負をして、一度も負けなかったといいます。",
+      "claimIds": ["fg-miyamoto-musashi-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "木刀の一撃"
+    },
+    {
+      "type": "paragraph",
+      "text": "武蔵の死後に養子の宮本伊織が建てた小倉碑文は、巌流島の決闘を伝えるもっとも古い記録のひとつです。碑文によれば、長門と豊前の間の舟島で、「岩流」と名乗る兵法の達人が三尺の真剣を手に挑みましたが、武蔵は木刀の一撃でこれを倒しました。その速さは「電光もなお遅きがごとし」と表現されています。",
+      "claimIds": ["fg-miyamoto-musashi-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-miyamoto-musashi-1",
+      "text": "武蔵は13歳で新当流の有馬喜兵衛に初めて勝ち、16歳で但馬の秋山という兵法者に勝ち、21歳で都に上って天下の兵法者と勝負した。28、29歳までに60回あまり勝負して、一度も負けなかったと記している。",
+      "classification": "fact",
+      "sourceIds": ["gorin-no-sho"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『五輪書』地の巻 序"
+    },
+    {
+      "id": "fg-miyamoto-musashi-2",
+      "text": "長門と豊前の間の舟島で、「岩流」と名乗る兵法の達人が三尺の白刃を手に挑んだが、武蔵は木刀の一撃でこれを倒した。その速さは「電光猶ほ遅きが如し」と記される。",
+      "classification": "fact",
+      "sourceIds": ["kokura-hibun"],
+      "verificationStatus": "verified",
+      "sourceLocation": "小倉碑文（巌流島の決闘の条）"
+    }
+  ],
+  "relatedFigureIds": ["sasaki-kojiro", "oda-nobunaga"],
+  "relatedStoryIds": ["musashi-sixty-duels", "duel-at-ganryujima"],
+  "articleIds": [],
+  "sourceIds": ["gorin-no-sho", "kokura-hibun"],
+  "imageId": "figure-miyamoto-musashi"
+}

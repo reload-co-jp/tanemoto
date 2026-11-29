@@ -1,0 +1,40 @@
+{
+  "id": "marie-antoinette",
+  "slug": "marie-antoinette",
+  "name": "マリー・アントワネット",
+  "reading": "まりー・あんとわねっと",
+  "originalName": "Marie-Antoinette",
+  "romanized": "Marie Antoinette",
+  "alternativeNames": ["マリア・アントーニア"],
+  "type": "historical",
+  "roles": ["フランス王妃"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "フランス国王ルイ16世の王妃（1755〜1793年）。オーストリアの女帝マリア・テレジアの娘としてウィーンに生まれ、1770年に14歳でのちのルイ16世と結婚した。華やかな宮廷生活で知られ、フランス革命の中で国民の憎しみの的となる。1793年10月、革命裁判所で死刑を宣告され、パリの革命広場でギロチンにかけられた。「パンがなければお菓子を食べればいい」と言ったという話が有名だが、本人の言葉である証拠はない。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「お菓子を食べればいい」"
+    },
+    {
+      "type": "paragraph",
+      "text": "「パンがなければお菓子（ブリオッシュ）を食べればいい」という言葉は、マリー・アントワネットのものとして有名です。しかし同じ話は、ルソーが1760年代に書いた自伝『告白』の第6巻に、名前の明かされない「さる大公妃」の言葉として出てきます。この部分が書かれたとき、マリー・アントワネットはまだ9歳前後で、フランスに来てもいませんでした。",
+      "claimIds": ["fg-marie-antoinette-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-marie-antoinette-1",
+      "text": "ルソーは、農民にパンがないと聞いて「それならブリオッシュを食べればいい」と答えた「さる大公妃」の話を、名前を明かさずに記している。",
+      "classification": "fact",
+      "sourceIds": ["rousseau-confessions"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『告白』第6巻"
+    }
+  ],
+  "relatedFigureIds": ["leonardo-da-vinci"],
+  "relatedStoryIds": ["let-them-eat-brioche"],
+  "articleIds": [],
+  "sourceIds": ["rousseau-confessions"],
+  "imageId": "figure-marie-antoinette"
+}
