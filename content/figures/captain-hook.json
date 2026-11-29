@@ -53,5 +53,6 @@
   "relatedFigureIds": ["peter-pan"],
   "relatedStoryIds": ["hook-or-me-this-time"],
   "articleIds": [],
-  "sourceIds": ["barrie-peter-and-wendy"]
+  "sourceIds": ["barrie-peter-and-wendy"],
+  "imageId": "figure-captain-hook"
 }

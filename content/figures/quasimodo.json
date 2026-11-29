@@ -71,5 +71,6 @@
   "relatedFigureIds": ["esmeralda", "claude-frollo"],
   "relatedStoryIds": ["a-tear-for-a-drop-of-water"],
   "articleIds": [],
-  "sourceIds": ["hugo-notre-dame-de-paris"]
+  "sourceIds": ["hugo-notre-dame-de-paris"],
+  "imageId": "figure-quasimodo"
 }

@@ -76,5 +76,6 @@
   "relatedFigureIds": [],
   "relatedStoryIds": ["escape-from-chateau-dif"],
   "articleIds": [],
-  "sourceIds": ["dumas-monte-cristo"]
+  "sourceIds": ["dumas-monte-cristo"],
+  "imageId": "figure-edmond-dantes"
 }
