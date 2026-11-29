@@ -71,5 +71,6 @@
   "relatedFigureIds": ["javert"],
   "relatedStoryIds": ["the-bishops-candlesticks"],
   "articleIds": [],
-  "sourceIds": ["hugo-les-miserables"]
+  "sourceIds": ["hugo-les-miserables"],
+  "imageId": "figure-jean-valjean"
 }
