@@ -1,0 +1,86 @@
+{
+  "id": "trickster-2016-nijumenso",
+  "slug": "trickster-2016-nijumenso",
+  "name": "怪人二十面相",
+  "reading": "かいじんにじゅうめんそう",
+  "alternativeNames": ["二十面相"],
+  "workId": "trickster-2016",
+  "description": {
+    "text": "経歴などすべてが不明の犯罪者で、変装の達人。何かと明智を挑発し、大がかりな事件を起こすが、人は殺さない主義を貫いている。",
+    "claimIds": ["trk-nj-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "kaijin-nijumenso",
+      "label": "変装の達人",
+      "inWork": {
+        "text": "二十面相は、経歴などすべてが不明の犯罪者で、変装の達人とされる。",
+        "claimIds": ["trk-nj-work"]
+      },
+      "inMyth": {
+        "text": "原作の二十面相は、二十のまったく違った顔をもつといわれる変装の名人で、本当の顔は誰も知らず、賊自身も忘れてしまっているかもしれないほどだった。",
+        "claimIds": ["trk-nj-myth-faces"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "kaijin-nijumenso",
+      "label": "人を殺さない",
+      "inWork": {
+        "text": "二十面相は大がかりな事件を起こすが、人は殺さない主義をもつ。",
+        "claimIds": ["trk-nj-work"]
+      },
+      "inMyth": {
+        "text": "原作の二十面相も、人を傷つけたり殺したりする残酷なふるまいは一度もしたことがなく、血がきらいだとされた。",
+        "claimIds": ["trk-nj-myth-blood"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "「変装の達人」「人を殺さない」という二十面相の特徴は、原作の設定をそのまま受け継いでいる。本作では、明智との過去の因縁が新たに加えられ、二人の関係が物語の軸となっている。",
+      "claimIds": [
+        "trk-nj-myth-faces",
+        "trk-nj-myth-blood",
+        "trk-nj-work",
+        "trk-nj-cmp-1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "trk-nj-work",
+      "text": "怪人二十面相は、経歴などすべてが不明の犯罪者で、変装の達人でもある。何かと明智を挑発するような言動を繰り返し、大がかりな事件を起こすが、人は殺さない主義をもつ。明智とは過去に因縁がある。声はGACKTが担当した。",
+      "classification": "creative",
+      "sourceIds": ["work-trickster-2016"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「TRICKSTER -江戸川乱歩「少年探偵団」より-」の記述で確認。"
+    },
+    {
+      "id": "trk-nj-myth-faces",
+      "text": "二十面相は二十のまったく違った顔をもっているといわれる盗賊で、変装がとびきりうまく、本当の顔は誰も知らず、賊自身も忘れてしまっているかもしれないほどだった。",
+      "classification": "fact",
+      "sourceIds": ["rampo-kaijin-nijumenso"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『怪人二十面相』はしがき"
+    },
+    {
+      "id": "trk-nj-myth-blood",
+      "text": "二十面相は宝石や美術品など高価な品物ばかりを盗み、人を傷つけたり殺したりする残酷なふるまいは一度もしたことがなかった。血がきらいなのである。",
+      "classification": "fact",
+      "sourceIds": ["rampo-kaijin-nijumenso"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『怪人二十面相』はしがき"
+    },
+    {
+      "id": "trk-nj-cmp-1",
+      "text": "「変装の達人」「人を殺さない」という二十面相の特徴は、原作の設定をそのまま受け継いでいる。本作では、明智との過去の因縁が新たに加えられ、二人の関係が物語の軸となっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-trickster-2016", "rampo-kaijin-nijumenso"],
+  "articleIds": []
+}

@@ -1,0 +1,75 @@
+{
+  "id": "akechi-kogoro",
+  "slug": "akechi-kogoro",
+  "name": "明智小五郎",
+  "reading": "あけちこごろう",
+  "originalName": "明智小五郎",
+  "romanized": "Akechi Kogoro",
+  "alternativeNames": ["明智探偵"],
+  "type": "fictional",
+  "roles": ["私立探偵"],
+  "mythologyIds": ["edogawa-rampo"],
+  "description": "江戸川乱歩の探偵小説に登場する名探偵。短編「D坂の殺人事件」（1925年）で、定職をもたない風変わりな青年として初登場した。もじゃもじゃの髪を指でかき回す癖があり、棒縞の浴衣姿で現れる。のちに少年向けの『怪人二十面相』（1936年）に始まるシリーズで、少年助手の小林芳雄や少年探偵団とともに、怪人二十面相と知恵比べを繰り広げる「日本一の名探偵」となった。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "D坂の風変わりな青年"
+    },
+    {
+      "type": "paragraph",
+      "text": "「D坂の殺人事件」の語り手が喫茶店で知り合った明智小五郎は、二十五歳にもならない、これという職業をもたない青年でした。もじゃもじゃにもつれた長い髪を指でかき回すのが癖で、身なりにはかまわず、事件の夜にはいつもの荒い棒縞の浴衣を着て現れました。",
+      "claimIds": ["fg-akechi-kogoro-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "白と黒の浴衣"
+    },
+    {
+      "type": "paragraph",
+      "text": "古本屋で起きた殺人事件で、二人の学生が、犯人の着物の色を一人は黒、一人は白と正反対に証言しました。明智は、犯人が太い黒の棒縞の浴衣を着ており、二人が障子の格子のすき間からのぞいたために、それぞれ白地と黒地の部分だけが見えたのだと推理します。",
+      "claimIds": ["fg-akechi-kogoro-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "日本一の名探偵"
+    },
+    {
+      "type": "paragraph",
+      "text": "少年向けの『怪人二十面相』では、明智は「日本一の名探偵」として登場し、怪盗二十面相と力と知恵の火花を散らします。明智には、小林芳雄という少年助手がいました。",
+      "claimIds": ["fg-akechi-kogoro-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-akechi-kogoro-1",
+      "text": "明智小五郎は二十五歳を越していない、これという職業をもたない風変わりな青年で、もじゃもじゃの長い髪を指でかき回す癖があった。事件の夜には、いつもの荒い棒縞の浴衣を着て現れた。",
+      "classification": "fact",
+      "sourceIds": ["rampo-d-zaka"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「D坂の殺人事件」（上）事実・（下）推理"
+    },
+    {
+      "id": "fg-akechi-kogoro-2",
+      "text": "二人の学生が犯人の着物を一人は黒、一人は白と証言したことについて、明智は、犯人が太い黒の棒縞の浴衣を着ており、二人が障子の格子のすき間から見たためだと推理した。",
+      "classification": "fact",
+      "sourceIds": ["rampo-d-zaka"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「D坂の殺人事件」（下）推理"
+    },
+    {
+      "id": "fg-akechi-kogoro-3",
+      "text": "『怪人二十面相』は、怪盗二十面相と日本一の名探偵明智小五郎との知恵比べの物語であり、明智には小林芳雄という少年助手がいる。",
+      "classification": "fact",
+      "sourceIds": ["rampo-kaijin-nijumenso"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『怪人二十面相』はしがき"
+    }
+  ],
+  "relatedFigureIds": ["kaijin-nijumenso", "sherlock-holmes", "arsene-lupin"],
+  "relatedStoryIds": ["twenty-faces-notice"],
+  "articleIds": [],
+  "sourceIds": ["rampo-d-zaka", "rampo-kaijin-nijumenso"]
+}

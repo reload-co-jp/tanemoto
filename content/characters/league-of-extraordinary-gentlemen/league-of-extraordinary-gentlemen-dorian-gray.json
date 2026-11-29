@@ -1,0 +1,68 @@
+{
+  "id": "league-of-extraordinary-gentlemen-dorian-gray",
+  "slug": "league-of-extraordinary-gentlemen-dorian-gray",
+  "name": "ドリアン・グレイ",
+  "reading": "どりあん・ぐれい",
+  "alternativeNames": [],
+  "workId": "league-of-extraordinary-gentlemen",
+  "description": {
+    "text": "呪われた肖像画によって不死となった剣の達人。ミナのかつての恋人で、同盟に加わるが、じつは「M」と通じていた裏切り者。",
+    "claimIds": ["lxg-dg-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "dorian-gray",
+      "label": "呪われた肖像画",
+      "inWork": {
+        "text": "ドリアンは、行方の知れない呪われた肖像画のために不死となっている。最後は、ミナが見せた肖像画によって倒される。",
+        "claimIds": ["lxg-dg-work"]
+      },
+      "inMyth": {
+        "text": "原作では、ドリアンは自分のかわりに肖像画が年をとることを願った。最後にドリアンが肖像画をナイフで突き刺すと、肖像画は若い姿に戻り、ドリアン自身がしわだらけの老人の死体となって見つかった。",
+        "claimIds": ["lxg-dg-myth-wish", "lxg-dg-myth-end"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のドリアンは、悪徳を重ねるたびに肖像画が醜くなり、最後は自ら肖像画を刺して死ぬ。本作では、肖像画を見ることが彼の弱点とされ、ミナがそれを使ってドリアンを倒す。",
+      "claimIds": ["lxg-dg-myth-end", "lxg-dg-work", "lxg-dg-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lxg-dg-work",
+      "text": "ドリアン・グレイは、行方の知れない呪われた肖像画によって不死となった人物で、熟練した決闘の名手。ミナのかつての恋人で、ロンドンで同盟に勧誘される。のちに、肖像画を盗んだMに協力して同盟を操っていたことが明らかになる。最後はミナとの戦いの中で、肖像画によって倒される。",
+      "classification": "creative",
+      "sourceIds": ["work-league-of-extraordinary-gentlemen"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The League of Extraordinary Gentlemen (film)」の記述で確認。"
+    },
+    {
+      "id": "lxg-dg-myth-wish",
+      "text": "バジルの描いた肖像画を見たドリアンは、自分がいつまでも若いままで絵のほうが年をとるのなら、そのためには魂でも差し出すと言った。",
+      "classification": "fact",
+      "sourceIds": ["wilde-dorian-gray"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ドリアン・グレイの肖像』第2章"
+    },
+    {
+      "id": "lxg-dg-myth-end",
+      "text": "ドリアンが肖像画をナイフで突き刺すと悲鳴が響いた。召使いたちが見たのは、若く美しい姿の肖像画と、胸にナイフを刺して倒れたしわだらけの醜い老人の死体で、指輪によってようやくそれがドリアンだとわかった。",
+      "classification": "fact",
+      "sourceIds": ["wilde-dorian-gray"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ドリアン・グレイの肖像』第20章"
+    },
+    {
+      "id": "lxg-dg-cmp-1",
+      "text": "原作のドリアンは、悪徳を重ねるたびに肖像画が醜くなり、最後は自ら肖像画を刺して死ぬ。本作では、肖像画を見ることが彼の弱点とされ、ミナがそれを使ってドリアンを倒す。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-league-of-extraordinary-gentlemen", "wilde-dorian-gray"],
+  "articleIds": []
+}

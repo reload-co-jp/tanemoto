@@ -970,5 +970,69 @@
     "publishedPeriod": "1957年（ソ連）",
     "publisher": "ソユーズムリトフィルム",
     "notes": "作品内の設定について述べる際の出典。"
+  },
+  {
+    "id": "work-disney-hunchback",
+    "title": "ノートルダムの鐘（1996年の映画）",
+    "author": "ゲーリー・トゥルースデイル、カーク・ワイズ（監督）",
+    "type": "work",
+    "publishedPeriod": "1996年（米国公開）",
+    "notes": "作品内の設定について述べる際の出典。"
+  },
+  {
+    "id": "work-les-miserables-2012",
+    "title": "レ・ミゼラブル（2012年の映画）",
+    "author": "トム・フーパー（監督）",
+    "type": "work",
+    "publishedPeriod": "2012年（米国公開）",
+    "notes": "作品内の設定について述べる際の出典。"
+  },
+  {
+    "id": "work-gankutsuou",
+    "title": "巌窟王（テレビアニメ）",
+    "author": "前田真宏（監督）・GONZO（制作）",
+    "type": "work",
+    "publishedPeriod": "2004〜2005年（テレビアニメ）",
+    "notes": "作品内の設定について述べる際の出典。"
+  },
+  {
+    "id": "work-treasure-planet",
+    "title": "トレジャー・プラネット",
+    "author": "ジョン・マスカー、ロン・クレメンツ（監督）",
+    "type": "work",
+    "publishedPeriod": "2002年（米国公開）",
+    "notes": "作品内の設定について述べる際の出典。"
+  },
+  {
+    "id": "work-phantom-of-the-opera-2004",
+    "title": "オペラ座の怪人（2004年の映画）",
+    "author": "ジョエル・シュマッカー（監督）",
+    "type": "work",
+    "publishedPeriod": "2004年（米国公開）",
+    "notes": "作品内の設定について述べる際の出典。"
+  },
+  {
+    "id": "work-hook-1991",
+    "title": "フック",
+    "author": "スティーヴン・スピルバーグ（監督）",
+    "type": "work",
+    "publishedPeriod": "1991年（米国公開）",
+    "notes": "作品内の設定について述べる際の出典。"
+  },
+  {
+    "id": "work-league-of-extraordinary-gentlemen",
+    "title": "リーグ・オブ・レジェンド 時空を超えた戦い",
+    "author": "スティーヴン・ノリントン（監督）",
+    "type": "work",
+    "publishedPeriod": "2003年（米国公開）",
+    "notes": "作品内の設定について述べる際の出典。"
+  },
+  {
+    "id": "work-trickster-2016",
+    "title": "TRICKSTER -江戸川乱歩「少年探偵団」より-",
+    "author": "TMS／トムス・エンタテインメント（制作）",
+    "type": "work",
+    "publishedPeriod": "2016〜2017年（テレビアニメ）",
+    "notes": "作品内の設定について述べる際の出典。"
   }
 ]

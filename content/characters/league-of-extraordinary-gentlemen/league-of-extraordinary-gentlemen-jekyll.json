@@ -1,0 +1,76 @@
+{
+  "id": "league-of-extraordinary-gentlemen-jekyll",
+  "slug": "league-of-extraordinary-gentlemen-jekyll",
+  "name": "ジキル博士／ハイド氏",
+  "reading": "じきるはかせ／はいどし",
+  "alternativeNames": ["ジキル博士", "ハイド氏"],
+  "workId": "league-of-extraordinary-gentlemen",
+  "description": {
+    "text": "自らの体で実験を重ねた末に二重人格となった科学者。ハイドの姿のときは、怪力と頑丈な体をもち、暴力を好む。パリで捕らえられ、罪の恩赦と引きかえに同盟に加わる。",
+    "claimIds": ["lxg-jk-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "dr-jekyll",
+      "label": "変身の薬",
+      "inWork": {
+        "text": "ジキルは変身の薬によってハイドに姿を変える。ハイドは巨大な体と怪力をもつ怪物として描かれる。",
+        "claimIds": ["lxg-jk-work"]
+      },
+      "inMyth": {
+        "text": "原作のジキルは、人間の中の善と悪を切り離す薬を作り、それを飲んでハイドに変身した。原作のハイドは小柄な男で、ステッキで老紳士を殴り殺した。",
+        "claimIds": ["lxg-jk-myth-potion", "lxg-jk-myth-carew"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のハイドは「小柄な男」として描かれるが、本作のハイドは巨大な怪物になる。一方で、ジキルが薬によってハイドに変わり、その制御に苦しむという設定は原作から受け継がれている。",
+      "claimIds": [
+        "lxg-jk-myth-carew",
+        "lxg-jk-myth-potion",
+        "lxg-jk-work",
+        "lxg-jk-cmp-1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lxg-jk-work",
+      "text": "ヘンリー・ジキル博士は、自らを実験台にした結果、二重人格となった科学者で、ハイドの姿のときは並外れた怪力と頑丈さ、暴力への愛着をもつ。同盟はパリでエドワード・ハイドを捕らえ、ハイドはジキルの姿に戻ると、罪の恩赦と引きかえに同盟に加わる。ノーチラス号の航海中、ジキルはハイドの制御に苦しむ。",
+      "classification": "creative",
+      "sourceIds": ["work-league-of-extraordinary-gentlemen"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The League of Extraordinary Gentlemen (film)」の記述で確認。"
+    },
+    {
+      "id": "lxg-jk-myth-potion",
+      "text": "ジキルは人間の中の善と悪を切り離す薬を作り、それを飲んでハイドに変身していた。やがて薬を飲まなくても眠っているあいだにハイドに変わるようになり、ジキルはそれを止められなくなった。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-jekyll-hyde"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ジキル博士とハイド氏』「ヘンリー・ジキルの陳述書」"
+    },
+    {
+      "id": "lxg-jk-myth-carew",
+      "text": "ハイドは、夜の通りで話しかけてきた老紳士ダンヴァーズ・カルー卿をステッキで殴り倒し、踏みつけて殺した。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-jekyll-hyde"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ジキル博士とハイド氏』「カルー殺人事件」"
+    },
+    {
+      "id": "lxg-jk-cmp-1",
+      "text": "原作のハイドは「小柄な男」として描かれるが、本作のハイドは巨大な怪物になる。一方で、ジキルが薬によってハイドに変わり、その制御に苦しむという設定は原作から受け継がれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-league-of-extraordinary-gentlemen",
+    "stevenson-jekyll-hyde"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": "javert",
+  "slug": "javert",
+  "name": "ジャヴェール",
+  "reading": "じゃゔぇーる",
+  "originalName": "Javert",
+  "romanized": "Javert",
+  "alternativeNames": ["ジャベール"],
+  "type": "fictional",
+  "roles": ["警部"],
+  "mythologyIds": ["les-miserables"],
+  "description": "『レ・ミゼラブル』に登場する警察官。監獄の中で生まれ、法と権威を絶対のものとして生きる。かつてトゥーロンの徒刑場の看守としてジャン・ヴァルジャンを見知っており、名を変えて市長となった彼の正体を疑い、執念深く追い続ける。だが、宿敵ヴァルジャンに命を救われたことで信念が揺らぎ、セーヌ川に身を投げる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "監獄に生まれた男"
+    },
+    {
+      "type": "paragraph",
+      "text": "ジャヴェールは、トランプ占いの女を母として、監獄の中で生まれました。社会の外に生まれついた彼は、自分がけっして社会の中に戻れないことを知り、社会を守る側、つまり警察の人間になる道を選びます。",
+      "claimIds": ["fg-javert-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "法と良心のはざまで"
+    },
+    {
+      "type": "paragraph",
+      "text": "バリケードでヴァルジャンに命を救われたジャヴェールは、その後、下水道から出てきたヴァルジャンを捕らえる機会を得ながら、彼を見逃してしまいます。法に従うことしか知らなかったジャヴェールは、自分の中の矛盾に耐えられず、セーヌ川に身を投げました。",
+      "claimIds": ["fg-javert-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-javert-1",
+      "text": "ジャヴェールはトランプ占いの女を母として監獄の中で生まれた。社会の外に生まれた彼は、社会を守る側である警察に入った。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『レ・ミゼラブル』第1部第5編第5章"
+    },
+    {
+      "id": "fg-javert-2",
+      "text": "ヴァルジャンに命を救われ、自らも彼を見逃したジャヴェールは、法と良心の板挟みに苦しみ、セーヌ川に身を投げた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『レ・ミゼラブル』第5部第4編"
+    }
+  ],
+  "relatedFigureIds": ["jean-valjean"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["hugo-les-miserables"]
+}

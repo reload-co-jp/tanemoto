@@ -1,0 +1,75 @@
+{
+  "id": "jean-valjean",
+  "slug": "jean-valjean",
+  "name": "ジャン・ヴァルジャン",
+  "reading": "じゃん・ゔぁるじゃん",
+  "originalName": "Jean Valjean",
+  "romanized": "Jean Valjean",
+  "alternativeNames": ["マドレーヌ氏", "フォーシュルヴァン"],
+  "type": "fictional",
+  "roles": ["元徒刑囚", "工場主・市長"],
+  "mythologyIds": ["les-miserables"],
+  "description": "ユゴーの小説『レ・ミゼラブル』（1862年）の主人公。飢えた姉の子どもたちのためにパンを1つ盗んで徒刑場に送られ、脱獄を企てた罪も重なって19年を獄中で過ごした。出獄後、ミリエル司教の慈悲に触れて生まれ変わり、名を変えて工場主・市長となる。不幸な女工ファンティーヌの娘コゼットを引き取り、警部ジャヴェールに追われながら、生涯をかけて彼女を守り育てた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "一切れのパンと19年"
+    },
+    {
+      "type": "paragraph",
+      "text": "ジャン・ヴァルジャンは貧しい枝切り職人で、夫を亡くした姉と7人の子どもたちを養っていました。仕事のない冬、ヴァルジャンはパン屋の窓ガラスを割ってパンを1つ盗み、5年の徒刑を言い渡されます。脱獄を企てるたびに刑は延び、徒刑場を出たときには19年がたっていました。",
+      "claimIds": ["fg-jean-valjean-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "銀の燭台"
+    },
+    {
+      "type": "paragraph",
+      "text": "出獄したヴァルジャンを泊めてくれたのは、ミリエル司教だけでした。ところがヴァルジャンは、その夜、司教の銀の食器を盗んで逃げ出します。憲兵に捕まって連れ戻されたヴァルジャンに、司教は「食器はわたしがあげたものだ」と言い、さらに銀の燭台まで渡して、正直な人間になると約束したことを忘れないようにと告げました。",
+      "claimIds": ["fg-jean-valjean-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "宿敵を逃がす"
+    },
+    {
+      "type": "paragraph",
+      "text": "1832年、パリの暴動のバリケードで、スパイとして捕らえられた警部ジャヴェールの処刑を、ヴァルジャンは自分から引き受けます。しかしヴァルジャンはジャヴェールを縛めから解いて逃がし、空に向けて銃を撃ちました。",
+      "claimIds": ["fg-jean-valjean-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-jean-valjean-1",
+      "text": "姉の7人の子どもたちが飢えていた冬、ジャン・ヴァルジャンはパン屋の窓ガラスを割ってパンを1つ盗み、5年の徒刑を言い渡された。脱獄の企てによって刑が延び、19年を徒刑場で過ごした。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『レ・ミゼラブル』第1部第2編第6章"
+    },
+    {
+      "id": "fg-jean-valjean-2",
+      "text": "ヴァルジャンはミリエル司教の銀の食器を盗んで逃げたが、憲兵に連れ戻された。司教は食器は自分が与えたものだと言い、銀の燭台も渡して、正直な人間になると約束したことを忘れないようにと告げた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『レ・ミゼラブル』第1部第2編第12章"
+    },
+    {
+      "id": "fg-jean-valjean-3",
+      "text": "バリケードで捕らえられたジャヴェールの処刑を引き受けたヴァルジャンは、彼の縛めを解いて逃がし、空に向けて銃を撃った。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『レ・ミゼラブル』第5部第1編第19章"
+    }
+  ],
+  "relatedFigureIds": ["javert"],
+  "relatedStoryIds": ["the-bishops-candlesticks"],
+  "articleIds": [],
+  "sourceIds": ["hugo-les-miserables"]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "league-of-extraordinary-gentlemen-m",
+  "slug": "league-of-extraordinary-gentlemen-m",
+  "name": "M（モリアーティ教授）",
+  "reading": "えむ（もりあーてぃきょうじゅ）",
+  "alternativeNames": ["ファントム", "ジェームズ・モリアーティ"],
+  "workId": "league-of-extraordinary-gentlemen",
+  "description": {
+    "text": "同盟を結成したイギリス政府の謎の人物「M」。その正体は、テロ集団を率いる仮面の男「ファントム」であり、シャーロック・ホームズの宿敵ジェームズ・モリアーティ教授だった。",
+    "claimIds": ["lxg-m-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "moriarty",
+      "label": "犯罪界の黒幕",
+      "inWork": {
+        "text": "Mは同盟を結成しながら、裏では仮面の「ファントム」として戦争を起こし、そこから利益を得ようとしていた。",
+        "claimIds": ["lxg-m-work"]
+      },
+      "inMyth": {
+        "text": "原作のホームズは、モリアーティを、ロンドンの悪事の大半を陰で操る「犯罪界のナポレオン」と呼んだ。",
+        "claimIds": ["lxg-m-myth-napoleon"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "moriarty",
+      "label": "ホームズの宿敵",
+      "inWork": {
+        "text": "Mの正体は、シャーロック・ホームズの宿敵、ジェームズ・モリアーティ教授だった。",
+        "claimIds": ["lxg-m-work"]
+      },
+      "inMyth": {
+        "text": "原作の「最後の事件」で、ホームズとモリアーティはライヘンバッハの滝の上で対決し、ともに滝壺に落ちたと考えられた。",
+        "claimIds": ["lxg-m-myth-falls"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のモリアーティは、ホームズとともにライヘンバッハの滝に消える。本作は、その後も生き延びたモリアーティが、新しい世紀に世界大戦を起こそうとたくらむという設定で、彼を物語の黒幕に据えている。",
+      "claimIds": ["lxg-m-myth-falls", "lxg-m-work", "lxg-m-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lxg-m-work",
+      "text": "Mは、同盟を結成したイギリス政府側の人物。その正体はテロ集団を率いる「ファントム」で、世界大戦から利益を得るために同盟を操っていた。クォーターメインは、Mがシャーロック・ホームズの宿敵ジェームズ・モリアーティ教授であることを見抜く。Mは変装の才と強大な知性を使って同盟を操る人物として描かれ、リチャード・ロクスバーグが演じた。",
+      "classification": "creative",
+      "sourceIds": ["work-league-of-extraordinary-gentlemen"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The League of Extraordinary Gentlemen (film)」の記述で確認。"
+    },
+    {
+      "id": "lxg-m-myth-napoleon",
+      "text": "ホームズはモリアーティを、ロンドンの悪事の大半と未解決事件のほとんどを陰で操る「犯罪界のナポレオン」と呼んだ。",
+      "classification": "fact",
+      "sourceIds": ["doyle-final-problem"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「最後の事件」"
+    },
+    {
+      "id": "lxg-m-myth-falls",
+      "text": "ホームズとモリアーティはライヘンバッハの滝の上の小道で対決し、ワトソンが戻ったときには二人の姿はなく、ともに滝壺に落ちたと考えられた。",
+      "classification": "fact",
+      "sourceIds": ["doyle-final-problem"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「最後の事件」"
+    },
+    {
+      "id": "lxg-m-cmp-1",
+      "text": "原作のモリアーティは、ホームズとともにライヘンバッハの滝に消える。本作は、その後も生き延びたモリアーティが、新しい世紀に世界大戦を起こそうとたくらむという設定で、彼を物語の黒幕に据えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-league-of-extraordinary-gentlemen",
+    "doyle-final-problem"
+  ],
+  "articleIds": []
+}

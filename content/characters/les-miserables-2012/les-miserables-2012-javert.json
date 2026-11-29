@@ -1,0 +1,89 @@
+{
+  "id": "les-miserables-2012-javert",
+  "slug": "les-miserables-2012-javert",
+  "name": "ジャベール",
+  "reading": "じゃべーる",
+  "alternativeNames": [],
+  "workId": "les-miserables-2012",
+  "description": {
+    "text": "かつてトゥーロンの徒刑場の看守だった警察官。市長となったバルジャンの町に警察署長として赴任し、荷車の下敷きになった男を怪力で救うバルジャンの姿を見て、その正体を疑いはじめる。",
+    "claimIds": ["lm12-jt-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "javert",
+      "label": "バルジャンを追う警官",
+      "inWork": {
+        "text": "ジャベールは、名前を変えたバルジャンの正体を疑い、コゼットを連れて逃げた彼を追い続ける。",
+        "claimIds": ["lm12-jt-work"]
+      },
+      "inMyth": {
+        "text": "原作のジャヴェールは、トランプ占いの女を母として監獄の中で生まれ、社会を守る側である警察に入った。",
+        "claimIds": ["lm12-jt-myth-born"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "javert",
+      "label": "セーヌ川への身投げ",
+      "inWork": {
+        "text": "敵であるバルジャンの慈悲と、それに応えて彼を見逃した自分自身に心を乱されたジャベールは、セーヌ川に身を投げる。",
+        "claimIds": ["lm12-jt-work-end"]
+      },
+      "inMyth": {
+        "text": "原作でも、ヴァルジャンに命を救われ、自らも彼を見逃したジャヴェールは、法と良心の板挟みに苦しみ、セーヌ川に身を投げた。",
+        "claimIds": ["lm12-jt-myth-end"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作も本作も、ジャヴェール（ジャベール）の最期は、宿敵に命を救われたことで法への信念が揺らぎ、セーヌ川に身を投げるというもの。法と正義のあいだで揺れる人物像が、両者に共通している。",
+      "claimIds": ["lm12-jt-myth-end", "lm12-jt-work-end", "lm12-jt-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lm12-jt-work",
+      "text": "ジャベールは、かつてトゥーロンの徒刑場の看守だった人物。市長となったバルジャンの町に新しい警察署長として着任し、荷車の下敷きになった労働者をバルジャンが助ける姿を見て、その正体を疑う。正体を明かしたバルジャンがコゼットを連れて逃げると、ジャベールは彼を追い続ける。",
+      "classification": "creative",
+      "sourceIds": ["work-les-miserables-2012"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Les Misérables (2012 film)」の記述で確認。"
+    },
+    {
+      "id": "lm12-jt-work-end",
+      "text": "バリケードから下水道を通って逃れたバルジャンを待ち受けていたジャベールは、瀕死のマリウスを見て二人を見逃す。宿敵の慈悲と、それに応えた自分自身の慈悲に心を乱されたジャベールは、セーヌ川に身を投げる。",
+      "classification": "creative",
+      "sourceIds": ["work-les-miserables-2012"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Les Misérables (2012 film)」の記述で確認。"
+    },
+    {
+      "id": "lm12-jt-myth-born",
+      "text": "ジャヴェールはトランプ占いの女を母として監獄の中で生まれた。社会の外に生まれた彼は、社会を守る側である警察に入った。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『レ・ミゼラブル』第1部第5編第5章"
+    },
+    {
+      "id": "lm12-jt-myth-end",
+      "text": "ヴァルジャンに命を救われ、自らも彼を見逃したジャヴェールは、法と良心の板挟みに苦しみ、セーヌ川に身を投げた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『レ・ミゼラブル』第5部第4編"
+    },
+    {
+      "id": "lm12-jt-cmp-1",
+      "text": "原作も本作も、ジャヴェール（ジャベール）の最期は、宿敵に命を救われたことで法への信念が揺らぎ、セーヌ川に身を投げるというもの。法と正義のあいだで揺れる人物像が、両者に共通している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-les-miserables-2012", "hugo-les-miserables"],
+  "articleIds": []
+}

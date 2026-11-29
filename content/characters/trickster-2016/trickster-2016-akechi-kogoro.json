@@ -1,0 +1,85 @@
+{
+  "id": "trickster-2016-akechi-kogoro",
+  "slug": "trickster-2016-akechi-kogoro",
+  "name": "明智小五郎",
+  "reading": "あけちこごろう",
+  "alternativeNames": [],
+  "workId": "trickster-2016",
+  "description": {
+    "text": "「明智探偵事務所」の主である探偵。元傭兵で、推理力と身体能力は抜群だが、無精な性格であまり仕事をしない。怪人二十面相とは過去に因縁がある。",
+    "claimIds": ["trk-ak-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "personality",
+      "figureId": "akechi-kogoro",
+      "label": "無精な名探偵",
+      "inWork": {
+        "text": "明智は推理力と身体能力に優れるが、無精な性格であまり仕事をせず、少年探偵団の活動にも基本的に口出ししない。",
+        "claimIds": ["trk-ak-work"]
+      },
+      "inMyth": {
+        "text": "原作「D坂の殺人事件」の明智も、これという職業をもたない風変わりな青年で、もじゃもじゃの髪を指でかき回す癖があり、身なりにはかまわなかった。",
+        "claimIds": ["trk-ak-myth-dzaka"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "akechi-kogoro",
+      "label": "二十面相の宿敵",
+      "inWork": {
+        "text": "物語は、少年探偵団の成長と、明智と二十面相との因縁の二本の軸で進んでいく。",
+        "claimIds": ["trk-ak-work"]
+      },
+      "inMyth": {
+        "text": "原作の『怪人二十面相』は、怪盗二十面相と日本一の名探偵明智小五郎との知恵比べの物語で、明智には小林芳雄という少年助手がいた。",
+        "claimIds": ["trk-ak-myth-nijumenso"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の明智は、少年助手の小林芳雄や少年探偵団を率いる名探偵。本作の明智は、元傭兵という新しい経歴をもち、少年探偵団を見守る大人として描かれている。",
+      "claimIds": ["trk-ak-myth-nijumenso", "trk-ak-work", "trk-ak-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "trk-ak-work",
+      "text": "明智小五郎は「明智探偵事務所」の主である38歳の探偵で、元傭兵。推理力と身体能力は抜群だが、無精な性格であまり仕事をせず、少年探偵団の活動には基本的に口出ししない。数々の事件を解決した「警察の謎の協力者」としてマスコミにもてはやされ有名人となるが、実際には少年探偵団の功績が大きい。物語は、探偵団の少年たちの成長と、明智と二十面相との因縁の二本の軸で進む。",
+      "classification": "creative",
+      "sourceIds": ["work-trickster-2016"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「TRICKSTER -江戸川乱歩「少年探偵団」より-」の記述で確認。"
+    },
+    {
+      "id": "trk-ak-myth-dzaka",
+      "text": "明智小五郎は二十五歳を越していない、これという職業をもたない風変わりな青年で、もじゃもじゃの長い髪を指でかき回す癖があった。事件の夜には、いつもの荒い棒縞の浴衣を着て現れた。",
+      "classification": "fact",
+      "sourceIds": ["rampo-d-zaka"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「D坂の殺人事件」（上）事実・（下）推理"
+    },
+    {
+      "id": "trk-ak-myth-nijumenso",
+      "text": "『怪人二十面相』は、怪盗二十面相と日本一の名探偵明智小五郎との知恵比べの物語であり、明智には小林芳雄という少年助手がいる。",
+      "classification": "fact",
+      "sourceIds": ["rampo-kaijin-nijumenso"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『怪人二十面相』はしがき"
+    },
+    {
+      "id": "trk-ak-cmp-1",
+      "text": "原作の明智は、少年助手の小林芳雄や少年探偵団を率いる名探偵。本作の明智は、元傭兵という新しい経歴をもち、少年探偵団を見守る大人として描かれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-trickster-2016",
+    "rampo-d-zaka",
+    "rampo-kaijin-nijumenso"
+  ],
+  "articleIds": []
+}

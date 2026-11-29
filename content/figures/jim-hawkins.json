@@ -1,0 +1,57 @@
+{
+  "id": "jim-hawkins",
+  "slug": "jim-hawkins",
+  "name": "ジム・ホーキンズ",
+  "reading": "じむ・ほーきんず",
+  "originalName": "Jim Hawkins",
+  "romanized": "Jim Hawkins",
+  "alternativeNames": [],
+  "type": "fictional",
+  "roles": ["宿屋の息子", "語り手"],
+  "mythologyIds": ["treasure-island"],
+  "description": "『宝島』の主人公で語り手。イギリスの海辺の宿屋「ベンボウ提督亭」の息子。宿に泊まりこんでいた老海賊ビリー・ボーンズの遺品から、海賊フリント船長の宝の地図を見つけ、地主トリローニや医者リヴジーとともに宝島へ向かう。航海のなかで、コックのロング・ジョン・シルヴァーの正体を知ることになる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ベンボウ提督亭"
+    },
+    {
+      "type": "paragraph",
+      "text": "ジムの父は、イギリスの海辺で「ベンボウ提督亭」という宿屋を営んでいました。そこに、頬に刀傷のある日焼けした老水夫が泊まりこみます。ビリー・ボーンズと呼ばれたこの男は、ジムに「片脚の船乗り」に気をつけるよう頼みました。",
+      "claimIds": ["fg-jim-hawkins-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "宝の地図"
+    },
+    {
+      "type": "paragraph",
+      "text": "ビリー・ボーンズが死ぬと、ジムと母親は彼の船箱を開けました。ジムが持ち出した油布の包みを、地主トリローニと医者リヴジーの前で開くと、フリント船長が宝を埋めた島の地図が出てきたのです。",
+      "claimIds": ["fg-jim-hawkins-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-jim-hawkins-1",
+      "text": "ジムの父はベンボウ提督亭という宿屋を営んでおり、そこに頬に刀傷のある老水夫が泊まりこんだ。老水夫はジムに、片脚の船乗りに気をつけるよう頼んだ。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-treasure-island"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『宝島』第1章"
+    },
+    {
+      "id": "fg-jim-hawkins-2",
+      "text": "ジムは老水夫の船箱から油布の包みを持ち出した。それを開くと、フリント船長が宝を埋めた島の地図が入っていた。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-treasure-island"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『宝島』第4章・第6章"
+    }
+  ],
+  "relatedFigureIds": ["long-john-silver"],
+  "relatedStoryIds": ["the-apple-barrel"],
+  "articleIds": [],
+  "sourceIds": ["stevenson-treasure-island"]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "les-miserables-2012-jean-valjean",
+  "slug": "les-miserables-2012-jean-valjean",
+  "name": "ジャン・バルジャン",
+  "reading": "じゃん・ばるじゃん",
+  "alternativeNames": ["バルジャン"],
+  "workId": "les-miserables-2012",
+  "description": {
+    "text": "パンを盗んだ罪などで19年を徒刑場で過ごした元囚人。司教の慈悲に触れて生まれ変わり、名を変えて工場主・市長となる。亡くなった女工ファンティーヌとの約束を守り、その娘コゼットを育てる。",
+    "claimIds": ["lm12-jv-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "jean-valjean",
+      "label": "銀の食器と司教",
+      "inWork": {
+        "text": "仮釈放されたバルジャンは司教の銀の食器を盗んで捕まるが、司教は食器は自分が与えたものだと言い、正直な人生を始めるために使うよう告げる。",
+        "claimIds": ["lm12-jv-work"]
+      },
+      "inMyth": {
+        "text": "原作でも、ミリエル司教は盗まれた銀の食器を自分が与えたものだと言い、銀の燭台も渡して、正直な人間になると約束したことを忘れないようにと告げた。",
+        "claimIds": ["lm12-jv-myth-bishop"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "jean-valjean",
+      "label": "ジャベールを逃がす",
+      "inWork": {
+        "text": "バリケードで捕らえられたジャベールの処刑を申し出たバルジャンは、彼を撃ったふりをして逃がす。",
+        "claimIds": ["lm12-jv-work-javert"]
+      },
+      "inMyth": {
+        "text": "原作でも、バルジャンはジャヴェールの縛めを解いて逃がし、空に向けて銃を撃った。",
+        "claimIds": ["lm12-jv-myth-javert"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のヴァルジャンは、パン1つを盗んだ罪と脱獄の企てで19年を徒刑場で過ごした。本作もこの設定を受け継ぎ、ミュージカルの歌を通して、司教との出会いからコゼットの結婚までの生涯を描いている。",
+      "claimIds": ["lm12-jv-myth-prison", "lm12-jv-work", "lm12-jv-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lm12-jv-work",
+      "text": "1815年、ジャン・バルジャンは、パンを盗んだ罪と脱獄を企てた罪による19年の刑を終え、トゥーロンの徒刑場から仮釈放される。仮釈放の身分のため職も宿も得られないが、ディーニュの司教に迎えられる。バルジャンは司教の銀の食器を盗んで捕まるが、司教は自分が与えたのだと言い、それを使って正直な人生を始めるよう告げる。心を動かされたバルジャンは仮釈放の身分を捨てて名前を変え、8年後には工場主・市長となっている。",
+      "classification": "creative",
+      "sourceIds": ["work-les-miserables-2012"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Les Misérables (2012 film)」の記述で確認。"
+    },
+    {
+      "id": "lm12-jv-work-javert",
+      "text": "バリケードで正体を見破られて捕らえられたジャベールの処刑を、バルジャンは自分から申し出るが、彼を撃ったふりをして逃がす。",
+      "classification": "creative",
+      "sourceIds": ["work-les-miserables-2012"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Les Misérables (2012 film)」の記述で確認。"
+    },
+    {
+      "id": "lm12-jv-myth-bishop",
+      "text": "ヴァルジャンはミリエル司教の銀の食器を盗んで逃げたが、憲兵に連れ戻された。司教は食器は自分が与えたものだと言い、銀の燭台も渡して、正直な人間になると約束したことを忘れないようにと告げた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『レ・ミゼラブル』第1部第2編第12章"
+    },
+    {
+      "id": "lm12-jv-myth-javert",
+      "text": "バリケードで捕らえられたジャヴェールの処刑を引き受けたヴァルジャンは、彼の縛めを解いて逃がし、空に向けて銃を撃った。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『レ・ミゼラブル』第5部第1編第19章"
+    },
+    {
+      "id": "lm12-jv-myth-prison",
+      "text": "姉の7人の子どもたちが飢えていた冬、ジャン・ヴァルジャンはパン屋の窓ガラスを割ってパンを1つ盗み、5年の徒刑を言い渡された。脱獄の企てによって刑が延び、19年を徒刑場で過ごした。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『レ・ミゼラブル』第1部第2編第6章"
+    },
+    {
+      "id": "lm12-jv-cmp-1",
+      "text": "原作のヴァルジャンは、パン1つを盗んだ罪と脱獄の企てで19年を徒刑場で過ごした。本作もこの設定を受け継ぎ、ミュージカルの歌を通して、司教との出会いからコゼットの結婚までの生涯を描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-les-miserables-2012", "hugo-les-miserables"],
+  "articleIds": []
+}

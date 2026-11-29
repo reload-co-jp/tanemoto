@@ -16,7 +16,7 @@
       "text": "「ドラキュラ」の名は、15世紀にオスマン帝国と戦ったワラキア公ヴラド3世（ヴラド・ドラクラ）から借りたものと考えられており、作中でも伯爵はトルコ人と戦った一族の出とされます。実在のヴラド3世が吸血鬼だったという伝承があったわけではなく、両者を結びつけたのはこの小説です。"
     }
   ],
-  "figureIds": ["dracula"],
+  "figureIds": ["dracula", "mina-harker"],
   "storyIds": ["no-reflection", "death-of-dracula"],
   "sourceIds": ["stoker-dracula"],
   "kind": "literature",

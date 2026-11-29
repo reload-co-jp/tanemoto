@@ -1,0 +1,63 @@
+{
+  "id": "league-of-extraordinary-gentlemen-nemo",
+  "slug": "league-of-extraordinary-gentlemen-nemo",
+  "name": "ネモ船長",
+  "reading": "ねもせんちょう",
+  "alternativeNames": [],
+  "workId": "league-of-extraordinary-gentlemen",
+  "description": {
+    "text": "潜水艦ノーチラス号の船長で、すぐれた剣士であり科学者。同盟に加わり、ノーチラス号で仲間たちをヴェネツィアへ運ぶ。",
+    "claimIds": ["lxg-nm-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "setting",
+      "figureId": "captain-nemo",
+      "label": "ノーチラス号",
+      "inWork": {
+        "text": "ネモの潜水艦ノーチラス号は、同盟の移動手段となり、物語の最後には同盟の仲間たちの家となる。",
+        "claimIds": ["lxg-nm-work"]
+      },
+      "inMyth": {
+        "text": "原作の『海底二万里』では、ネモ船長は陸の人間社会と縁を切った者として、潜水艦ノーチラス号で海の中に暮らしていた。",
+        "claimIds": ["lxg-nm-myth-nautilus"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のネモは、陸の社会と縁を切って海に生きる孤高の人物。本作のネモは、その潜水艦と科学の力で同盟を支え、最後には仲間たちにノーチラス号を家として差し出す。",
+      "claimIds": ["lxg-nm-myth-nautilus", "lxg-nm-work", "lxg-nm-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lxg-nm-work",
+      "text": "ネモは潜水艦ノーチラス号の船長で、すぐれた剣士であり科学者。ナスィールッディーン・シャーが演じた。Mによって同盟に招かれ、一行はノーチラス号でヴェネツィアへ向かう。物語の最後、ネモは同盟の仲間たちにノーチラス号を家として提供し、彼らは新しい世紀にも戦争をたくらむ者と戦い続けることを決める。",
+      "classification": "creative",
+      "sourceIds": ["work-league-of-extraordinary-gentlemen"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The League of Extraordinary Gentlemen (film)」の記述で確認。"
+    },
+    {
+      "id": "lxg-nm-myth-nautilus",
+      "text": "アロナックス教授は潜水艦ノーチラス号に捕らわれ、船長ネモから、自分は陸の人間社会と縁を切った者だと告げられる。ネモは二度と陸に戻らないことを条件に船内での自由を与えた。",
+      "classification": "fact",
+      "sourceIds": ["verne-twenty-thousand-leagues"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海底二万里』第1部 第10章ほか"
+    },
+    {
+      "id": "lxg-nm-cmp-1",
+      "text": "原作のネモは、陸の社会と縁を切って海に生きる孤高の人物。本作のネモは、その潜水艦と科学の力で同盟を支え、最後には仲間たちにノーチラス号を家として差し出す。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-league-of-extraordinary-gentlemen",
+    "verne-twenty-thousand-leagues"
+  ],
+  "articleIds": []
+}

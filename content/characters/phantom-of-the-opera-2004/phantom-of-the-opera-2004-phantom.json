@@ -1,0 +1,121 @@
+{
+  "id": "phantom-of-the-opera-2004-phantom",
+  "slug": "phantom-of-the-opera-2004-phantom",
+  "name": "ファントム",
+  "reading": "ふぁんとむ",
+  "alternativeNames": ["オペラ座の怪人", "オペラ座の幽霊"],
+  "workId": "phantom-of-the-opera-2004",
+  "description": {
+    "text": "オペラ座の地下に住む仮面の男。「オペラ座の幽霊」として劇場を恐れさせる一方、「音楽の天使」としてクリスティーヌに歌を教え、彼女に執着する。",
+    "claimIds": ["po04-ph-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "erik",
+      "label": "地下の住まいと仮面",
+      "inWork": {
+        "text": "ファントムはクリスティーヌを鏡の向こうから地下の住まいへ連れて行く。目覚めたクリスティーヌが好奇心から仮面を外すと、ファントムは激しく怒り、手で顔を覆った。",
+        "claimIds": ["po04-ph-work"]
+      },
+      "inMyth": {
+        "text": "原作でも、エリックはクリスティーヌを地底湖の向こうの住まいに招き、クリスティーヌは衝動を抑えきれずに仮面をはぎ取った。",
+        "claimIds": ["po04-ph-myth-mask"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "erik",
+      "label": "シャンデリアの落下",
+      "inWork": {
+        "text": "ファントムは自作のオペラの上演中にクリスティーヌに仮面をはがされると、彼女を連れ去り、客席のシャンデリアを落として炎で追っ手をはばむ。",
+        "claimIds": ["po04-ph-work-chandelier"]
+      },
+      "inMyth": {
+        "text": "原作では、『ファウスト』の上演中に、歌姫カルロッタが声を失った直後、巨大なシャンデリアが客席に落ちた。",
+        "claimIds": ["po04-ph-myth-chandelier"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "erik",
+      "label": "怪人の結末",
+      "inWork": {
+        "text": "ファントムは、哀れみから口づけしたクリスティーヌの思いに心を動かされ、彼女とラウルを去らせる。そして群衆が来る前に姿を消す。",
+        "claimIds": ["po04-ph-work-end"]
+      },
+      "inMyth": {
+        "text": "原作でも、エリックは額に口づけをしてくれたクリスティーヌをラウルとともに解放し、その3週間後、新聞に「エリック死す」という広告が載った。",
+        "claimIds": ["po04-ph-myth-end"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の怪人エリックは、最後にクリスティーヌを解放したのち死んだことが明かされる。本作のファントムも彼女を解放するが、その後の生死ははっきりせず、結末には怪人がなお生きていることがほのめかされる。",
+      "claimIds": ["po04-ph-myth-end", "po04-ph-work-end", "po04-ph-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "po04-ph-work",
+      "text": "「オペラ座の幽霊」、通称ファントムは、劇場の地下に住むといわれる仮面の男で、クリスティーヌに歌を教えていた「音楽の天使」の正体でもある。鏡の中からクリスティーヌの前に現れたファントムは、彼女を地下の住まいへ連れて行く。目覚めたクリスティーヌが好奇心から彼の仮面を外すと、ファントムは激しく怒り、手で顔を覆った。",
+      "classification": "creative",
+      "sourceIds": ["work-phantom-of-the-opera-2004"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Phantom of the Opera (2004 film)」の記述で確認。"
+    },
+    {
+      "id": "po04-ph-work-chandelier",
+      "text": "ファントムは自作のオペラ『ドン・ファンの勝利』の上演中に主役の歌手になりすましてクリスティーヌに近づくが、二重唱の最中に彼女に仮面をはがされ、醜い顔をさらされる。ファントムはクリスティーヌを連れ去り、客席のシャンデリアを落として劇場を炎に包み、追跡をはばむ。",
+      "classification": "creative",
+      "sourceIds": ["work-phantom-of-the-opera-2004"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Phantom of the Opera (2004 film)」の記述で確認。"
+    },
+    {
+      "id": "po04-ph-work-end",
+      "text": "ファントムはラウルの命と引きかえにクリスティーヌに結婚を迫るが、彼女は哀れみからファントムに口づけする。その思いやりに心を動かされたファントムは、二人を去らせ、群衆が到着する前に姿を消す。のちの1919年、クリスティーヌの墓には、彼女の指輪を結んだばらが供えられており、ファントムがまだ生きていることがほのめかされる。",
+      "classification": "creative",
+      "sourceIds": ["work-phantom-of-the-opera-2004"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Phantom of the Opera (2004 film)」の記述で確認。"
+    },
+    {
+      "id": "po04-ph-myth-mask",
+      "text": "仮面の男はクリスティーヌを連れてオペラ座の地下の湖を小舟で渡り、自分の住まいに招いた。男は、名前も国ももたず、エリックという名は偶然つけたものだと語った。クリスティーヌは衝動を抑えきれず男の仮面をはぎ取り、その顔を見て恐怖した。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第12章「アポロンの竪琴」"
+    },
+    {
+      "id": "po04-ph-myth-chandelier",
+      "text": "『ファウスト』の上演中、歌姫カルロッタはヒキガエルのような声しか出せなくなり、直後に巨大なシャンデリアが客席に落ちて死者が出た。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第7章「『ファウスト』上演とその後」"
+    },
+    {
+      "id": "po04-ph-myth-end",
+      "text": "エリックは、額に口づけをしてくれたクリスティーヌをラウルとともに解放した。3週間後、新聞に「エリック死す」という広告が載った。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第26章「怪人の恋の終わり」"
+    },
+    {
+      "id": "po04-ph-cmp-1",
+      "text": "原作の怪人エリックは、最後にクリスティーヌを解放したのち死んだことが明かされる。本作のファントムも彼女を解放するが、その後の生死ははっきりせず、結末には怪人がなお生きていることがほのめかされる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-phantom-of-the-opera-2004",
+    "leroux-phantom-of-the-opera"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "a-tear-for-a-drop-of-water",
+    "title": "一滴の水に一粒の涙",
+    "mythologyIds": ["notre-dame-de-paris"],
+    "figureIds": ["quasimodo", "esmeralda"],
+    "summary": "エスメラルダをさらおうとした罪で、カジモドはグレーヴ広場のさらし台に縛られ、鞭打たれた。群衆は醜い鐘つきをあざけり、石を投げつける。のどの渇きに苦しんだカジモドが「水を！」と叫んでも、誰も応じない。そのとき、さらわれかけた当のエスメラルダが進み出て、ひょうたんの水を彼の口元に差し出した。醜い男の目から、大粒の涙がひとしずくこぼれ落ちた。",
+    "sourceIds": ["hugo-notre-dame-de-paris"],
+    "sourceLocation": "『ノートルダム・ド・パリ』第6編第4章"
+  }
+]

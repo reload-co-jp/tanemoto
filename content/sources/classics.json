@@ -1071,5 +1071,113 @@
     "url": "https://www.gutenberg.org/ebooks/1661",
     "urlLabel": "Project Gutenberg（『シャーロック・ホームズの冒険』英語原文）",
     "notes": "シャーロック・ホームズの短編第1作。ホームズを出し抜いた女性アイリーン・アドラーが登場する。"
+  },
+  {
+    "id": "hugo-notre-dame-de-paris",
+    "title": "ノートルダム・ド・パリ",
+    "originalTitle": "Notre-Dame de Paris",
+    "author": "ヴィクトル・ユゴー",
+    "type": "primary",
+    "publishedPeriod": "1831年",
+    "url": "https://fr.wikisource.org/wiki/Notre-Dame_de_Paris",
+    "urlLabel": "Wikisource（フランス語原文）",
+    "notes": "15世紀のパリを舞台に、ノートルダム大聖堂の鐘つきカジモド、踊り子エスメラルダ、副司教フロロらの運命を描く歴史小説。日本では『ノートルダムのせむし男』の題でも知られる。箇所は「編・章」で示す。"
+  },
+  {
+    "id": "hugo-les-miserables",
+    "title": "レ・ミゼラブル",
+    "originalTitle": "Les Misérables",
+    "author": "ヴィクトル・ユゴー",
+    "type": "primary",
+    "publishedPeriod": "1862年",
+    "url": "https://fr.wikisource.org/wiki/Les_Mis%C3%A9rables",
+    "urlLabel": "Wikisource（フランス語原文）",
+    "notes": "パン1つを盗んで19年を徒刑場で過ごしたジャン・ヴァルジャンの生涯を軸に、19世紀前半のフランス社会を描く大河小説。日本では『ああ無情』の題でも知られる。箇所は「部・編・章」で示す。"
+  },
+  {
+    "id": "dumas-monte-cristo",
+    "title": "モンテ・クリスト伯",
+    "originalTitle": "Le Comte de Monte-Cristo",
+    "author": "アレクサンドル・デュマ",
+    "type": "primary",
+    "publishedPeriod": "1844–1846年",
+    "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo",
+    "urlLabel": "Wikisource（フランス語原文）",
+    "notes": "無実の罪で14年間投獄された船乗りエドモン・ダンテスが、財宝を得て「モンテ・クリスト伯」となり、自分を陥れた者たちに復讐する長編小説。日本では黒岩涙香の翻案『巌窟王』の題でも知られる。箇所は全117章の章番号で示す。"
+  },
+  {
+    "id": "stevenson-treasure-island",
+    "title": "宝島",
+    "originalTitle": "Treasure Island",
+    "author": "ロバート・ルイス・スティーヴンソン",
+    "type": "primary",
+    "publishedPeriod": "1883年（単行本）",
+    "url": "https://www.gutenberg.org/ebooks/120",
+    "urlLabel": "Project Gutenberg（英語原文）",
+    "notes": "宿屋の少年ジム・ホーキンズが、海賊フリント船長の宝の地図を手に入れ、片脚の海賊ロング・ジョン・シルヴァーらとともに宝島へ向かう冒険小説。箇所は章番号で示す。"
+  },
+  {
+    "id": "leroux-phantom-of-the-opera",
+    "title": "オペラ座の怪人",
+    "originalTitle": "Le Fantôme de l'Opéra",
+    "author": "ガストン・ルルー",
+    "type": "primary",
+    "publishedPeriod": "1909–1910年（新聞連載）、1910年（単行本）",
+    "url": "https://www.gutenberg.org/ebooks/175",
+    "urlLabel": "Project Gutenberg（英訳）",
+    "notes": "パリ・オペラ座の地下に住む怪人エリックと、若い歌手クリスティーヌ・ダーエ、ラウル・ド・シャニー子爵をめぐる怪奇ロマン小説。箇所は、アレクサンダー・テイシェイラ・デ・マットスによる英訳（1911年）の章番号と章題で示す。"
+  },
+  {
+    "id": "stevenson-jekyll-hyde",
+    "title": "ジキル博士とハイド氏",
+    "originalTitle": "Strange Case of Dr Jekyll and Mr Hyde",
+    "author": "ロバート・ルイス・スティーヴンソン",
+    "type": "primary",
+    "publishedPeriod": "1886年",
+    "url": "https://www.gutenberg.org/ebooks/43",
+    "urlLabel": "Project Gutenberg（英語原文）",
+    "notes": "善と悪を切り離す薬を作り、邪悪なハイド氏に変身するようになったジキル博士の運命を、友人の弁護士アタスンの視点から描く中編小説。箇所は章題で示す。"
+  },
+  {
+    "id": "wilde-dorian-gray",
+    "title": "ドリアン・グレイの肖像",
+    "originalTitle": "The Picture of Dorian Gray",
+    "author": "オスカー・ワイルド",
+    "type": "primary",
+    "publishedPeriod": "1890年（雑誌掲載）、1891年（単行本）",
+    "url": "https://www.gutenberg.org/ebooks/174",
+    "urlLabel": "Project Gutenberg（英語原文）",
+    "notes": "自分のかわりに肖像画が年をとるよう願った美青年ドリアン・グレイの堕落を描く長編小説。箇所は全20章の1891年版の章番号で示す。"
+  },
+  {
+    "id": "barrie-peter-and-wendy",
+    "title": "ピーター・パンとウェンディ",
+    "originalTitle": "Peter and Wendy",
+    "author": "J・M・バリー",
+    "type": "primary",
+    "publishedPeriod": "1911年",
+    "url": "https://www.gutenberg.org/ebooks/16",
+    "urlLabel": "Project Gutenberg（英語原文）",
+    "notes": "1904年初演の戯曲『ピーター・パン』を、作者バリー自身が小説にしたもの。大人にならない少年ピーター・パンと、ウェンディたちダーリング家の子どもたちのネバーランドでの冒険を描く。箇所は章番号で示す。"
+  },
+  {
+    "id": "rampo-d-zaka",
+    "title": "D坂の殺人事件",
+    "author": "江戸川乱歩",
+    "type": "primary",
+    "publishedPeriod": "1925年（『新青年』掲載）",
+    "url": "https://www.aozora.gr.jp/cards/001779/card56650.html",
+    "urlLabel": "青空文庫",
+    "notes": "東京・団子坂の古本屋で起きた殺人事件を描く短編。名探偵明智小五郎が初めて登場した作品。本文は「（上）事実」「（下）推理」の二部からなる。"
+  },
+  {
+    "id": "rampo-kaijin-nijumenso",
+    "title": "怪人二十面相",
+    "author": "江戸川乱歩",
+    "type": "primary",
+    "publishedPeriod": "1936年（『少年倶楽部』連載）",
+    "url": "https://www.aozora.gr.jp/cards/001779/card57228.html",
+    "urlLabel": "青空文庫",
+    "notes": "変装の名人である怪盗・二十面相と、名探偵明智小五郎、その少年助手小林芳雄の対決を描く少年向け探偵小説。「少年探偵団」シリーズの第1作。箇所は章題で示す。"
   }
 ]

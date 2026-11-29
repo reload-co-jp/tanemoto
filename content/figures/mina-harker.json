@@ -1,0 +1,57 @@
+{
+  "id": "mina-harker",
+  "slug": "mina-harker",
+  "name": "ミナ・ハーカー",
+  "reading": "みな・はーかー",
+  "originalName": "Mina Harker",
+  "romanized": "Wilhelmina Harker",
+  "alternativeNames": ["ミナ・マリー", "ウィルヘルミナ"],
+  "type": "fictional",
+  "roles": ["学校の助教師", "ジョナサン・ハーカーの妻"],
+  "mythologyIds": ["dracula"],
+  "description": "ブラム・ストーカーの小説『吸血鬼ドラキュラ』（1897年）のヒロイン。ジョナサン・ハーカーの婚約者（のちに妻）で、学校の助教師。速記やタイプライターに通じ、仲間たちの日記や手紙を整理して、ドラキュラ追跡に大きな役割を果たす。物語の後半、ドラキュラに血を吸われたうえ伯爵の血を飲まされ、その呪いを負わされる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "伯爵の血"
+    },
+    {
+      "type": "paragraph",
+      "text": "ドラキュラ伯爵は、ハーカー夫妻の寝室に忍び込み、ミナの血を吸いました。さらに伯爵は、自分の胸を爪で切り裂き、その傷口から流れる血をミナに飲ませたのです。",
+      "claimIds": ["fg-mina-harker-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "額の傷あと"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヴァン・ヘルシング教授が、ミナを守るために聖餅（ホスチア）を彼女の額に当てると、聖餅は白熱した鉄のようにミナの肌を焼き、赤い傷あとを残しました。ミナは自分が「汚れた」者になったと嘆きます。",
+      "claimIds": ["fg-mina-harker-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-mina-harker-1",
+      "text": "ドラキュラはミナの血を吸ったうえ、自分の胸を切り裂いて、その傷口から流れる血をミナに飲ませた。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第21章"
+    },
+    {
+      "id": "fg-mina-harker-2",
+      "text": "ヴァン・ヘルシングが聖餅をミナの額に当てると、聖餅は白熱した鉄のように肌を焼き、赤い傷あとを残した。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第22章"
+    }
+  ],
+  "relatedFigureIds": ["dracula"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["stoker-dracula"]
+}

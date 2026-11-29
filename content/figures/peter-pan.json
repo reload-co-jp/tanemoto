@@ -1,0 +1,57 @@
+{
+  "id": "peter-pan",
+  "slug": "peter-pan",
+  "name": "ピーター・パン",
+  "reading": "ぴーたー・ぱん",
+  "originalName": "Peter Pan",
+  "romanized": "Peter Pan",
+  "alternativeNames": [],
+  "type": "fictional",
+  "roles": ["大人にならない少年", "ロスト・ボーイズの隊長"],
+  "mythologyIds": ["peter-and-wendy"],
+  "description": "J・M・バリーの戯曲『ピーター・パン』（1904年初演）と小説『ピーター・パンとウェンディ』（1911年）の主人公。大人になることを拒み、ネバーランドで迷子の少年たち（ロスト・ボーイズ）と暮らす少年。妖精ティンカー・ベルを連れて空を飛び、ロンドンのダーリング家のウェンディたちをネバーランドへ連れていく。海賊フック船長の宿敵。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ひとりを除いて"
+    },
+    {
+      "type": "paragraph",
+      "text": "小説『ピーター・パンとウェンディ』は、「子どもはみんな大人になる。ただひとりを除いて」という一文で始まります。その「ひとり」こそが、ピーター・パンです。",
+      "claimIds": ["fg-peter-pan-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "生まれた日に逃げ出した"
+    },
+    {
+      "type": "paragraph",
+      "text": "ウェンディに年を聞かれたピーターは、自分は生まれたその日に家から逃げ出したと答えます。両親が、この子が大人になったら何になるかと話しているのを聞いたからでした。ピーターは「ぼくは大人になんか、なりたくない。いつまでも小さな男の子のままで、遊んでいたいんだ」と言いました。",
+      "claimIds": ["fg-peter-pan-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-peter-pan-1",
+      "text": "小説は「子どもはみんな、ひとりを除いて大人になる」という一文で始まる。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第1章冒頭"
+    },
+    {
+      "id": "fg-peter-pan-2",
+      "text": "ピーターはウェンディに、自分は生まれた日に逃げ出したと語り、大人にはなりたくない、いつまでも小さな男の子のままで遊んでいたいと言った。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第3章"
+    }
+  ],
+  "relatedFigureIds": ["captain-hook"],
+  "relatedStoryIds": ["hook-or-me-this-time"],
+  "articleIds": [],
+  "sourceIds": ["barrie-peter-and-wendy"]
+}

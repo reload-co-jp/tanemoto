@@ -1,0 +1,11 @@
+[
+  {
+    "id": "the-apple-barrel",
+    "title": "リンゴ樽の中で",
+    "mythologyIds": ["treasure-island"],
+    "figureIds": ["jim-hawkins", "long-john-silver"],
+    "summary": "宝島を目前にした夜、ジムはリンゴを取ろうと甲板のリンゴ樽に入った。そこへ船のコックのシルヴァーがやって来て樽に寄りかかり、若い水夫を相手に話しはじめる。シルヴァーはかつて海賊フリント船長の操舵手だった。そして乗組員の多くはシルヴァーの仲間で、宝を手に入れたら反乱を起こして船を乗っ取るつもりだった。樽の中で震えながらすべてを聞いたジムは、この秘密を船長たちに知らせる。",
+    "sourceIds": ["stevenson-treasure-island"],
+    "sourceLocation": "『宝島』第11章"
+  }
+]

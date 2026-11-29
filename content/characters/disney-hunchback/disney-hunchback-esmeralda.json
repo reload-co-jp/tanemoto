@@ -1,0 +1,89 @@
+{
+  "id": "disney-hunchback-esmeralda",
+  "slug": "disney-hunchback-esmeralda",
+  "name": "エスメラルダ",
+  "reading": "えすめらるだ",
+  "alternativeNames": [],
+  "workId": "disney-hunchback",
+  "description": {
+    "text": "パリの街に暮らす、心やさしいロマの若い女性。道化祭で群衆にさらし者にされたカジモドを救い、ロマを迫害する判事フロローに堂々と立ち向かう。",
+    "claimIds": ["hb96-es-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "esmeralda",
+      "label": "さらし者のカジモドを助ける",
+      "inWork": {
+        "text": "道化祭で、カジモドははじめ祭りの王としてもてはやされるが、やがて群衆のなぶりものにされる。エスメラルダはカジモドを助け、フロローの横暴に立ち向かった。",
+        "claimIds": ["hb96-es-work"]
+      },
+      "inMyth": {
+        "text": "原作では、さらし台に縛られて群衆に責められ、水を求めて叫ぶカジモドに、エスメラルダがただひとり水を飲ませた。",
+        "claimIds": ["hb96-es-myth-water"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "esmeralda",
+      "label": "フロロに執着される",
+      "inWork": {
+        "text": "フロローは、エスメラルダに取りつかれたような情欲を抱き、彼女の「魔力」から魂を救ってほしいと聖母マリアに祈る。",
+        "claimIds": ["hb96-es-work-frollo"]
+      },
+      "inMyth": {
+        "text": "原作でも、副司教フロロはエスメラルダに執着し、彼女が恋した近衛隊長フェビュスを刺して、その罪を彼女に着せた。",
+        "claimIds": ["hb96-es-myth-frame"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のエスメラルダは、フロロに陥れられて処刑される悲劇のヒロイン。本作のエスメラルダは、カジモドとフィーバスに救われ、フィーバスと結ばれる。",
+      "claimIds": ["hb96-es-myth-frame", "hb96-es-work", "hb96-es-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hb96-es-work",
+      "text": "エスメラルダは、パリの街に暮らす若いロマの女性。道化祭で、はじめはもてはやされたカジモドが、フロローの衛兵にあおられた群衆によってなぶりものにされると、エスメラルダは彼を救い、フロローの暴政に立ち向かう。物語の最後、エスメラルダはフィーバスと結ばれ、カジモドに祝福される。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-hunchback"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Hunchback of Notre Dame (1996 film)」の記述で確認。"
+    },
+    {
+      "id": "hb96-es-work-frollo",
+      "text": "フロローはエスメラルダに取りつかれたような情欲を抱くようになり、自分は彼女の「魔力」にかけられていると信じて、地獄に落ちる罰から魂を救ってくれるよう聖母マリアに祈る。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-hunchback"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Hunchback of Notre Dame (1996 film)」の記述で確認。"
+    },
+    {
+      "id": "hb96-es-myth-water",
+      "text": "さらし台に縛られて群衆に責められ、水を求めて叫ぶカジモドに、エスメラルダはただひとり水を飲ませた。カジモドの目から大粒の涙がこぼれた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第6編第4章"
+    },
+    {
+      "id": "hb96-es-myth-frame",
+      "text": "フロロはエスメラルダとフェビュスの逢い引きの場に忍び込み、フェビュスを短剣で刺した。罪はエスメラルダに着せられ、彼女は魔女として死刑を宣告された。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第7編第8章、第8編第1章"
+    },
+    {
+      "id": "hb96-es-cmp-1",
+      "text": "原作のエスメラルダは、フロロに陥れられて処刑される悲劇のヒロイン。本作のエスメラルダは、カジモドとフィーバスに救われ、フィーバスと結ばれる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-disney-hunchback", "hugo-notre-dame-de-paris"],
+  "articleIds": []
+}

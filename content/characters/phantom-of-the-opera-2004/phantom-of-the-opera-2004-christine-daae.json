@@ -1,0 +1,63 @@
+{
+  "id": "phantom-of-the-opera-2004-christine-daae",
+  "slug": "phantom-of-the-opera-2004-christine-daae",
+  "name": "クリスティーヌ・ダーエ",
+  "reading": "くりすてぃーぬ・だーえ",
+  "alternativeNames": ["クリスティーヌ"],
+  "workId": "phantom-of-the-opera-2004",
+  "description": {
+    "text": "オペラ座のコーラスガールで、ラウル子爵の幼なじみ。代役として立った舞台で見事な歌声を披露する。亡き父が送ってくれた「音楽の天使」から歌を教わっていると信じている。",
+    "claimIds": ["po04-cd-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "christine-daae",
+      "label": "音楽の天使",
+      "inWork": {
+        "text": "クリスティーヌは、親友メグに、亡き父が送ってくれた「音楽の天使」から歌の指導を受けていると打ち明ける。",
+        "claimIds": ["po04-cd-work"]
+      },
+      "inMyth": {
+        "text": "原作でも、クリスティーヌの父ダーエは、自分が天国に行ったら娘のもとに音楽の天使を送ると約束していた。",
+        "claimIds": ["po04-cd-myth-angel"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "「音楽の天使」の約束は原作から受け継がれた設定で、本作でも、父を慕うクリスティーヌの心にファントムがつけ入るきっかけとして描かれる。",
+      "claimIds": ["po04-cd-myth-angel", "po04-cd-work", "po04-cd-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "po04-cd-work",
+      "text": "クリスティーヌ・ダーエは、両親を亡くしたコーラスガールで、ラウルの幼なじみ。降板したカルロッタの代役として初日の舞台に立ち、見事な歌声で成功を収める。クリスティーヌは親友メグに、亡き父が送ってくれた「音楽の天使」から指導を受けていると打ち明ける。",
+      "classification": "creative",
+      "sourceIds": ["work-phantom-of-the-opera-2004"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Phantom of the Opera (2004 film)」の記述で確認。"
+    },
+    {
+      "id": "po04-cd-myth-angel",
+      "text": "クリスティーヌの父ダーエは、すぐれた音楽家はみな音楽の天使の訪れを受けると語り、自分が天国に行ったら娘のもとに天使を送ると約束した。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第5章「魔法のヴァイオリン」"
+    },
+    {
+      "id": "po04-cd-cmp-1",
+      "text": "「音楽の天使」の約束は原作から受け継がれた設定で、本作でも、父を慕うクリスティーヌの心にファントムがつけ入るきっかけとして描かれる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-phantom-of-the-opera-2004",
+    "leroux-phantom-of-the-opera"
+  ],
+  "articleIds": []
+}

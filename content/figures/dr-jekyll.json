@@ -1,0 +1,75 @@
+{
+  "id": "dr-jekyll",
+  "slug": "dr-jekyll",
+  "name": "ジキル博士",
+  "reading": "じきるはかせ",
+  "originalName": "Dr Henry Jekyll / Mr Edward Hyde",
+  "romanized": "Henry Jekyll",
+  "alternativeNames": ["ハイド氏", "ヘンリー・ジキル", "エドワード・ハイド"],
+  "type": "fictional",
+  "roles": ["医学博士", "二重人格"],
+  "mythologyIds": ["jekyll-and-hyde"],
+  "description": "スティーヴンソンの小説『ジキル博士とハイド氏』（1886年）に登場する医師。名声ある紳士だが、人間の中の善と悪を切り離す薬を作り、それを飲んで邪悪な小男エドワード・ハイドに変身する。やがて薬なしでもハイドに変わってしまうようになり、破滅へ向かう。「ジキルとハイド」は、二重人格の代名詞となった。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "少女を踏みつけた男"
+    },
+    {
+      "type": "paragraph",
+      "text": "弁護士アタスンは、知人から奇妙な話を聞きます。夜明け前の街角で、ハイドという小柄な男が、走ってきた少女とぶつかり、倒れた少女を平然と踏みつけて立ち去ったというのです。ハイドはその償いに、ある名士の署名がある小切手を差し出しました。",
+      "claimIds": ["fg-dr-jekyll-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "カルー卿殺人事件"
+    },
+    {
+      "type": "paragraph",
+      "text": "それから約1年後、ハイドは夜の通りで話しかけてきた老紳士ダンヴァーズ・カルー卿を、猿のような激しさでステッキで殴り倒し、踏みつけて殺してしまいました。",
+      "claimIds": ["fg-dr-jekyll-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ジキルの告白"
+    },
+    {
+      "type": "paragraph",
+      "text": "物語の最後に残されたジキルの陳述書によって、真相が明かされます。ジキルは人間の中の善と悪を切り離す薬を作り、それを飲んでハイドに変身していたのです。しかしやがて、薬を飲まなくても眠っているあいだにハイドに変わるようになり、ジキルは自分がハイドに飲みこまれていくのを止められなくなりました。",
+      "claimIds": ["fg-dr-jekyll-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-dr-jekyll-1",
+      "text": "ハイドという小柄な男が、夜明け前の街角でぶつかった少女を平然と踏みつけて立ち去った。ハイドは償いとして、ある名士の署名がある小切手を差し出した。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-jekyll-hyde"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ジキル博士とハイド氏』「戸口の話」"
+    },
+    {
+      "id": "fg-dr-jekyll-2",
+      "text": "ハイドは、夜の通りで話しかけてきた老紳士ダンヴァーズ・カルー卿をステッキで殴り倒し、踏みつけて殺した。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-jekyll-hyde"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ジキル博士とハイド氏』「カルー殺人事件」"
+    },
+    {
+      "id": "fg-dr-jekyll-3",
+      "text": "ジキルは人間の中の善と悪を切り離す薬を作り、それを飲んでハイドに変身していた。やがて薬を飲まなくても眠っているあいだにハイドに変わるようになり、ジキルはそれを止められなくなった。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-jekyll-hyde"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ジキル博士とハイド氏』「ヘンリー・ジキルの陳述書」"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["stevenson-jekyll-hyde"]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "treasure-planet-john-silver",
+  "slug": "treasure-planet-john-silver",
+  "name": "ジョン・シルバー",
+  "reading": "じょん・しるばー",
+  "alternativeNames": ["ロング・ジョン・シルバー", "シルバー"],
+  "workId": "treasure-planet",
+  "description": {
+    "text": "RLSレガシー号のコック。体の一部を機械に置き換えたサイボーグで、変身する不思議な生き物モーフを連れている。正体は、船の乗っ取りをたくらむ海賊たちの首謀者。",
+    "claimIds": ["tp-js-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "long-john-silver",
+      "label": "機械の体とペット",
+      "inWork": {
+        "text": "シルバーは体の一部が機械のサイボーグで、何にでも姿を変えられるペットのモーフを連れている。",
+        "claimIds": ["tp-js-work"]
+      },
+      "inMyth": {
+        "text": "原作のシルヴァーは、左脚を腰のすぐ下から失って松葉杖をついており、肩には「フリント船長」という名のオウムを乗せていた。",
+        "claimIds": ["tp-js-myth-leg"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "long-john-silver",
+      "label": "宝と少年",
+      "inWork": {
+        "text": "崩壊する惑星から宝を積んで逃げようとしたシルバーは、宝を捨ててジムを救う。最後には、自分を見逃したジムに宝の一部を贈り、宇宙へ去っていく。",
+        "claimIds": ["tp-js-work-end"]
+      },
+      "inMyth": {
+        "text": "原作のシルヴァーは、帰途の港で金貨の袋のひとつを持って、ひそかに船を去った。",
+        "claimIds": ["tp-js-myth-escape"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作でも本作でも、シルヴァー（シルバー）は最後に金貨を手にして姿を消す。本作では、そこにジムへの愛情が加わり、シルバーが宝よりジムの命を選ぶ場面が物語の山場になっている。",
+      "claimIds": ["tp-js-myth-escape", "tp-js-work-end", "tp-js-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "tp-js-work",
+      "text": "シルバーはRLSレガシー号のコックで、体にサイボーグの機械を備え、姿を変えるペットのモーフを連れている。ジムは、ビリー・ボーンズが警告したサイボーグはシルバーではないかと疑う。実際にシルバーは海賊である乗組員たちの首謀者で、反乱をたくらんでいた。",
+      "classification": "creative",
+      "sourceIds": ["work-treasure-planet"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Treasure Planet」の記述で確認。"
+    },
+    {
+      "id": "tp-js-work-end",
+      "text": "惑星が崩壊しはじめると、シルバーは生涯追い求めてきた宝を積んだボートで逃げようとするが、宝を捨ててジムを救う。海賊として逮捕されるのを避けるため、シルバーはひそかに逃げ出そうとし、ジムは友情から彼を見逃す。シルバーは別れの贈り物として、フリントの宝から持ち出した宝の一部をジムに渡し、星々のかなたへ去っていく。",
+      "classification": "creative",
+      "sourceIds": ["work-treasure-planet"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Treasure Planet」の記述で確認。"
+    },
+    {
+      "id": "tp-js-myth-leg",
+      "text": "ロング・ジョン・シルヴァーは港の酒場「望遠鏡亭」の主人で、左脚を腰のすぐ下から失い、左肩の下に松葉杖をついていた。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-treasure-island"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『宝島』第8章"
+    },
+    {
+      "id": "tp-js-myth-escape",
+      "text": "シルヴァーは帰途の港で、金貨の袋のひとつを持ってひそかに船を去った。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-treasure-island"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『宝島』第34章"
+    },
+    {
+      "id": "tp-js-cmp-1",
+      "text": "原作でも本作でも、シルヴァー（シルバー）は最後に金貨を手にして姿を消す。本作では、そこにジムへの愛情が加わり、シルバーが宝よりジムの命を選ぶ場面が物語の山場になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-treasure-planet", "stevenson-treasure-island"],
+  "articleIds": []
+}

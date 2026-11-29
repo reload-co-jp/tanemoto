@@ -1,0 +1,75 @@
+{
+  "id": "quasimodo",
+  "slug": "quasimodo",
+  "name": "カジモド",
+  "reading": "かじもど",
+  "originalName": "Quasimodo",
+  "romanized": "Quasimodo",
+  "alternativeNames": ["ノートルダムのせむし男"],
+  "type": "fictional",
+  "roles": ["ノートルダム大聖堂の鐘つき"],
+  "mythologyIds": ["notre-dame-de-paris"],
+  "description": "ヴィクトル・ユゴーの小説『ノートルダム・ド・パリ』（1831年）に登場する、ノートルダム大聖堂の鐘つき男。背中が曲がり、片目がふさがった醜い姿のため人々にさげすまれるが、自分に水を飲ませてくれた踊り子エスメラルダに献身的な愛をささげる。名は、大聖堂の捨て子台に置かれていたのが、復活祭のあとの最初の日曜日「カジモドの日曜日」だったことに由来する。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "カジモドの日曜日の捨て子"
+    },
+    {
+      "type": "paragraph",
+      "text": "ある年の「カジモドの日曜日」（復活祭のあとの最初の日曜日）の朝、ノートルダム大聖堂の捨て子台に、醜い姿の子どもが置かれていました。人々が気味悪がるなか、若い聖職者クロード・フロロがこの子を引き取り、拾った日にちなんでカジモドと名づけます。",
+      "claimIds": ["fg-quasimodo-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鐘に耳を奪われて"
+    },
+    {
+      "type": "paragraph",
+      "text": "フロロのはからいで、カジモドは14歳でノートルダムの鐘つきになりました。しかし大鐘の響きで耳の鼓膜が破れ、耳が聞こえなくなってしまいます。カジモドにとって、大聖堂の鐘だけが心を通わせる相手でした。",
+      "claimIds": ["fg-quasimodo-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「聖域だ！」"
+    },
+    {
+      "type": "paragraph",
+      "text": "無実の罪で絞首台に引き出されたエスメラルダを、カジモドは大聖堂の高みから綱を伝って降りて奪い返し、腕に抱えて大聖堂に駆け込みました。そして彼女を高く掲げ、「聖域だ！」と叫びます。教会の中に逃げ込んだ者には、役人も手を出せなかったのです。",
+      "claimIds": ["fg-quasimodo-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-quasimodo-1",
+      "text": "ある年のカジモドの日曜日（復活祭のあとの最初の日曜日）の朝、ノートルダム大聖堂の捨て子台に醜い子どもが置かれていた。クロード・フロロがこの子を引き取り、拾った日にちなんでカジモドと名づけた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第4編第1〜2章"
+    },
+    {
+      "id": "fg-quasimodo-2",
+      "text": "カジモドは14歳でノートルダムの鐘つきになったが、鐘の響きで耳の鼓膜が破れ、耳が聞こえなくなった。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第4編第3章"
+    },
+    {
+      "id": "fg-quasimodo-3",
+      "text": "絞首台に引き出されたエスメラルダを、カジモドは綱を伝って降りてきて奪い、大聖堂に運び込んで「聖域だ！」と叫んだ。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第8編第6章"
+    }
+  ],
+  "relatedFigureIds": ["esmeralda", "claude-frollo"],
+  "relatedStoryIds": ["a-tear-for-a-drop-of-water"],
+  "articleIds": [],
+  "sourceIds": ["hugo-notre-dame-de-paris"]
+}

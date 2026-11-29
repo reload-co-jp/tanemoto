@@ -1,0 +1,97 @@
+{
+  "id": "treasure-planet-jim-hawkins",
+  "slug": "treasure-planet-jim-hawkins",
+  "name": "ジム・ホーキンス",
+  "reading": "じむ・ほーきんす",
+  "alternativeNames": ["ジム"],
+  "workId": "treasure-planet",
+  "description": {
+    "text": "惑星モントレッサで、母が営むベンボウ・インを手伝う少年。瀕死の宇宙海賊から星図を託され、トレジャー・プラネットをめざす航海に出る。船のコックのシルバーのもとで働くうちに、彼と父子のような絆を結んでいく。",
+    "claimIds": ["tp-jh-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "jim-hawkins",
+      "label": "宿屋の少年と宝の地図",
+      "inWork": {
+        "text": "ジムは、ベンボウ・インの近くに墜落した宇宙海賊ビリー・ボーンズから、トレジャー・プラネットへの星図が隠された球体を託される。",
+        "claimIds": ["tp-jh-work"]
+      },
+      "inMyth": {
+        "text": "原作のジムも、宿屋ベンボウ提督亭の息子で、老水夫の船箱から持ち出した包みの中に、フリント船長が宝を埋めた島の地図を見つけた。",
+        "claimIds": ["tp-jh-myth-inn", "tp-jh-myth-map"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "jim-hawkins",
+      "label": "反乱の計画を立ち聞きする",
+      "inWork": {
+        "text": "トレジャー・プラネットに着いたとき、ジムはシルバーたちの話を偶然立ち聞きし、乗組員が海賊で、シルバーが反乱の首謀者だと知る。",
+        "claimIds": ["tp-jh-work-mutiny"]
+      },
+      "inMyth": {
+        "text": "原作では、リンゴ樽に隠れていたジムが、シルヴァーが水夫を仲間に誘い、宝を手に入れたら反乱を起こす計画を話すのを聞いた。",
+        "claimIds": ["tp-jh-myth-barrel"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のジムは父を亡くした少年で、シルヴァーとは恐ろしい敵でありながら奇妙な縁で結ばれる。本作では、父に去られて心を閉ざしたジムが、シルバーに父親の姿を重ねていく物語として、二人の関係がより大きく描かれている。",
+      "claimIds": ["tp-jh-myth-barrel", "tp-jh-work", "tp-jh-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "tp-jh-work",
+      "text": "ジム・ホーキンスは惑星モントレッサで、母サラが営むベンボウ・インを手伝っている。ある日、宿の近くに宇宙船が墜落し、瀕死の宇宙海賊ビリー・ボーンズがジムに球体を渡して「サイボーグに気をつけろ」と警告する。球体にはトレジャー・プラネットへのホログラムの星図が入っていた。航海中、ジムは船のコックのシルバーのもとで厨房の仕事を任され、二人は父と息子のような関係を築いていく。",
+      "classification": "creative",
+      "sourceIds": ["work-treasure-planet"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Treasure Planet」の記述で確認。"
+    },
+    {
+      "id": "tp-jh-work-mutiny",
+      "text": "船がトレジャー・プラネットに到着したとき、ジムはシルバーと乗組員の話を偶然立ち聞きし、乗組員が海賊であり、シルバーが反乱をたくらむ首謀者であることを知る。",
+      "classification": "creative",
+      "sourceIds": ["work-treasure-planet"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Treasure Planet」の記述で確認。"
+    },
+    {
+      "id": "tp-jh-myth-inn",
+      "text": "ジムの父はベンボウ提督亭という宿屋を営んでおり、そこに頬に刀傷のある老水夫が泊まりこんだ。老水夫はジムに、片脚の船乗りに気をつけるよう頼んだ。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-treasure-island"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『宝島』第1章"
+    },
+    {
+      "id": "tp-jh-myth-map",
+      "text": "ジムは老水夫の船箱から油布の包みを持ち出した。それを開くと、フリント船長が宝を埋めた島の地図が入っていた。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-treasure-island"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『宝島』第4章・第6章"
+    },
+    {
+      "id": "tp-jh-myth-barrel",
+      "text": "リンゴ樽の中に隠れていたジムは、シルヴァーが水夫を仲間に誘い、宝を手に入れたら反乱を起こす計画を話すのを聞いた。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-treasure-island"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『宝島』第11章"
+    },
+    {
+      "id": "tp-jh-cmp-1",
+      "text": "原作のジムは父を亡くした少年で、シルヴァーとは恐ろしい敵でありながら奇妙な縁で結ばれる。本作では、父に去られて心を閉ざしたジムが、シルバーに父親の姿を重ねていく物語として、二人の関係がより大きく描かれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-treasure-planet", "stevenson-treasure-island"],
+  "articleIds": []
+}

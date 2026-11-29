@@ -1,0 +1,60 @@
+{
+  "id": "league-of-extraordinary-gentlemen-mina-harker",
+  "slug": "league-of-extraordinary-gentlemen-mina-harker",
+  "name": "ミナ・ハーカー",
+  "reading": "みな・はーかー",
+  "alternativeNames": [],
+  "workId": "league-of-extraordinary-gentlemen",
+  "description": {
+    "text": "化学者で格闘術の達人。ドラキュラ伯爵から受けた不死と吸血鬼の力を持ち続けている。同盟のメンバーで、かつてドリアン・グレイの恋人だった。",
+    "claimIds": ["lxg-mh-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "mina-harker",
+      "label": "吸血鬼の力",
+      "inWork": {
+        "text": "ミナは、ドラキュラ伯爵から与えられた不死と吸血鬼の能力を保ち続けている。",
+        "claimIds": ["lxg-mh-work"]
+      },
+      "inMyth": {
+        "text": "原作の『吸血鬼ドラキュラ』では、ドラキュラはミナの血を吸ったうえ、自分の胸の傷口から流れる血をミナに飲ませた。",
+        "claimIds": ["lxg-mh-myth-blood"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のミナは、ドラキュラに血を飲まされ呪いを負うが、伯爵が滅ぼされたことで救われる。本作のミナは、その呪いの力を持ち続けたまま、吸血鬼の力で戦う同盟の一員として描かれている。",
+      "claimIds": ["lxg-mh-myth-blood", "lxg-mh-work", "lxg-mh-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lxg-mh-work",
+      "text": "ミナ・ハーカーは化学者で格闘術の達人。ドラキュラ伯爵から与えられた不死と吸血鬼の能力を保ち続けている。Mによって同盟に招かれ、ドリアン・グレイはかつての恋人だった。物語の後半、ミナはドリアンと戦い、彼の肖像画を使ってドリアンを倒す。",
+      "classification": "creative",
+      "sourceIds": ["work-league-of-extraordinary-gentlemen"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The League of Extraordinary Gentlemen (film)」の記述で確認。"
+    },
+    {
+      "id": "lxg-mh-myth-blood",
+      "text": "ドラキュラはミナの血を吸ったうえ、自分の胸を切り裂いて、その傷口から流れる血をミナに飲ませた。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第21章"
+    },
+    {
+      "id": "lxg-mh-cmp-1",
+      "text": "原作のミナは、ドラキュラに血を飲まされ呪いを負うが、伯爵が滅ぼされたことで救われる。本作のミナは、その呪いの力を持ち続けたまま、吸血鬼の力で戦う同盟の一員として描かれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-league-of-extraordinary-gentlemen", "stoker-dracula"],
+  "articleIds": []
+}

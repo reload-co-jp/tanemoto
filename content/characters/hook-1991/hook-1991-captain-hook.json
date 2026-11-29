@@ -1,0 +1,89 @@
+{
+  "id": "hook-1991-captain-hook",
+  "slug": "hook-1991-captain-hook",
+  "name": "フック船長",
+  "reading": "ふっくせんちょう",
+  "alternativeNames": ["ジェームズ・フック"],
+  "workId": "hook-1991",
+  "description": {
+    "text": "ネバーランドの海賊の町を支配する海賊船長。宿敵ピーター・パンとの最後の戦いを望み、大人になったピーターの子どもたちをさらう。",
+    "claimIds": ["hk91-ch-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "captain-hook",
+      "label": "ワニとの因縁",
+      "inWork": {
+        "text": "最後の戦いで、フックが突き出した鉤爪は、かつて彼の手を食べたワニのはく製に突き刺さる。ワニはつかのま生き返ったように倒れかかり、フックを飲みこんでしまう。",
+        "claimIds": ["hk91-ch-work-end"]
+      },
+      "inMyth": {
+        "text": "原作のフックは、ピーター・パンに切り落とされた右手を食べたワニにつけ狙われており、ワニが飲みこんだ時計のチクタクという音でその接近を知った。",
+        "claimIds": ["hk91-ch-myth-croc"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "captain-hook",
+      "label": "宿敵ピーター・パン",
+      "inWork": {
+        "text": "フックは、すっかり変わり果てたピーターに失望しながらも、ピーターとの最後の決着を望む。",
+        "claimIds": ["hk91-ch-work"]
+      },
+      "inMyth": {
+        "text": "原作でも、フックは最後にピーターとの一騎打ちで敗れ、「行儀が悪いぞ」とあざけりながらワニのもとへ落ちていった。",
+        "claimIds": ["hk91-ch-myth-end"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作でも本作でも、フックはピーターとの最後の戦いの末にワニに飲みこまれる。本作では、そのワニははく製になっており、宿敵との因縁がもうひとつの形で決着する。",
+      "claimIds": ["hk91-ch-myth-end", "hk91-ch-work-end", "hk91-ch-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hk91-ch-work",
+      "text": "フック船長は、ピーター・パンの宿敵の海賊。海賊の町で、さらってきたピーターの子どもたちをえさに彼を待ち受けるが、目の前に現れた大人のピーターを宿敵だと認めない。飛ぶこともできないピーターの変わりように失望したフックは処刑を命じるが、ティンカー・ベルが3日のあいだにピーターを鍛え直すと説得し、最後の決戦の猶予を与える。",
+      "classification": "creative",
+      "sourceIds": ["work-hook-1991"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Hook (film)」の記述で確認。"
+    },
+    {
+      "id": "hk91-ch-work-end",
+      "text": "最後の戦いで、フックは降伏したふりをしてピーターを刺そうとするが、狙いが外れ、かつて自分の手を食べたワニのはく製に鉤爪を突き刺してしまう。ワニはつかのま生き返ったように倒れかかり、フックを飲みこむ。",
+      "classification": "creative",
+      "sourceIds": ["work-hook-1991"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Hook (film)」の記述で確認。"
+    },
+    {
+      "id": "hk91-ch-myth-croc",
+      "text": "フックは、ピーター・パンに切り落とされた右手を食べたワニにつけ狙われていた。ワニが時計を飲みこんでいたため、フックはチクタクという音でその接近を知ることができた。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第5章"
+    },
+    {
+      "id": "hk91-ch-myth-end",
+      "text": "最後の戦いで、ピーターが剣で刺さずに蹴り落としたのを見たフックは、「行儀が悪いぞ」とあざけり、満足してワニのもとへ落ちていった。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第15章"
+    },
+    {
+      "id": "hk91-ch-cmp-1",
+      "text": "原作でも本作でも、フックはピーターとの最後の戦いの末にワニに飲みこまれる。本作では、そのワニははく製になっており、宿敵との因縁がもうひとつの形で決着する。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-hook-1991", "barrie-peter-and-wendy"],
+  "articleIds": []
+}

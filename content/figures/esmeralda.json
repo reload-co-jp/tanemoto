@@ -1,0 +1,75 @@
+{
+  "id": "esmeralda",
+  "slug": "esmeralda",
+  "name": "エスメラルダ",
+  "reading": "えすめらるだ",
+  "originalName": "la Esmeralda",
+  "romanized": "la Esmeralda",
+  "alternativeNames": [],
+  "type": "fictional",
+  "roles": ["踊り子"],
+  "mythologyIds": ["notre-dame-de-paris"],
+  "description": "『ノートルダム・ド・パリ』のヒロイン。ジプシーの一座で育った美しい踊り子で、芸を仕込んだ子ヤギのジャリを連れて、パリの広場で踊りを見せる。副司教フロロに執着され、彼女が恋した近衛隊長フェビュスをフロロに刺されたうえ、その罪を着せられて魔女として死刑を宣告される。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "広場の踊り子"
+    },
+    {
+      "type": "paragraph",
+      "text": "1482年の道化祭の日、グレーヴ広場では、ひとりの若い娘がかがり火のそばで踊り、人々を魅了していました。踊り子エスメラルダは、金色の角をもつ白い子ヤギのジャリを連れており、ジャリはタンバリンを叩いて日付や時刻を言い当てる芸を見せました。",
+      "claimIds": ["fg-esmeralda-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "一滴の水"
+    },
+    {
+      "type": "paragraph",
+      "text": "自分をさらおうとした罪でさらし台に縛られ、群衆に石を投げられながら「水を！」と叫ぶカジモドに、ただひとり水を飲ませたのはエスメラルダでした。醜い男の目から、大粒の涙がこぼれ落ちたといいます。",
+      "claimIds": ["fg-esmeralda-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "着せられた罪"
+    },
+    {
+      "type": "paragraph",
+      "text": "エスメラルダが近衛隊長フェビュスとの逢い引きの場に向かうと、ひそかに後をつけたフロロがフェビュスを短剣で刺しました。罪はエスメラルダに着せられ、彼女は魔女として死刑を宣告されてしまいます。",
+      "claimIds": ["fg-esmeralda-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-esmeralda-1",
+      "text": "グレーヴ広場で、踊り子エスメラルダはかがり火のそばで踊って群衆を魅了した。連れていた子ヤギのジャリは、タンバリンを叩いて日付や時刻を言い当てる芸を見せた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第2編第3章"
+    },
+    {
+      "id": "fg-esmeralda-2",
+      "text": "さらし台に縛られて群衆に責められ、水を求めて叫ぶカジモドに、エスメラルダはただひとり水を飲ませた。カジモドの目から大粒の涙がこぼれた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第6編第4章"
+    },
+    {
+      "id": "fg-esmeralda-3",
+      "text": "フロロはエスメラルダとフェビュスの逢い引きの場に忍び込み、フェビュスを短剣で刺した。罪はエスメラルダに着せられ、彼女は魔女として死刑を宣告された。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第7編第8章、第8編第1章"
+    }
+  ],
+  "relatedFigureIds": ["quasimodo", "claude-frollo"],
+  "relatedStoryIds": ["a-tear-for-a-drop-of-water"],
+  "articleIds": [],
+  "sourceIds": ["hugo-notre-dame-de-paris"]
+}

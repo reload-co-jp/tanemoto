@@ -1,0 +1,57 @@
+{
+  "id": "dorian-gray",
+  "slug": "dorian-gray",
+  "name": "ドリアン・グレイ",
+  "reading": "どりあん・ぐれい",
+  "originalName": "Dorian Gray",
+  "romanized": "Dorian Gray",
+  "alternativeNames": [],
+  "type": "fictional",
+  "roles": ["美青年"],
+  "mythologyIds": ["picture-of-dorian-gray"],
+  "description": "オスカー・ワイルドの小説『ドリアン・グレイの肖像』（1890年）の主人公。画家バジル・ホールウォードが描いた自分の肖像画を見て、自分のかわりに絵が年をとればいいと願う。その願いはかない、ドリアンは若く美しいまま悪徳の生活に溺れていくが、罪を重ねるたびに肖像画のほうが醜く老いていく。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "魂と引きかえの願い"
+    },
+    {
+      "type": "paragraph",
+      "text": "画家バジルのアトリエで、完成したばかりの自分の肖像画を見たドリアンは、自分はやがて年をとって醜くなるのに、絵はいつまでも若いままだと嘆きます。そして、もし逆に自分がいつまでも若く、絵のほうが年をとるのなら、そのためには魂でも差し出すと口にしました。",
+      "claimIds": ["fg-dorian-gray-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ナイフと肖像画"
+    },
+    {
+      "type": "paragraph",
+      "text": "長い年月ののち、すっかり醜く変わり果てた肖像画を、ドリアンはナイフで突き刺しました。悲鳴を聞いた召使いたちが部屋に入ると、壁には若く美しいドリアンの肖像画がかかり、床には胸にナイフを刺した、しわだらけの醜い老人が倒れていました。指輪を調べて、ようやくそれが誰なのかがわかったといいます。",
+      "claimIds": ["fg-dorian-gray-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-dorian-gray-1",
+      "text": "バジルの描いた肖像画を見たドリアンは、自分がいつまでも若いままで絵のほうが年をとるのなら、そのためには魂でも差し出すと言った。",
+      "classification": "fact",
+      "sourceIds": ["wilde-dorian-gray"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ドリアン・グレイの肖像』第2章"
+    },
+    {
+      "id": "fg-dorian-gray-2",
+      "text": "ドリアンが肖像画をナイフで突き刺すと悲鳴が響いた。召使いたちが見たのは、若く美しい姿の肖像画と、胸にナイフを刺して倒れたしわだらけの醜い老人の死体で、指輪によってようやくそれがドリアンだとわかった。",
+      "classification": "fact",
+      "sourceIds": ["wilde-dorian-gray"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ドリアン・グレイの肖像』第20章"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wilde-dorian-gray"]
+}

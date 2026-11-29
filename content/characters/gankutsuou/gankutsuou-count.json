@@ -1,0 +1,89 @@
+{
+  "id": "gankutsuou-count",
+  "slug": "gankutsuou-count",
+  "name": "モンテ・クリスト伯爵",
+  "reading": "もんて・くりすとはくしゃく",
+  "alternativeNames": ["エドモン・ダンテス", "伯爵"],
+  "workId": "gankutsuou",
+  "description": {
+    "text": "謎めいた大富豪の貴族。その正体は、かつて親友と思っていた者たちに陥れられて投獄された船乗りエドモン・ダンテスで、パリの社交界に入り込み、復讐を進めていく。",
+    "claimIds": ["gkt-ct-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "edmond-dantes",
+      "label": "シャトー・ディフへの投獄",
+      "inWork": {
+        "text": "20年前、エドモンはダングラールとフェルナンに殺人の罪を着せられ、保身を図るヴィルフォールによってシャトー・ディフに投獄された。",
+        "claimIds": ["gkt-ct-work"]
+      },
+      "inMyth": {
+        "text": "原作でも、ダンテスは婚礼の宴の最中に密告によって逮捕され、検事代理ヴィルフォールの手でシャトー・ディフの牢獄に送られた。",
+        "claimIds": ["gkt-ct-myth-arrest"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "edmond-dantes",
+      "label": "脱獄と変身",
+      "inWork": {
+        "text": "エドモンは、シャトー・ディフに潜んでいた異形の存在「巌窟王」の力を借りて脱獄し、伯爵として生まれ変わった。",
+        "claimIds": ["gkt-ct-work"]
+      },
+      "inMyth": {
+        "text": "原作のダンテスは、獄中でファリア神父から財宝の秘密を託され、神父の遺体と入れ替わって海に投げ込まれることで脱獄した。",
+        "claimIds": ["gkt-ct-myth-faria", "gkt-ct-myth-escape"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のダンテスは、ファリア神父から託された財宝によって伯爵となる。本作では、その役割の一部を、シャトー・ディフに潜む異星の存在「巌窟王」が担い、伯爵はその力に取りつかれていく。",
+      "claimIds": ["gkt-ct-myth-faria", "gkt-ct-work", "gkt-ct-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "gkt-ct-work",
+      "text": "モンテ・クリスト伯爵の正体は、元船乗りのエドモン・ダンテスで、メルセデスの初恋の人だった。20年前、エドモンは、友人と思っていたダングラールとフェルナンに殺人の罪を着せられた。ダングラールはエドモンの誠実さを憎み、フェルナンはメルセデスを手に入れるためだった。エドモンは、関連する政治的陰謀から身を守ろうとしたヴィルフォールによってシャトー・ディフに投獄された。そこに潜んでいた異星の存在「巌窟王」の助けで脱獄したエドモンは、伯爵として生まれ変わり、自分を陥れた者たちへの復讐を誓った。",
+      "classification": "creative",
+      "sourceIds": ["work-gankutsuou"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Gankutsuou: The Count of Monte Cristo」の記述で確認。"
+    },
+    {
+      "id": "gkt-ct-myth-arrest",
+      "text": "婚約者メルセデスとの婚礼の宴の最中、ダンテスはボナパルト派の手先だという密告によって逮捕され、検事代理ヴィルフォールの手でシャトー・ディフの牢獄に送られた。",
+      "classification": "fact",
+      "sourceIds": ["dumas-monte-cristo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『モンテ・クリスト伯』第5〜8章"
+    },
+    {
+      "id": "gkt-ct-myth-faria",
+      "text": "獄中で知り合ったファリア神父は、モンテ・クリスト島に隠されたスパダ家の財宝の秘密をダンテスに打ち明けた。",
+      "classification": "fact",
+      "sourceIds": ["dumas-monte-cristo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『モンテ・クリスト伯』第18章"
+    },
+    {
+      "id": "gkt-ct-myth-escape",
+      "text": "ファリア神父が死ぬと、ダンテスは遺体と入れ替わって死体袋に入り、海に投げ込まれて脱出した。シャトー・ディフの墓地は海だった。逮捕から14年がたっていた。",
+      "classification": "fact",
+      "sourceIds": ["dumas-monte-cristo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『モンテ・クリスト伯』第20〜21章"
+    },
+    {
+      "id": "gkt-ct-cmp-1",
+      "text": "原作のダンテスは、ファリア神父から託された財宝によって伯爵となる。本作では、その役割の一部を、シャトー・ディフに潜む異星の存在「巌窟王」が担い、伯爵はその力に取りつかれていく。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-gankutsuou", "dumas-monte-cristo"],
+  "articleIds": []
+}

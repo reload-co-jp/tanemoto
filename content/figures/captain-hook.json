@@ -1,0 +1,57 @@
+{
+  "id": "captain-hook",
+  "slug": "captain-hook",
+  "name": "フック船長",
+  "reading": "ふっくせんちょう",
+  "originalName": "Captain James Hook",
+  "romanized": "Captain James Hook",
+  "alternativeNames": ["ジェームズ・フック"],
+  "type": "fictional",
+  "roles": ["海賊船長"],
+  "mythologyIds": ["peter-and-wendy"],
+  "description": "『ピーター・パンとウェンディ』に登場する海賊船ジョリー・ロジャー号の船長。ピーター・パンに右手を切り落とされて鉄の鉤爪をつけており、その手を食べたワニにつけ狙われている。ワニは時計を飲みこんでいるため、チクタクという音でその接近がわかる。名門校の出身で、「行儀（グッド・フォーム）」にこだわる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "チクタクワニ"
+    },
+    {
+      "type": "paragraph",
+      "text": "フック船長は、右手のかわりに鉄の鉤爪をつけています。その右手はピーター・パンに切り落とされ、通りかかったワニに投げ与えられたのでした。手の味をしめたワニは、残りも食べようとフックをつけ狙います。幸いワニは時計を飲みこんでいたので、フックはチクタクという音を聞いて逃げることができました。",
+      "claimIds": ["fg-captain-hook-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「行儀が悪いぞ」"
+    },
+    {
+      "type": "paragraph",
+      "text": "海賊船での最後の戦いで追いつめられたフックは、ピーターが剣で刺さずに足で蹴り落としたのを見て、「行儀が悪いぞ」とあざけり、満足して待ち受けるワニのもとへ落ちていきました。",
+      "claimIds": ["fg-captain-hook-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-captain-hook-1",
+      "text": "フックは、ピーター・パンに切り落とされた右手を食べたワニにつけ狙われていた。ワニが時計を飲みこんでいたため、フックはチクタクという音でその接近を知ることができた。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第5章"
+    },
+    {
+      "id": "fg-captain-hook-2",
+      "text": "最後の戦いで、ピーターが剣で刺さずに蹴り落としたのを見たフックは、「行儀が悪いぞ」とあざけり、満足してワニのもとへ落ちていった。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第15章"
+    }
+  ],
+  "relatedFigureIds": ["peter-pan"],
+  "relatedStoryIds": ["hook-or-me-this-time"],
+  "articleIds": [],
+  "sourceIds": ["barrie-peter-and-wendy"]
+}

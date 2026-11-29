@@ -1,0 +1,57 @@
+{
+  "id": "claude-frollo",
+  "slug": "claude-frollo",
+  "name": "クロード・フロロ",
+  "reading": "くろーど・ふろろ",
+  "originalName": "Claude Frollo",
+  "romanized": "Claude Frollo",
+  "alternativeNames": ["フロロ"],
+  "type": "fictional",
+  "roles": ["ノートルダム大聖堂の副司教", "錬金術師"],
+  "mythologyIds": ["notre-dame-de-paris"],
+  "description": "『ノートルダム・ド・パリ』に登場するノートルダム大聖堂の副司教。若くして学問をきわめた厳格な聖職者で、錬金術の研究にも打ち込む。捨て子のカジモドを拾って育てた養父でもある。しかし踊り子エスメラルダへの抑えがたい情欲にとらわれ、彼女を破滅に追いやっていく。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "学識ある聖職者"
+    },
+    {
+      "type": "paragraph",
+      "text": "クロード・フロロは、若くして神学・医学・法学などを修めた学識ある聖職者でした。ある朝、大聖堂の捨て子台に置かれた醜い子どもを見ると、哀れに思ってこれを引き取り、カジモドと名づけて育てました。",
+      "claimIds": ["fg-claude-frollo-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "塔の上の最期"
+    },
+    {
+      "type": "paragraph",
+      "text": "エスメラルダがついに処刑されたとき、フロロは大聖堂の塔の上からそれを見下ろし、悪魔のような笑いを浮かべました。それを見たカジモドは、育ての親であるフロロを塔から突き落としました。",
+      "claimIds": ["fg-claude-frollo-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-claude-frollo-1",
+      "text": "クロード・フロロは若くして学問を修めた聖職者で、大聖堂の捨て子台に置かれていた醜い子を引き取り、カジモドと名づけて育てた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第4編第2章"
+    },
+    {
+      "id": "fg-claude-frollo-2",
+      "text": "エスメラルダの処刑を塔の上から見て笑ったフロロを、カジモドは塔から突き落とした。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第11編第2章"
+    }
+  ],
+  "relatedFigureIds": ["quasimodo", "esmeralda"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["hugo-notre-dame-de-paris"]
+}

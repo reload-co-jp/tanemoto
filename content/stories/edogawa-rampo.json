@@ -1,0 +1,11 @@
+[
+  {
+    "id": "twenty-faces-notice",
+    "title": "二十面相の予告状",
+    "mythologyIds": ["edogawa-rampo"],
+    "figureIds": ["kaijin-nijumenso", "akechi-kogoro"],
+    "summary": "実業家の羽柴壮太郎のもとに、怪盗二十面相から予告状が届いた。家宝のダイヤモンド六個を、近日中にちょうだいに参上するという。二十のまったく違った顔をもつ変装の名人は、警戒をくぐり抜けて宝石を奪っていく。羽柴家は、警察でさじを投げた事件をいくつも解決してきた名探偵明智小五郎に事件を依頼することにした。こうして、怪人と名探偵の知恵比べが始まる。",
+    "sourceIds": ["rampo-kaijin-nijumenso"],
+    "sourceLocation": "『怪人二十面相』「鉄のわな」ほか"
+  }
+]

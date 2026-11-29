@@ -1,0 +1,80 @@
+{
+  "id": "edmond-dantes",
+  "slug": "edmond-dantes",
+  "name": "エドモン・ダンテス",
+  "reading": "えどもん・だんてす",
+  "originalName": "Edmond Dantès",
+  "romanized": "Edmond Dantès",
+  "alternativeNames": [
+    "モンテ・クリスト伯",
+    "巌窟王",
+    "船乗りシンドバッド",
+    "ブゾーニ神父"
+  ],
+  "type": "fictional",
+  "roles": ["船乗り", "モンテ・クリスト伯"],
+  "mythologyIds": ["count-of-monte-cristo"],
+  "description": "デュマの小説『モンテ・クリスト伯』（1844〜46年）の主人公。マルセイユの若い船乗りだったが、婚約者メルセデスとの婚礼の日に、恋敵フェルナンや同僚ダングラールの密告で無実の罪を着せられ、シャトー・ディフの牢獄に14年間閉じこめられる。獄中で出会ったファリア神父からモンテ・クリスト島の財宝の秘密を託され、脱獄後、謎の大富豪「モンテ・クリスト伯」となって、自分を陥れた者たちへの復讐を果たしていく。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "婚礼の日の逮捕"
+    },
+    {
+      "type": "paragraph",
+      "text": "1815年、若い船乗りエドモン・ダンテスは、船長に昇進する約束を得て、婚約者メルセデスとの婚礼の宴を開いていました。そこへ警官が踏み込み、ダンテスはボナパルト派の手先だという密告によって逮捕されます。保身を図った検事代理ヴィルフォールは、ダンテスを孤島の牢獄シャトー・ディフに送りました。",
+      "claimIds": ["fg-edmond-dantes-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ファリア神父の財宝"
+    },
+    {
+      "type": "paragraph",
+      "text": "牢獄で、ダンテスは脱獄のために地下道を掘っていた老人ファリア神父と出会います。神父はダンテスに学問を授け、さらにモンテ・クリスト島に隠されたスパダ家の莫大な財宝の秘密を打ち明けました。",
+      "claimIds": ["fg-edmond-dantes-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "海は墓場"
+    },
+    {
+      "type": "paragraph",
+      "text": "ファリア神父が亡くなると、ダンテスは神父の遺体と入れ替わって死体袋に入りました。看守たちは袋を運び出し、重りをつけて海に投げ込みます。シャトー・ディフの墓地とは、海のことだったのです。ダンテスは袋を切り裂いて泳ぎ、14年ぶりに自由を得ました。",
+      "claimIds": ["fg-edmond-dantes-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-edmond-dantes-1",
+      "text": "婚約者メルセデスとの婚礼の宴の最中、ダンテスはボナパルト派の手先だという密告によって逮捕され、検事代理ヴィルフォールの手でシャトー・ディフの牢獄に送られた。",
+      "classification": "fact",
+      "sourceIds": ["dumas-monte-cristo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『モンテ・クリスト伯』第5〜8章"
+    },
+    {
+      "id": "fg-edmond-dantes-2",
+      "text": "獄中で知り合ったファリア神父は、モンテ・クリスト島に隠されたスパダ家の財宝の秘密をダンテスに打ち明けた。",
+      "classification": "fact",
+      "sourceIds": ["dumas-monte-cristo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『モンテ・クリスト伯』第18章"
+    },
+    {
+      "id": "fg-edmond-dantes-3",
+      "text": "ファリア神父が死ぬと、ダンテスは遺体と入れ替わって死体袋に入り、海に投げ込まれて脱出した。シャトー・ディフの墓地は海だった。逮捕から14年がたっていた。",
+      "classification": "fact",
+      "sourceIds": ["dumas-monte-cristo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『モンテ・クリスト伯』第20〜21章"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": ["escape-from-chateau-dif"],
+  "articleIds": [],
+  "sourceIds": ["dumas-monte-cristo"]
+}

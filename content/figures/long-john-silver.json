@@ -1,0 +1,75 @@
+{
+  "id": "long-john-silver",
+  "slug": "long-john-silver",
+  "name": "ロング・ジョン・シルヴァー",
+  "reading": "ろんぐ・じょん・しるゔぁー",
+  "originalName": "Long John Silver",
+  "romanized": "Long John Silver",
+  "alternativeNames": ["シルヴァー", "バーベキュー"],
+  "type": "fictional",
+  "roles": ["海賊", "船のコック"],
+  "mythologyIds": ["treasure-island"],
+  "description": "スティーヴンソンの小説『宝島』（1883年）に登場する、片脚の海賊。宝探しに向かうヒスパニオーラ号にコックとして乗り込むが、正体はかつての海賊フリント船長の一味で、宝を手に入れたら船を乗っ取ろうとたくらんでいる。肩には「フリント船長」という名のオウムを乗せる。主人公ジムにとって恐ろしい敵でありながら、ときに彼を守る、善悪の割り切れない人物として描かれる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "望遠鏡亭の主人"
+    },
+    {
+      "type": "paragraph",
+      "text": "ジムが初めて会ったロング・ジョン・シルヴァーは、港の酒場「望遠鏡亭」の主人でした。左脚を腰のすぐ下から失い、左肩の下に松葉杖をついていましたが、驚くほど身軽に動き回り、陽気で賢そうな男に見えました。",
+      "claimIds": ["fg-long-john-silver-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "リンゴ樽の中で"
+    },
+    {
+      "type": "paragraph",
+      "text": "宝島が近づいたある夜、リンゴを取ろうと樽に入ったジムは、そのまま中で聞き耳を立てることになります。シルヴァーが若い水夫を仲間に誘い、宝を手に入れたら反乱を起こして船を乗っ取る計画を話していたのです。",
+      "claimIds": ["fg-long-john-silver-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "消えた海賊"
+    },
+    {
+      "type": "paragraph",
+      "text": "宝島での戦いのあと、シルヴァーは帰途の港で、金貨の袋のひとつを持ってひそかに船を去りました。ジムは、その後シルヴァーの消息を聞くことはなかったと語っています。",
+      "claimIds": ["fg-long-john-silver-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-long-john-silver-1",
+      "text": "ロング・ジョン・シルヴァーは港の酒場「望遠鏡亭」の主人で、左脚を腰のすぐ下から失い、左肩の下に松葉杖をついていた。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-treasure-island"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『宝島』第8章"
+    },
+    {
+      "id": "fg-long-john-silver-2",
+      "text": "リンゴ樽の中に隠れていたジムは、シルヴァーが水夫を仲間に誘い、宝を手に入れたら反乱を起こす計画を話すのを聞いた。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-treasure-island"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『宝島』第11章"
+    },
+    {
+      "id": "fg-long-john-silver-3",
+      "text": "シルヴァーは帰途の港で、金貨の袋のひとつを持ってひそかに船を去った。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-treasure-island"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『宝島』第34章"
+    }
+  ],
+  "relatedFigureIds": ["jim-hawkins"],
+  "relatedStoryIds": ["the-apple-barrel"],
+  "articleIds": [],
+  "sourceIds": ["stevenson-treasure-island"]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "erik",
+  "slug": "erik",
+  "name": "オペラ座の怪人",
+  "reading": "おぺらざのかいじん",
+  "originalName": "Erik",
+  "romanized": "Erik",
+  "alternativeNames": [
+    "エリック",
+    "ファントム",
+    "オペラ座の幽霊",
+    "音楽の天使"
+  ],
+  "type": "fictional",
+  "roles": ["オペラ座の地下に住む怪人", "音楽家"],
+  "mythologyIds": ["phantom-of-the-opera"],
+  "description": "ガストン・ルルーの小説『オペラ座の怪人』（1910年）の怪人。パリ・オペラ座の地下深く、地底湖のほとりに住み、「オペラ座の幽霊」として劇場を恐れさせる。名はエリック。生まれつき死人のような顔を仮面で隠しており、音楽・建築・奇術に天才的な才能をもつ。若い歌手クリスティーヌ・ダーエに「音楽の天使」として声だけで歌を教え、彼女に執着する。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "落ちたシャンデリア"
+    },
+    {
+      "type": "paragraph",
+      "text": "オペラ座の幽霊は、支配人たちに手紙を送り、クリスティーヌを主役にしなければ災いが起こると警告していました。警告を無視して『ファウスト』の上演が強行されると、主役の歌姫カルロッタはヒキガエルのような声しか出せなくなり、直後に巨大なシャンデリアが客席に落ちて死者が出ました。",
+      "claimIds": ["fg-erik-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "地底湖と仮面"
+    },
+    {
+      "type": "paragraph",
+      "text": "クリスティーヌは、仮面の男に連れられてオペラ座の地下へ降り、地底湖を小舟で渡って、男の住まいに招かれました。男は自分の名を「エリック」と名乗りましたが、それは偶然つけた名にすぎないと言いました。やがてクリスティーヌは衝動を抑えきれずに仮面をはぎ取り、その下の顔を見て恐怖します。",
+      "claimIds": ["fg-erik-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "エリック死す"
+    },
+    {
+      "type": "paragraph",
+      "text": "最後にエリックは、額に口づけをしてくれたクリスティーヌを、恋人ラウルとともに解放します。それから3週間後、新聞に「エリック死す」という広告が載りました。",
+      "claimIds": ["fg-erik-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-erik-1",
+      "text": "『ファウスト』の上演中、歌姫カルロッタはヒキガエルのような声しか出せなくなり、直後に巨大なシャンデリアが客席に落ちて死者が出た。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第7章「『ファウスト』上演とその後」"
+    },
+    {
+      "id": "fg-erik-2",
+      "text": "仮面の男はクリスティーヌを連れてオペラ座の地下の湖を小舟で渡り、自分の住まいに招いた。男は、名前も国ももたず、エリックという名は偶然つけたものだと語った。クリスティーヌは衝動を抑えきれず男の仮面をはぎ取り、その顔を見て恐怖した。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第12章「アポロンの竪琴」"
+    },
+    {
+      "id": "fg-erik-3",
+      "text": "エリックは、額に口づけをしてくれたクリスティーヌをラウルとともに解放した。3週間後、新聞に「エリック死す」という広告が載った。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第26章「怪人の恋の終わり」"
+    }
+  ],
+  "relatedFigureIds": ["christine-daae"],
+  "relatedStoryIds": ["the-unmasking"],
+  "articleIds": [],
+  "sourceIds": ["leroux-phantom-of-the-opera"]
+}

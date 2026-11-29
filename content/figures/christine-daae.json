@@ -1,0 +1,57 @@
+{
+  "id": "christine-daae",
+  "slug": "christine-daae",
+  "name": "クリスティーヌ・ダーエ",
+  "reading": "くりすてぃーぬ・だーえ",
+  "originalName": "Christine Daaé",
+  "romanized": "Christine Daaé",
+  "alternativeNames": ["クリスティーヌ"],
+  "type": "fictional",
+  "roles": ["オペラ歌手"],
+  "mythologyIds": ["phantom-of-the-opera"],
+  "description": "『オペラ座の怪人』のヒロイン。スウェーデン出身の若いソプラノ歌手。音楽家だった亡き父から「天国に行ったら音楽の天使を送ってあげよう」と約束されて育ち、オペラ座の楽屋で姿なき声に歌を教わるようになる。幼なじみのラウル・ド・シャニー子爵と、怪人エリックとのあいだで揺れ動く。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "音楽の天使の約束"
+    },
+    {
+      "type": "paragraph",
+      "text": "クリスティーヌの父ダーエは、偉大な音楽家や芸術家はみな、一生に一度は「音楽の天使」の訪れを受けると娘に語って聞かせました。病に伏した父は、「天国に行ったら、天使をおまえのところに送ってあげよう」と約束します。",
+      "claimIds": ["fg-christine-daae-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "仮面をはぐ"
+    },
+    {
+      "type": "paragraph",
+      "text": "オペラ座の地下に招かれたクリスティーヌは、自分に歌を教えていた声の主が、仮面をつけた男エリックであることを知ります。彼女はその素顔を見たいという衝動を抑えきれず、仮面をはぎ取ってしまいました。",
+      "claimIds": ["fg-christine-daae-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-christine-daae-1",
+      "text": "クリスティーヌの父ダーエは、すぐれた音楽家はみな音楽の天使の訪れを受けると語り、自分が天国に行ったら娘のもとに天使を送ると約束した。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第5章「魔法のヴァイオリン」"
+    },
+    {
+      "id": "fg-christine-daae-2",
+      "text": "オペラ座の地下に招かれたクリスティーヌは、歌を教えていた声の主である仮面の男エリックの素顔を見たいという衝動を抑えきれず、仮面をはぎ取った。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第12章「アポロンの竪琴」"
+    }
+  ],
+  "relatedFigureIds": ["erik"],
+  "relatedStoryIds": ["the-unmasking"],
+  "articleIds": [],
+  "sourceIds": ["leroux-phantom-of-the-opera"]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "disney-hunchback-frollo",
+  "slug": "disney-hunchback-frollo",
+  "name": "クロード・フロロー",
+  "reading": "くろーど・ふろろー",
+  "alternativeNames": ["フロロー"],
+  "workId": "disney-hunchback",
+  "description": {
+    "text": "パリの法を司る判事。信心深いが冷酷な人物で、ロマの人々を迫害している。カジモドを引き取って鐘楼で育てた育ての親でもあり、エスメラルダへの情欲にとらわれていく。",
+    "claimIds": ["hb96-fr-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "claude-frollo",
+      "label": "カジモドの育ての親",
+      "inWork": {
+        "text": "フロローは、死なせたロマの女性の赤ん坊を、司教にとがめられてしぶしぶ引き取り、カジモドと名づけて鐘楼に隠して育てた。",
+        "claimIds": ["hb96-fr-work-birth"]
+      },
+      "inMyth": {
+        "text": "原作のクロード・フロロは学識ある聖職者で、大聖堂の捨て子台に置かれていた醜い子を自分から引き取り、カジモドと名づけて育てた。",
+        "claimIds": ["hb96-fr-myth-adopt"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "claude-frollo",
+      "label": "塔からの転落",
+      "inWork": {
+        "text": "鐘楼でカジモドと争ったフロローは、ガーゴイルの像にしがみつくが、その像が悪魔の姿に変わって見えて取り乱し、転落して命を落とす。",
+        "claimIds": ["hb96-fr-work-end"]
+      },
+      "inMyth": {
+        "text": "原作では、エスメラルダの処刑を塔の上から見て笑ったフロロを、カジモドが塔から突き落とした。",
+        "claimIds": ["hb96-fr-myth-death"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のフロロは大聖堂の副司教だが、本作では判事に変えられた。一方で、カジモドの養父であること、エスメラルダへの情欲にとらわれること、大聖堂の塔から落ちて最期を迎えることは原作と共通している。",
+      "claimIds": [
+        "hb96-fr-myth-adopt",
+        "hb96-fr-myth-death",
+        "hb96-fr-work",
+        "hb96-fr-cmp-1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hb96-fr-work",
+      "text": "クロード・フロローは、パリの法務を司る権力者の判事で、敬虔なカトリック教徒。ロマの人々を厳しく迫害している。エスメラルダへの執着から、彼女を探してロマの人々を買収・逮捕し、家々に火を放つ。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-hunchback"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Hunchback of Notre Dame (1996 film)」の記述で確認。"
+    },
+    {
+      "id": "hb96-fr-work-birth",
+      "text": "フロローは大聖堂の前でロマの女性を死なせ、その赤ん坊を井戸に沈めようとしたが、大聖堂の司教に止められた。自分の魂を案じたフロローは、しぶしぶ赤ん坊を自分の子として育てることを承知し、カジモドと名づけて鐘楼に隠した。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-hunchback"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Hunchback of Notre Dame (1996 film)」の記述で確認。"
+    },
+    {
+      "id": "hb96-fr-work-end",
+      "text": "鐘楼でカジモドと争ったフロローは、張り出しから落ちかけてガーゴイルの像にしがみつくが、その像がサタンの姿に変わって見えて取り乱し、転落して死ぬ。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-hunchback"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Hunchback of Notre Dame (1996 film)」の記述で確認。"
+    },
+    {
+      "id": "hb96-fr-myth-adopt",
+      "text": "クロード・フロロは若くして学問を修めた聖職者で、大聖堂の捨て子台に置かれていた醜い子を引き取り、カジモドと名づけて育てた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第4編第2章"
+    },
+    {
+      "id": "hb96-fr-myth-death",
+      "text": "エスメラルダの処刑を塔の上から見て笑ったフロロを、カジモドは塔から突き落とした。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第11編第2章"
+    },
+    {
+      "id": "hb96-fr-cmp-1",
+      "text": "原作のフロロは大聖堂の副司教だが、本作では判事に変えられた。一方で、カジモドの養父であること、エスメラルダへの情欲にとらわれること、大聖堂の塔から落ちて最期を迎えることは原作と共通している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-disney-hunchback", "hugo-notre-dame-de-paris"],
+  "articleIds": []
+}

@@ -1,0 +1,109 @@
+{
+  "id": "disney-hunchback-quasimodo",
+  "slug": "disney-hunchback-quasimodo",
+  "name": "カジモド",
+  "reading": "かじもど",
+  "alternativeNames": [],
+  "workId": "disney-hunchback",
+  "description": {
+    "text": "ノートルダム大聖堂の心やさしい鐘つき。生まれつき背中が曲がった姿で、育ての親フロローに外の世界は残酷だと言い聞かされ、鐘楼に閉じこもって暮らしている。",
+    "claimIds": ["hb96-qm-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "quasimodo",
+      "label": "カジモドという名",
+      "inWork": {
+        "text": "赤ん坊のカジモドを井戸に投げ込もうとしたフロローは、司教にとがめられ、自分の子として育てることを承知して、カジモドと名づけた。",
+        "claimIds": ["hb96-qm-work-birth"]
+      },
+      "inMyth": {
+        "text": "原作では、カジモドの日曜日（復活祭のあとの最初の日曜日）に大聖堂の捨て子台に置かれていた子を、クロード・フロロが引き取り、拾った日にちなんでカジモドと名づけた。",
+        "claimIds": ["hb96-qm-myth-name"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "quasimodo",
+      "label": "「聖域だ！」",
+      "inWork": {
+        "text": "フロローがエスメラルダを火あぶりにしようとすると、カジモドは鐘楼から降りてきて彼女を救い出し、大聖堂の塔に運んで聖域を求める。",
+        "claimIds": ["hb96-qm-work-sanctuary"]
+      },
+      "inMyth": {
+        "text": "原作でも、カジモドは絞首台に引き出されたエスメラルダを綱を伝って降りてきて奪い、大聖堂に運び込んで「聖域だ！」と叫んだ。",
+        "claimIds": ["hb96-qm-myth-sanctuary"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のカジモドは、鐘の響きで耳が聞こえなくなり、最後までエスメラルダへの報われない愛を貫く悲劇の人物として描かれる。本作のカジモドは、エスメラルダとフィーバスの恋を祝福し、パリの人々に英雄として迎えられて外の世界へ踏み出す。",
+      "claimIds": [
+        "hb96-qm-myth-sanctuary",
+        "hb96-qm-work-end",
+        "hb96-qm-cmp-1"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hb96-qm-work",
+      "text": "カジモドは、ノートルダム大聖堂の心やさしい鐘つき。生まれつき背中が曲がるなどの身体的な特徴をもつ。ユーゴ、ヴィクトル、ラヴェルヌという命をもった三体のガーゴイルだけを話し相手に、鐘楼で孤独に暮らしている。フロローからは、外の世界は残酷で、自分の姿を見た人々に拒まれるだろうと厳しく言い聞かされている。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-hunchback"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Hunchback of Notre Dame (1996 film)」の記述で確認。"
+    },
+    {
+      "id": "hb96-qm-work-birth",
+      "text": "判事フロローは大聖堂の前でロマの女性を死なせ、その赤ん坊の姿を見て井戸に沈めようとしたが、大聖堂の司教に止められた。自分の魂を案じたフロローは、しぶしぶ赤ん坊を自分の子として育てることを承知し、カジモドと名づけて大聖堂の鐘楼に隠した。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-hunchback"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Hunchback of Notre Dame (1996 film)」の記述で確認。"
+    },
+    {
+      "id": "hb96-qm-work-sanctuary",
+      "text": "エスメラルダがフロローの求めを再び拒むと、フロローは彼女を火あぶりにしようとするが、カジモドが舞い降りて彼女を大聖堂の塔へ運び、聖域を求める。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-hunchback"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Hunchback of Notre Dame (1996 film)」の記述で確認。"
+    },
+    {
+      "id": "hb96-qm-work-end",
+      "text": "物語の最後、カジモドはエスメラルダとフィーバスの愛を受け入れて二人を祝福する。二人にうながされて大聖堂の外に出たカジモドを、パリの人々は英雄として迎える。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-hunchback"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「The Hunchback of Notre Dame (1996 film)」の記述で確認。"
+    },
+    {
+      "id": "hb96-qm-myth-name",
+      "text": "ある年のカジモドの日曜日（復活祭のあとの最初の日曜日）の朝、ノートルダム大聖堂の捨て子台に醜い子どもが置かれていた。クロード・フロロがこの子を引き取り、拾った日にちなんでカジモドと名づけた。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第4編第1〜2章"
+    },
+    {
+      "id": "hb96-qm-myth-sanctuary",
+      "text": "絞首台に引き出されたエスメラルダを、カジモドは綱を伝って降りてきて奪い、大聖堂に運び込んで「聖域だ！」と叫んだ。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ノートルダム・ド・パリ』第8編第6章"
+    },
+    {
+      "id": "hb96-qm-cmp-1",
+      "text": "原作のカジモドは、鐘の響きで耳が聞こえなくなり、最後までエスメラルダへの報われない愛を貫く悲劇の人物として描かれる。本作のカジモドは、エスメラルダとフィーバスの恋を祝福し、パリの人々に英雄として迎えられて外の世界へ踏み出す。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-disney-hunchback", "hugo-notre-dame-de-paris"],
+  "articleIds": []
+}

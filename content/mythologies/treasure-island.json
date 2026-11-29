@@ -1,0 +1,24 @@
+{
+  "id": "treasure-island",
+  "slug": "treasure-island",
+  "name": "宝島",
+  "reading": "たからじま",
+  "region": "イギリス（舞台はイギリスの港町とカリブ海の島）",
+  "period": "1881〜1882年連載、1883年刊行",
+  "description": "宿屋の少年ジムと、片脚の海賊ロング・ジョン・シルヴァー。宝の地図、オウム、裏切りの反乱。スティーヴンソンが生んだ、海賊冒険小説の原点。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『宝島』は、スコットランドの作家ロバート・ルイス・スティーヴンソンが少年雑誌に連載し、1883年に単行本として刊行した冒険小説です。宿屋の少年ジム・ホーキンズが海賊フリント船長の宝の地図を手に入れ、宝島をめざす航海に出ます。"
+    },
+    {
+      "type": "paragraph",
+      "text": "宝の地図に記された「×」印、肩にオウムを乗せた片脚の海賊、黒い丸印の「ブラック・スポット」など、のちに「海賊」のイメージとして定着する要素の多くが、この作品によって広まりました。"
+    }
+  ],
+  "figureIds": ["long-john-silver", "jim-hawkins"],
+  "storyIds": ["the-apple-barrel"],
+  "sourceIds": ["stevenson-treasure-island"],
+  "kind": "literature",
+  "order": 39
+}

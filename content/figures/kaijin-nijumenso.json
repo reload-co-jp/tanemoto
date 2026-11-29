@@ -1,0 +1,75 @@
+{
+  "id": "kaijin-nijumenso",
+  "slug": "kaijin-nijumenso",
+  "name": "怪人二十面相",
+  "reading": "かいじんにじゅうめんそう",
+  "originalName": "怪人二十面相",
+  "romanized": "Kaijin Niju Menso",
+  "alternativeNames": ["二十面相"],
+  "type": "fictional",
+  "roles": ["怪盗", "変装の名人"],
+  "mythologyIds": ["edogawa-rampo"],
+  "description": "江戸川乱歩の少年向け探偵小説『怪人二十面相』（1936年）とその続編に登場する怪盗。二十のまったく違った顔をもつといわれる変装の名人で、老人にも青年にも、女性にさえ化ける。宝石や美術品ばかりをねらい、盗みに入る前に予告状を送りつける。人を傷つけたり殺したりはせず、血がきらいだとされる。名探偵明智小五郎の宿敵。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "二十の顔をもつ男"
+    },
+    {
+      "type": "paragraph",
+      "text": "「二十面相」は、新聞をにぎわす盗賊のあだ名でした。二十のまったく違った顔をもっているといわれるほど変装がうまく、どれが本当の顔なのか誰も知りません。賊自身も、本当の顔を忘れてしまっているのかもしれないほどでした。",
+      "claimIds": ["fg-kaijin-nijumenso-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "血をきらう怪盗"
+    },
+    {
+      "type": "paragraph",
+      "text": "二十面相がねらうのは、宝石や美術品など、美しく珍しい高価な品物ばかりで、現金にはあまり興味を示しません。そして、人を傷つけたり殺したりする残酷なふるまいは、一度もしたことがありませんでした。血がきらいなのです。",
+      "claimIds": ["fg-kaijin-nijumenso-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "予告状"
+    },
+    {
+      "type": "paragraph",
+      "text": "二十面相には、ねらった品物を、何月何日にちょうだいに参上すると前もって予告状で知らせるという、奇妙なくせがありました。物語は、実業家の羽柴壮太郎のもとに、家宝のダイヤモンドをちょうだいに参上するという予告状が届くところから始まります。",
+      "claimIds": ["fg-kaijin-nijumenso-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-kaijin-nijumenso-1",
+      "text": "二十面相は二十のまったく違った顔をもっているといわれる盗賊で、変装がとびきりうまく、本当の顔は誰も知らず、賊自身も忘れてしまっているかもしれないほどだった。",
+      "classification": "fact",
+      "sourceIds": ["rampo-kaijin-nijumenso"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『怪人二十面相』はしがき"
+    },
+    {
+      "id": "fg-kaijin-nijumenso-2",
+      "text": "二十面相は宝石や美術品など高価な品物ばかりを盗み、人を傷つけたり殺したりする残酷なふるまいは一度もしたことがなかった。血がきらいなのである。",
+      "classification": "fact",
+      "sourceIds": ["rampo-kaijin-nijumenso"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『怪人二十面相』はしがき"
+    },
+    {
+      "id": "fg-kaijin-nijumenso-3",
+      "text": "二十面相には、ねらった品物を何月何日にちょうだいに参上すると、前もって予告状で知らせるくせがあった。実業家羽柴壮太郎のもとにも、家宝のダイヤモンドをちょうだいに参上するという予告状が届いた。",
+      "classification": "fact",
+      "sourceIds": ["rampo-kaijin-nijumenso"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『怪人二十面相』はしがき・「鉄のわな」"
+    }
+  ],
+  "relatedFigureIds": ["akechi-kogoro", "arsene-lupin"],
+  "relatedStoryIds": ["twenty-faces-notice"],
+  "articleIds": [],
+  "sourceIds": ["rampo-kaijin-nijumenso"]
+}
