@@ -71,5 +71,6 @@
   "relatedFigureIds": ["jim-hawkins"],
   "relatedStoryIds": ["the-apple-barrel"],
   "articleIds": [],
-  "sourceIds": ["stevenson-treasure-island"]
+  "sourceIds": ["stevenson-treasure-island"],
+  "imageId": "figure-long-john-silver"
 }
