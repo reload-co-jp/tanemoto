@@ -35,7 +35,7 @@ import { stripInline } from "@/lib/content/text"
 import { characterTile } from "@/lib/characterTile"
 import { kindLabel, kindsLabel } from "@/lib/entryKind"
 import { JsonLd } from "@/components/seo/JsonLd"
-import { buildMetadata, characterJsonLd } from "@/lib/seo"
+import { buildMetadata, characterJsonLd, metaDescription } from "@/lib/seo"
 import { paths, site } from "@/lib/site"
 import { css, Style } from "@/lib/styles/css"
 import { winCss } from "@/lib/styles/global"
@@ -56,7 +56,7 @@ export const generateMetadata = async ({ params }: Props) => {
   if (!character) return {}
   const work = getWorksByIds([character.workId])[0]
   return buildMetadata({
-    title: `${character.name}（${work ? `${work.title}` : "作品"}）の元ネタは？${character.motifs[0].label}の${mainOriginNoun(character)}`,
+    title: characterTitle(character, work),
     description: characterDescription(character, work),
     path: paths.character(character.slug),
     image: getCharacterImage(character),
@@ -78,17 +78,40 @@ const mainOriginNoun = (character: Character) => {
   return originNoun(figureId ? getFiguresByIds([figureId])[0] : undefined)
 }
 
+/** 主な元ネタの人物名（タイトル・説明文用。検索されやすい固有名を前に出す） */
+const originNames = (character: Character, max: number) =>
+  getMotifFigures(character)
+    .slice(0, max)
+    .map((f) => f.name)
+
+/**
+ * 「〇〇 元ネタ」「〇〇 モデル」で検索されることを想定し、
+ * キャラクター名・作品名・元ネタの人物名をタイトルに含める。
+ * 元ネタの人物が未登録のときは最初のモチーフの見出しで代用する。
+ */
+const characterTitle = (character: Character, work?: Work) => {
+  const names = originNames(character, 2)
+  const origin = names.length > 0 ? names.join("・") : character.motifs[0].label
+  return `${character.name}（${work?.title ?? "作品"}）の元ネタは？${origin}の${mainOriginNoun(character)}`
+}
+
+/**
+ * ページごとに固有の説明文にする（全ページ共通の定型文だと検索結果で
+ * 差別化できず、重複扱いもされやすい）。元ネタの人物名を先頭に置き、
+ * キャラクターの紹介文で補う。
+ */
 const characterDescription = (character: Character, work?: Work) => {
-  const noun = mainOriginNoun(character)
+  const names = originNames(character, 3)
   const labels = character.motifs.map((m) => m.label).join("・")
   const subject =
     character.kind === "character"
       ? character.name
       : `${kindLabel(character)}「${character.name}」`
-  return `『${work?.title ?? ""}』の${subject}の元ネタ・モチーフ（${labels}）を、名前の由来から原典の${noun}まで解説。作品の設定と${noun}の内容を区別して紹介します。`.slice(
-    0,
-    160
-  )
+  const head =
+    names.length > 0
+      ? `『${work?.title ?? ""}』${subject}の元ネタは${names.join("・")}。`
+      : `『${work?.title ?? ""}』${subject}の元ネタ（${labels}）を解説。`
+  return metaDescription(`${head}${stripInline(character.description.text)}`)
 }
 
 const styles = css`
