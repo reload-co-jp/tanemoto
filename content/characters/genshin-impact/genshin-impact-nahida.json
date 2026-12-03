@@ -1,0 +1,65 @@
+{
+  "id": "genshin-impact-nahida",
+  "slug": "genshin-impact-nahida",
+  "kind": "character",
+  "name": "ナヒーダ",
+  "reading": "なひーだ",
+  "alternativeNames": ["草神", "ブエル", "クラクサナリデビ"],
+  "workId": "genshin-impact",
+  "description": {
+    "text": "七神の一柱で、スメールを治める草神（知恵の神）。神名はブエルで、スメールの人々からはクラクサナリデビと呼ばれる。神の座についたのちも、教令院の賢者たちによってスラサタンナ聖処に閉じ込められていた。",
+    "claimIds": ["gi-nh-work"]
+  },
+  "nameOrigin": {
+    "text": "神名「ブエル」は、魔術書『ゴエティア』の第10の霊と同じ名である。",
+    "claimIds": ["gi-nh-work", "gi-nh-myth", "gi-nh-cmp"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "buer",
+      "label": "ソロモン72柱の悪魔ブエル",
+      "inWork": {
+        "text": "ナヒーダの神名は「ブエル」。知恵の神とされる。",
+        "claimIds": ["gi-nh-work"]
+      },
+      "inMyth": {
+        "text": "『ゴエティア』の第10の霊ブエルは偉大な総裁。道徳哲学・自然哲学・論理学と、薬草や植物の効能を教え、人のあらゆる病を癒やすとされる。",
+        "claimIds": ["gi-nh-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のブエルは哲学や論理学を教える霊であり、さらに薬草や植物の効能にも通じている。作品で「知恵」と「草」の両方を司る神にこの名が与えられているのは、原典の二つの性格とよく重なる。",
+      "claimIds": ["gi-nh-myth", "gi-nh-work", "gi-nh-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "gi-nh-work",
+      "text": "ナヒーダはスメールを治める草神で、神名はブエル、知恵の神とされる。人々からはクラクサナリデビと呼ばれ、賢者たちによってスラサタンナ聖処に閉じ込められていた。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版の各キャラクター記事（Raiden Shogun / Nahida (Genshin Impact) / Furina (Genshin Impact)）の記述で確認。"
+    },
+    {
+      "id": "gi-nh-myth",
+      "text": "第10の霊ブエルは偉大な総裁で、道徳哲学・自然哲学・論理学と薬草や植物の効能を教え、人のあらゆる病を癒やす。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第10の霊（Buer）"
+    },
+    {
+      "id": "gi-nh-cmp",
+      "text": "名前は『ゴエティア』の悪魔ブエルに対応するが、作品側が由来を明言した資料は確認できていない。知恵・植物との対応は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-genshin-impact", "goetia"],
+  "articleIds": []
+}

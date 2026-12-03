@@ -1,0 +1,75 @@
+{
+  "id": "nanatsu-no-taizai-escanor",
+  "slug": "nanatsu-no-taizai-escanor",
+  "kind": "character",
+  "name": "エスカノール",
+  "reading": "えすかのーる",
+  "alternativeNames": ["傲慢の罪のエスカノール"],
+  "workId": "nanatsu-no-taizai",
+  "description": {
+    "text": "〈七つの大罪〉の一員で〈傲慢の罪（ライオン・シン）〉。太陽とともに力を増す魔力「太陽」をもち、日の出から力が高まって正午に最強となり、正午の1分間だけ最強の状態「天上天下唯我独尊（ザ・ワン）」に達する。夜は気弱な男に戻る。",
+    "claimIds": ["nnt-es-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "gawain",
+      "label": "正午に力を増すガウェイン",
+      "inWork": {
+        "text": "エスカノールの力は日の出から高まり、正午に頂点に達する。",
+        "claimIds": ["nnt-es-work"]
+      },
+      "inMyth": {
+        "text": "マロリー『アーサー王の死』のガウェインは、朝の9時から正午まで力が増しつづけ、その3時間は力が3倍にもなった。正午を過ぎると、ふつうの力に戻ったという。",
+        "claimIds": ["nnt-es-myth-4", "nnt-es-myth-20"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "「太陽が高くなるほど強くなり、正午に最強となる」という能力は、マロリーが描くガウェインの特徴と同じである。ランスロットもガウェインとの一騎打ちでは、正午を過ぎるまで守りに徹して持ちこたえた。",
+      "claimIds": ["nnt-es-myth-4", "nnt-es-myth-20", "nnt-es-cmp"]
+    },
+    {
+      "text": "作品にはガウェインという別の人物も登場し、エスカノール本人とガウェインを結びつける公式の説明は確認できていない。能力の対応は編集部の考察である。",
+      "claimIds": ["nnt-es-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nnt-es-work",
+      "text": "エスカノールは〈傲慢の罪（ライオン・シン）〉で、魔力「太陽」により日の出から力が高まり、正午に最強となる。正午の1分間だけ「天上天下唯我独尊（ザ・ワン）」の状態になり、夜は気弱になる。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "nnt-es-myth-4",
+      "text": "ガウェインは朝9時を過ぎると正午まで強さを増し、正午を過ぎると力が衰えた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第4巻第18章",
+      "note": "Wikisource（リース版）で確認。"
+    },
+    {
+      "id": "nnt-es-myth-20",
+      "text": "ガウェインの力は朝から正午までの3時間に3倍に増し、正午を過ぎるとふつうの力に戻った。ランスロットはそのあいだ守りに徹した。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第20巻第21章",
+      "note": "Wikisource（リース版）で確認。"
+    },
+    {
+      "id": "nnt-es-cmp",
+      "text": "エスカノールの能力とガウェインの特徴の対応は編集部の考察で、作品側が明言した資料は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-nanatsu-no-taizai", "malory-morte-darthur"],
+  "articleIds": []
+}

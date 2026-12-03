@@ -1,0 +1,73 @@
+{
+  "id": "jiraiya",
+  "slug": "jiraiya",
+  "name": "児雷也",
+  "reading": "じらいや",
+  "originalName": "児雷也",
+  "romanized": "Jiraiya",
+  "alternativeNames": ["自来也", "尾形周馬弘行"],
+  "type": "fictional",
+  "roles": ["義賊", "蝦蟇の妖術使い"],
+  "mythologyIds": ["jiraiya-goketsu-monogatari"],
+  "description": "江戸時代後期の合巻『児雷也豪傑譚』の主人公。肥後の尾形家の遺児・尾形周馬弘行で、妙香山で蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かり、義賊・児雷也となる。蛞蝓の術を使う綱手を妻とし、大蛇の妖術を使う大蛇丸と争う。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "蝦蟇の妖術"
+    },
+    {
+      "type": "paragraph",
+      "text": "『児雷也豪傑譚』の主人公・児雷也の本名は尾形周馬弘行。肥後の尾形家の遺児として信濃で育ち、妙香山で蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かります。",
+      "claimIds": ["fg-jiraiya-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "児雷也は蛞蝓の術を使う綱手、大蛇の妖術を使う大蛇丸とともに、蝦蟇・蛇・蛞蝓の「三すくみ」を形づくります。",
+      "claimIds": ["fg-jiraiya-sansukumi"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「我来也」から「自来也」へ"
+    },
+    {
+      "type": "paragraph",
+      "text": "物語の中で自来也が初めて登場するのは、感和亭鬼武の読本『自来也説話』（1806年）です。その名は、盗みに入った家の壁に「我来也（我、来たるなり）」と書き残したという中国・宋代の盗賊の話にもとづくとされます。",
+      "claimIds": ["fg-jiraiya-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-jiraiya-1",
+      "text": "肥後の尾形家の遺児・尾形周馬弘行は信濃で育ち、妙香山で蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かって児雷也と名乗る。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    },
+    {
+      "id": "fg-jiraiya-sansukumi",
+      "text": "児雷也・大蛇丸・綱手は蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    },
+    {
+      "id": "fg-jiraiya-2",
+      "text": "自来也が物語に初めて登場するのは感和亭鬼武の読本『自来也説話』（1806年）で、名は宋代の盗賊「我来也」の話にもとづくとされる。",
+      "classification": "scholarship",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "解題（成立の背景）",
+      "note": "Wikipedia日本語版「自来也」の記述で確認。"
+    }
+  ],
+  "relatedFigureIds": ["tsunade", "orochimaru"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["jiraiya-goketsu-monogatari"]
+}

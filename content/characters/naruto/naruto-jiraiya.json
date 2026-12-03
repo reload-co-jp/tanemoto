@@ -1,0 +1,108 @@
+{
+  "id": "naruto-jiraiya",
+  "slug": "naruto-jiraiya",
+  "kind": "character",
+  "name": "自来也",
+  "reading": "じらいや",
+  "alternativeNames": ["蝦蟇仙人", "エロ仙人"],
+  "workId": "naruto",
+  "description": {
+    "text": "木ノ葉隠れの里の「伝説の三忍」の一人で、蝦蟇を口寄せする忍。ナルトの師となる。",
+    "claimIds": ["nrjr-work"]
+  },
+  "nameOrigin": {
+    "text": "名前は、江戸時代の合巻『児雷也豪傑譚』の登場人物「児雷也」から。",
+    "claimIds": ["nrjr-myth", "nrjr-work-origin"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "jiraiya",
+      "label": "児雷也豪傑譚の児雷也",
+      "inWork": {
+        "text": "自来也は蝦蟇を口寄せし、「蝦蟇仙人」を名乗る。",
+        "claimIds": ["nrjr-work"]
+      },
+      "inMyth": {
+        "text": "『児雷也豪傑譚』の児雷也は、妙香山で蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かった義賊。",
+        "claimIds": ["nrjr-myth"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "jiraiya",
+      "label": "蝦蟇・蛇・蛞蝓の三すくみ",
+      "inWork": {
+        "text": "自来也は蝦蟇、大蛇丸は蛇、綱手は蛞蝓を口寄せする「伝説の三忍」。",
+        "claimIds": ["nrjr-work-sannin"]
+      },
+      "inMyth": {
+        "text": "『児雷也豪傑譚』では、児雷也・大蛇丸・綱手が蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+        "claimIds": ["nrjr-myth-sansukumi"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "「自来也」の名と蝦蟇の術は、江戸の合巻『児雷也豪傑譚』の主人公・児雷也そのままである。原典で児雷也に術を授けたのが蝦蟇の精霊であるように、作品の自来也も蝦蟇たちから力を得る「蝦蟇仙人」として描かれる。",
+      "claimIds": ["nrjr-myth", "nrjr-work", "nrjr-cmp"]
+    },
+    {
+      "text": "原典では、蝦蟇の児雷也・蛇の大蛇丸・蛞蝓の綱手が三すくみの関係で争う。作品はこの三人をそろって「伝説の三忍」とし、同じ師に学んだ仲間に置きかえている。",
+      "claimIds": ["nrjr-myth-sansukumi", "nrjr-work-sannin", "nrjr-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nrjr-work",
+      "text": "自来也は「伝説の三忍」の一人で、蝦蟇を口寄せし「蝦蟇仙人」と呼ばれる。ナルトの師となる。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」「Orochimaru (Naruto)」、日本語版「NARUTO -ナルト-の登場人物」の記述で確認。"
+    },
+    {
+      "id": "nrjr-work-origin",
+      "text": "岸本斉史は自来也の名を歌舞伎から着想し、蛙のような特徴をもつ術者として構想した。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」の記述で確認。"
+    },
+    {
+      "id": "nrjr-myth",
+      "text": "尾形周馬弘行は妙香山で蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かり、児雷也と名乗る。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    },
+    {
+      "id": "nrjr-cmp",
+      "text": "名前・術と三人の関係の比較は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nrjr-work-sannin",
+      "text": "自来也・大蛇丸・綱手は「伝説の三忍」と呼ばれ、それぞれ蝦蟇・蛇・蛞蝓を口寄せする。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」「Orochimaru (Naruto)」、日本語版「NARUTO -ナルト-の登場人物」の記述で確認。"
+    },
+    {
+      "id": "nrjr-myth-sansukumi",
+      "text": "児雷也・大蛇丸・綱手は蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    }
+  ],
+  "sourceIds": ["work-naruto", "jiraiya-goketsu-monogatari"],
+  "articleIds": []
+}

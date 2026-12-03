@@ -1,0 +1,85 @@
+{
+  "id": "genshin-impact-raiden-shogun",
+  "slug": "genshin-impact-raiden-shogun",
+  "kind": "character",
+  "name": "雷電将軍",
+  "reading": "らいでんしょうぐん",
+  "alternativeNames": ["雷神", "バアル", "バアルゼブル", "雷電影"],
+  "workId": "genshin-impact",
+  "description": {
+    "text": "七神の一柱で、稲妻を治める雷神。「永遠」を理想に掲げ、日常の政務は自らと同じ姿の人形「雷電将軍」に任せている。",
+    "claimIds": ["gi-rs-work"]
+  },
+  "nameOrigin": {
+    "text": "神名「バアル」は、魔術書『ゴエティア』の第1の霊バエル（Bael）と同じ名である。",
+    "claimIds": ["gi-rs-work-name", "gi-rs-myth", "gi-rs-cmp"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "bael",
+      "label": "ソロモン72柱の悪魔バエル",
+      "inWork": {
+        "text": "雷神の神名は「バアル」。もとは双子の姉・真（まこと）の神名で、妹の影が雷神の座とともに受け継いだ。影はバアルゼブルとも呼ばれる。",
+        "claimIds": ["gi-rs-work-name"]
+      },
+      "inMyth": {
+        "text": "『ゴエティア』の第1の霊バエル（Bael）は東方を治める王で、66の軍団を率い、人を透明にする。猫・ヒキガエル・人間など様々な姿で、ときにそのすべてを同時に備えて現れる。",
+        "claimIds": ["gi-rs-myth", "gi-rs-myth-form"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原神の七神は、モンドのバルバトス、璃月のモラクスのように『ゴエティア』の悪魔の名をもつ。雷神の神名もその一つで、72柱の筆頭である王バエルと同じ名である。作品の綴りは「Baal」で、『ゴエティア』の「Bael」とは異なる。",
+      "claimIds": ["gi-rs-work-name", "gi-rs-myth", "gi-rs-cmp"]
+    },
+    {
+      "text": "原典のバエルは一つの体に複数の姿を備えるとされる。作品の雷神も、双子の姉妹が同じ神名を受け継ぎ、さらに同じ姿の人形が政務を担うという「一つの名に複数の存在」という構図をもつが、作品側がこの対応に触れた資料は確認できていない。",
+      "claimIds": ["gi-rs-myth-form", "gi-rs-work", "gi-rs-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "gi-rs-work",
+      "text": "雷電将軍は稲妻を治める雷神（雷の神）で、「永遠」を理想とする。日常の政務は、自らと同じ姿の人形「雷電将軍」が担っている。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版の各キャラクター記事（Raiden Shogun / Nahida (Genshin Impact) / Furina (Genshin Impact)）の記述で確認。"
+    },
+    {
+      "id": "gi-rs-work-name",
+      "text": "雷神の神名「バアル」は本来、双子の姉・真の名で、妹の影が雷神の座とともに受け継いだ。影はバアルゼブルとも呼ばれる。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版の各キャラクター記事（Raiden Shogun / Nahida (Genshin Impact) / Furina (Genshin Impact)）の記述で確認。"
+    },
+    {
+      "id": "gi-rs-myth",
+      "text": "第1の霊バエルは東方を治める王で、66の軍団を率い、人を透明にする。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第1の霊（Bael）"
+    },
+    {
+      "id": "gi-rs-myth-form",
+      "text": "バエルは猫・ヒキガエル・人間など様々な姿で、ときにそれらすべてを同時に備えて現れる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第1の霊（Bael）"
+    },
+    {
+      "id": "gi-rs-cmp",
+      "text": "名前は『ゴエティア』の悪魔バエルに対応するが、作品側が由来を明言した資料は確認できていない。複数の姿との対応は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-genshin-impact", "goetia"],
+  "articleIds": []
+}

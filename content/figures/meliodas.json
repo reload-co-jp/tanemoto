@@ -1,0 +1,54 @@
+{
+  "id": "meliodas",
+  "slug": "meliodas",
+  "name": "メリオダス",
+  "reading": "めりおだす",
+  "originalName": "Meliodas",
+  "romanized": "Meliodas",
+  "alternativeNames": [],
+  "type": "fictional",
+  "roles": ["リオネスの王", "トリストラムの父"],
+  "mythologyIds": ["arthurian"],
+  "description": "マロリー『アーサー王の死』に登場する、リオネスの王。コーンウォールのマーク王の妹エリザベスを妻とし、二人のあいだに円卓の騎士トリストラム（トリスタン）が生まれた。エリザベスは森の中で子を産んで亡くなり、悲しみの中で生まれた子を「トリストラム」と名づけた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "トリストラムの父"
+    },
+    {
+      "type": "paragraph",
+      "text": "マロリーの『アーサー王の死』第8巻は、円卓の騎士トリストラム（トリスタン）の物語を、その父メリオダスから語り始めます。メリオダスはリオネスの国の王で、コーンウォールのマーク王の妹エリザベスを妻に迎えました。",
+      "claimIds": ["fg-meliodas-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "エリザベスは身ごもったまま夫を探して森に入り、そこで男の子を産みますが、まもなく息を引き取ります。死の間際、悲しみの中で生まれた子だからと、その子を「トリストラム」と名づけました。",
+      "claimIds": ["fg-meliodas-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-meliodas-1",
+      "text": "リオネスの王メリオダスは、コーンウォールのマーク王の妹エリザベスを妻とした。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第8巻第1章",
+      "note": "章題はWikisource（リース版）の目次で確認。"
+    },
+    {
+      "id": "fg-meliodas-2",
+      "text": "エリザベスは森の中で男の子を産んで亡くなり、悲しみの中で生まれた子としてトリストラムと名づけた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第8巻第1章",
+      "note": "章題はWikisource（リース版）の目次で確認。"
+    }
+  ],
+  "relatedFigureIds": ["arthur", "merlin", "lancelot"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["malory-morte-darthur"]
+}

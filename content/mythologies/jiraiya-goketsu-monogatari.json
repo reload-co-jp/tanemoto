@@ -1,0 +1,26 @@
+{
+  "id": "jiraiya-goketsu-monogatari",
+  "slug": "jiraiya-goketsu-monogatari",
+  "name": "児雷也豪傑譚",
+  "reading": "じらいやごうけつものがたり",
+  "region": "日本（江戸）",
+  "period": "1839〜1868年刊（未完）",
+  "description": "蝦蟇の妖術を使う義賊・児雷也、蛞蝓の術を授かった綱手、大蛇から生まれた悪賊・大蛇丸。蝦蟇・蛇・蛞蝓の「三すくみ」で知られる、江戸時代後期の長編合巻。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『児雷也豪傑譚』は、天保10年（1839年）から明治元年（1868年）にかけて刊行された長編の合巻（絵入りの読み物）です。美図垣笑顔に始まり、一筆庵主人（渓斎英泉）、柳下亭種員、柳水亭種清と書き継がれ、43編に及びましたが未完に終わりました。",
+      "claimIds": ["myth-jg-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "主人公の児雷也は蝦蟇の妖術を使う義賊で、蛞蝓の術を使う綱手、大蛇から生まれた悪賊・大蛇丸とのあいだに「三すくみ」の関係が描かれます。嘉永5年（1852年）には河竹黙阿弥が歌舞伎に仕立て、のちの映画や漫画にも受け継がれました。",
+      "claimIds": ["myth-jg-2"]
+    }
+  ],
+  "figureIds": ["jiraiya", "tsunade", "orochimaru"],
+  "storyIds": [],
+  "sourceIds": ["jiraiya-goketsu-monogatari"],
+  "kind": "literature",
+  "order": 45
+}

@@ -1,0 +1,119 @@
+{
+  "id": "dragon-ball-gyumaoh",
+  "slug": "dragon-ball-gyumaoh",
+  "kind": "character",
+  "name": "牛魔王",
+  "reading": "ぎゅうまおう",
+  "alternativeNames": [],
+  "workId": "dragon-ball",
+  "description": {
+    "text": "フライパン山に住む大男で、チチの父親。亀仙人の2番弟子にあたる。火の精が落ちてきて住む山が火だるまになり、困っていたところに悟空たちが現れる。",
+    "claimIds": ["dbgm-work"]
+  },
+  "nameOrigin": {
+    "text": "名前は『西遊記』に登場する大力の妖魔・牛魔王から取られている。",
+    "claimIds": ["dbgm-work-origin"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "gyumaoh",
+      "label": "『西遊記』の牛魔王",
+      "inWork": {
+        "text": "名前は『西遊記』の牛魔王から。登場するエピソードも『西遊記』から取られている。",
+        "claimIds": ["dbgm-work-origin"]
+      },
+      "inMyth": {
+        "text": "『西遊記』の牛魔王は、孫悟空と互角に戦えるほどの大力の妖魔。妻の羅刹女は、火焔山の火を消せる芭蕉扇をもっている。",
+        "claimIds": ["dbgm-myth-fan"]
+      }
+    },
+    {
+      "aspect": "place",
+      "figureId": "gyumaoh",
+      "label": "火焔山",
+      "inWork": {
+        "text": "牛魔王が住むフライパン山は、火の精が落ちてきたことで山ごと火だるまになった。悟空が連れてきた亀仙人のかめはめ波で、山は火ごと消し飛ばされる。",
+        "claimIds": ["dbgm-work-fire"]
+      },
+      "inMyth": {
+        "text": "三蔵一行は燃えさかる火焔山に行く手を阻まれ、孫悟空は火を消すために羅刹女から芭蕉扇を借りようとする。羅刹女は扇を貸さず、悟空は三度にわたって扇を求めて、牛魔王とも争う。",
+        "claimIds": ["dbgm-myth-fan"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "gyumaoh",
+      "label": "天界の軍勢に降伏",
+      "inWork": {
+        "text": "フライパン山の騒動ののちは、娘のチチと悟空の結婚を見守る父親として登場する。",
+        "claimIds": ["dbgm-work"]
+      },
+      "inMyth": {
+        "text": "最後には托塔李天王と哪吒太子が天兵を率いて加勢する。哪吒は三頭六臂に変じて牛魔王の首を斬り、照妖鏡で正体を照らされて動けなくなった牛魔王の鼻に縄を通して引き立てた。牛魔王は、扇は妻が持っていると明かす。",
+        "claimIds": ["dbgm-myth-defeat"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "燃える山と、その火をどう消すかという筋立ては『西遊記』の火焔山の話を下敷きにしている。原典では火を消すのは芭蕉扇だが、作品ではかめはめ波が山ごと吹き飛ばしてしまう。",
+      "claimIds": ["dbgm-work-fire", "dbgm-myth-fan", "dbgm-cmp"]
+    },
+    {
+      "text": "原典の牛魔王は孫悟空と戦い、天界の軍勢に捕らえられる敵役である。作品の牛魔王は見た目こそ恐ろしいが、悟空の義父となる人のよい父親として描かれ、敵味方の立場が逆になっている。",
+      "claimIds": ["dbgm-myth-defeat", "dbgm-work", "dbgm-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "dbgm-work",
+      "text": "牛魔王はフライパン山に住む大男で、チチの父親。亀仙人の2番弟子。",
+      "classification": "creative",
+      "sourceIds": ["work-dragon-ball"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ドラゴンボールの登場人物」の記述で確認。"
+    },
+    {
+      "id": "dbgm-work-origin",
+      "text": "牛魔王の命名は『西遊記』の牛魔王から取られ、登場エピソードも『西遊記』のものから取られている。",
+      "classification": "creative",
+      "sourceIds": ["work-dragon-ball"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ドラゴンボールの登場人物」の記述で確認。"
+    },
+    {
+      "id": "dbgm-work-fire",
+      "text": "火の精が落ちてきてフライパン山が火だるまになった。悟空が連れてきた亀仙人のかめはめ波で山が消し飛んだ。",
+      "classification": "creative",
+      "sourceIds": ["work-dragon-ball"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ドラゴンボールの登場人物」の記述で確認。"
+    },
+    {
+      "id": "dbgm-myth-fan",
+      "text": "三蔵一行は火焔山に行く手を阻まれ、孫悟空は火を消すために芭蕉扇を三度にわたって求める。扇は牛魔王の妻・羅刹女がもっている。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第59回〜第61回"
+    },
+    {
+      "id": "dbgm-myth-defeat",
+      "text": "托塔李天王と哪吒太子が天兵を率いて加勢し、哪吒は三頭六臂に変じて牛魔王の首を斬る。照妖鏡で本性を照らされた牛魔王は動けなくなり、哪吒は縛妖索を鼻に通して引き立てた。牛魔王は扇は妻が持っていると言う。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第61回"
+    },
+    {
+      "id": "dbgm-cmp",
+      "text": "燃える山の筋立てと人物像の比較は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-dragon-ball", "xiyouji"],
+  "articleIds": []
+}

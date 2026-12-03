@@ -1,0 +1,54 @@
+{
+  "id": "orochimaru",
+  "slug": "orochimaru",
+  "name": "大蛇丸",
+  "reading": "おろちまる",
+  "originalName": "大蛇丸",
+  "romanized": "Orochimaru",
+  "alternativeNames": [],
+  "type": "fictional",
+  "roles": ["悪賊", "大蛇の妖術使い"],
+  "mythologyIds": ["jiraiya-goketsu-monogatari"],
+  "description": "『児雷也豪傑譚』の敵役。越後国で大蛇と男のあいだに生まれた悪賊で、大蛇の妖術を使い、蝦蟇の術を使う児雷也と争う。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "大蛇から生まれた悪賊"
+    },
+    {
+      "type": "paragraph",
+      "text": "大蛇丸は、越後国で大蛇と男のあいだに生まれた子で、長じて悪賊となりました。大蛇の妖術を使います。",
+      "claimIds": ["fg-orochimaru-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "蛇の術は児雷也の蝦蟇の術に強く、大蛇丸は児雷也にとって最大の敵となります。",
+      "claimIds": ["fg-orochimaru-sansukumi"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-orochimaru-1",
+      "text": "越後国で大蛇と男のあいだに生まれた子が悪賊・大蛇丸となり、大蛇の妖術を使う。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    },
+    {
+      "id": "fg-orochimaru-sansukumi",
+      "text": "児雷也・大蛇丸・綱手は蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    }
+  ],
+  "relatedFigureIds": ["jiraiya", "tsunade"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["jiraiya-goketsu-monogatari"]
+}

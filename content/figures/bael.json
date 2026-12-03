@@ -1,0 +1,52 @@
+{
+  "id": "bael",
+  "slug": "bael",
+  "name": "バエル",
+  "reading": "ばえる",
+  "originalName": "Bael",
+  "romanized": "Bael",
+  "alternativeNames": ["バアル"],
+  "type": "demon",
+  "roles": ["ソロモン72柱の悪魔", "王"],
+  "mythologyIds": ["goetia"],
+  "description": "第1の霊。東方を治める王。猫・ヒキガエル・人間など様々な姿で、ときにそのすべてを同時に備えて現れ、しわがれた声で話す。人を透明にする力をもち、66の軍団を率いるとされる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『ゴエティア』のバエル"
+    },
+    {
+      "type": "paragraph",
+      "text": "バエルは、魔術書『ゴエティア』の最初に挙げられる霊（悪魔）で、東方を治める王です。66の軍団を率い、人を透明にする力をもつとされます。",
+      "claimIds": ["fg-bael-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "姿は一定せず、猫、ヒキガエル、人間のいずれかの姿で、ときにはそのすべてを同時に備えて現れ、しわがれた声で話すといいます。",
+      "claimIds": ["fg-bael-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-bael-1",
+      "text": "第1の霊バエルは東方を治める王で、66の軍団を率い、人を透明にする。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第1の霊（Bael）"
+    },
+    {
+      "id": "fg-bael-2",
+      "text": "バエルは猫・ヒキガエル・人間など様々な姿で、ときにそれらすべてを同時に備えて現れ、しわがれた声で話す。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第1の霊（Bael）"
+    }
+  ],
+  "relatedFigureIds": ["paimon", "barbatos", "morax", "buer", "focalor"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["goetia"]
+}

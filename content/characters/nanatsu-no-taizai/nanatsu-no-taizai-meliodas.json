@@ -1,0 +1,87 @@
+{
+  "id": "nanatsu-no-taizai-meliodas",
+  "slug": "nanatsu-no-taizai-meliodas",
+  "kind": "character",
+  "name": "メリオダス",
+  "reading": "めりおだす",
+  "alternativeNames": ["憤怒の罪のメリオダス"],
+  "workId": "nanatsu-no-taizai",
+  "description": {
+    "text": "〈七つの大罪〉の団長で、〈憤怒の罪（ドラゴン・シン）〉。印となる獣は龍。移動酒場〈豚の帽子〉亭の店主で、正体は魔神王の息子。リオネス王国の王女エリザベスと結ばれ、のちにリオネスの新王となる。",
+    "claimIds": ["nnt-ml-work"]
+  },
+  "nameOrigin": {
+    "text": "名前は、アーサー王伝説で円卓の騎士トリストラム（トリスタン）の父とされるリオネスの王メリオダスと同じである。",
+    "claimIds": ["nnt-ml-myth", "nnt-ml-cmp"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "meliodas",
+      "label": "トリストラムの父メリオダス",
+      "inWork": {
+        "text": "メリオダスはリオネス王国の王女エリザベスと結婚して新王となり、二人のあいだに息子トリスタンが生まれる。",
+        "claimIds": ["nnt-ml-work-family"]
+      },
+      "inMyth": {
+        "text": "マロリー『アーサー王の死』では、メリオダスはリオネスの王で、マーク王の妹エリザベスを妻とした。二人の子が円卓の騎士トリストラム（トリスタン）である。",
+        "claimIds": ["nnt-ml-myth", "nnt-ml-myth-birth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "「リオネスの王メリオダス」「妻エリザベス」「息子トリスタン」という三つの名と関係は、マロリーの第8巻冒頭とそのまま重なる。作品はトリスタン伝説の父母の名を、主人公とヒロインに当てている。",
+      "claimIds": ["nnt-ml-work-family", "nnt-ml-myth", "nnt-ml-cmp"]
+    },
+    {
+      "text": "原典のエリザベスはトリストラムを産んですぐ森の中で亡くなり、メリオダスとの物語はほとんど語られない。作品は脇役にすぎなかった二人を、何度も転生をくり返して結ばれる恋人として物語の中心に置いている。",
+      "claimIds": ["nnt-ml-myth-birth", "nnt-ml-work", "nnt-ml-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nnt-ml-work",
+      "text": "メリオダスは〈七つの大罪〉団長、〈憤怒の罪（ドラゴン・シン）〉で、印となる獣は龍。移動酒場〈豚の帽子〉亭の店主で、魔神王の息子。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "nnt-ml-work-family",
+      "text": "メリオダスはリオネス王国第3王女エリザベスと結婚してリオネス王国の新王となり、二人のあいだに息子トリスタンが生まれた。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "nnt-ml-myth",
+      "text": "リオネスの王メリオダスは、コーンウォールのマーク王の妹エリザベスを妻とした。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第8巻第1章",
+      "note": "章題はWikisource（リース版）の目次で確認。"
+    },
+    {
+      "id": "nnt-ml-myth-birth",
+      "text": "エリザベスは森の中で男の子を産んで亡くなり、悲しみの中で生まれた子としてトリストラムと名づけた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第8巻第1章",
+      "note": "章題はWikisource（リース版）の目次で確認。"
+    },
+    {
+      "id": "nnt-ml-cmp",
+      "text": "名前と家族関係の対応、および人物像の比較は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-nanatsu-no-taizai", "malory-morte-darthur"],
+  "articleIds": []
+}

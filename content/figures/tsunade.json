@@ -1,0 +1,54 @@
+{
+  "id": "tsunade",
+  "slug": "tsunade",
+  "name": "綱手",
+  "reading": "つなで",
+  "originalName": "綱手",
+  "romanized": "Tsunade",
+  "alternativeNames": [],
+  "type": "fictional",
+  "roles": ["蛞蝓の術の使い手", "児雷也の妻"],
+  "mythologyIds": ["jiraiya-goketsu-monogatari"],
+  "description": "『児雷也豪傑譚』に登場する女性。尾形家の系譜に連なる娘で、蛞蝓仙人から武術と妙術を授かり、蛞蝓の術を使う。児雷也の妻となり、蛇の術を使う大蛇丸に立ち向かう。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "蛞蝓の術"
+    },
+    {
+      "type": "paragraph",
+      "text": "綱手は尾形家の系譜に連なる娘で、蛞蝓仙人から武術と妙術を授かります。のちに児雷也の妻となります。",
+      "claimIds": ["fg-tsunade-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "蛞蝓の術は蛇の術に強く、大蛇丸の大蛇の妖術に対抗できるものとされます。",
+      "claimIds": ["fg-tsunade-sansukumi"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-tsunade-1",
+      "text": "綱手は尾形家の系譜に連なる娘で、蛞蝓仙人から武術と妙術を授かり、蛞蝓の術を使う。児雷也の妻となる。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    },
+    {
+      "id": "fg-tsunade-sansukumi",
+      "text": "児雷也・大蛇丸・綱手は蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    }
+  ],
+  "relatedFigureIds": ["jiraiya", "orochimaru"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["jiraiya-goketsu-monogatari"]
+}

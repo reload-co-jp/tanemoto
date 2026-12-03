@@ -1,0 +1,108 @@
+{
+  "id": "naruto-orochimaru",
+  "slug": "naruto-orochimaru",
+  "kind": "character",
+  "name": "大蛇丸",
+  "reading": "おろちまる",
+  "alternativeNames": [],
+  "workId": "naruto",
+  "description": {
+    "text": "「伝説の三忍」の一人で、蛇を口寄せし、蛇にまつわる術を多く使う忍。不老不死を求めて禁術に手を染め、木ノ葉隠れの里を抜けた。",
+    "claimIds": ["nror-work"]
+  },
+  "nameOrigin": {
+    "text": "名前は、江戸時代の合巻『児雷也豪傑譚』の登場人物「大蛇丸」から。",
+    "claimIds": ["nror-myth", "nror-work-origin"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "orochimaru",
+      "label": "児雷也豪傑譚の大蛇丸",
+      "inWork": {
+        "text": "大蛇丸の術の多くは蛇にまつわるもので、蛇を口寄せする。",
+        "claimIds": ["nror-work"]
+      },
+      "inMyth": {
+        "text": "『児雷也豪傑譚』の大蛇丸は、越後国で大蛇と男のあいだに生まれた悪賊で、大蛇の妖術を使う。",
+        "claimIds": ["nror-myth"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "orochimaru",
+      "label": "蝦蟇・蛇・蛞蝓の三すくみ",
+      "inWork": {
+        "text": "自来也は蝦蟇、大蛇丸は蛇、綱手は蛞蝓を口寄せする「伝説の三忍」。",
+        "claimIds": ["nror-work-sannin"]
+      },
+      "inMyth": {
+        "text": "『児雷也豪傑譚』では、児雷也・大蛇丸・綱手が蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+        "claimIds": ["nror-myth-sansukumi"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "名前と蛇の術は『児雷也豪傑譚』の大蛇丸と同じである。原典の大蛇丸は大蛇から生まれた悪賊で、児雷也の宿敵となる。作品の大蛇丸も、自来也・綱手のかつての仲間でありながら里を裏切る敵役として描かれる。",
+      "claimIds": ["nror-myth", "nror-work", "nror-cmp"]
+    },
+    {
+      "text": "原典では蛇の術は蝦蟇の術に強い。作品でも大蛇丸は、蝦蟇を口寄せする自来也と対立する。",
+      "claimIds": ["nror-myth-sansukumi", "nror-work-sannin", "nror-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nror-work",
+      "text": "大蛇丸は「伝説の三忍」の一人で、蛇を口寄せし、その術の多くが蛇にまつわる。木ノ葉隠れの里を抜けた。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」「Orochimaru (Naruto)」、日本語版「NARUTO -ナルト-の登場人物」の記述で確認。"
+    },
+    {
+      "id": "nror-work-origin",
+      "text": "大蛇丸は日本の民話『児雷也豪傑譚』に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Orochimaru (Naruto)」の記述で確認。"
+    },
+    {
+      "id": "nror-myth",
+      "text": "越後国で大蛇と男のあいだに生まれた子が悪賊・大蛇丸となり、大蛇の妖術を使う。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    },
+    {
+      "id": "nror-cmp",
+      "text": "名前・術と人物関係の比較は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nror-work-sannin",
+      "text": "自来也・大蛇丸・綱手は「伝説の三忍」と呼ばれ、それぞれ蝦蟇・蛇・蛞蝓を口寄せする。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」「Orochimaru (Naruto)」、日本語版「NARUTO -ナルト-の登場人物」の記述で確認。"
+    },
+    {
+      "id": "nror-myth-sansukumi",
+      "text": "児雷也・大蛇丸・綱手は蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    }
+  ],
+  "sourceIds": ["work-naruto", "jiraiya-goketsu-monogatari"],
+  "articleIds": []
+}

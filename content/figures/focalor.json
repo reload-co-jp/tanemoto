@@ -1,0 +1,65 @@
+{
+  "id": "focalor",
+  "slug": "focalor",
+  "name": "フォカロル",
+  "reading": "ふぉかろる",
+  "originalName": "Focalor",
+  "romanized": "Focalor",
+  "alternativeNames": [],
+  "type": "demon",
+  "roles": ["ソロモン72柱の悪魔", "公爵"],
+  "mythologyIds": ["goetia"],
+  "description": "第41の霊。偉大で強い公爵。グリフォンの翼をもつ男の姿で現れる。人を殺して水に沈め、軍船を転覆させる力をもち、風と海を支配する。1000年の後に第7の座へ戻ることを望んでいるとされる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『ゴエティア』のフォカロル"
+    },
+    {
+      "type": "paragraph",
+      "text": "フォカロルは、魔術書『ゴエティア』に41番目に挙げられる霊（悪魔）で、位階は偉大で強い公爵です。グリフォンの翼をもつ男の姿で現れます。",
+      "claimIds": ["fg-focalor-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "その務めは、人を殺して水に沈め、軍船を転覆させることで、風と海を支配する力をもちます。ただし術者が命じれば、人にも物にも害を加えないとされます。",
+      "claimIds": ["fg-focalor-2"]
+    },
+    {
+      "type": "paragraph",
+      "text": "また、フォカロルは1000年の後に「第7の座」へ戻ることを望んでいる、と記されています。",
+      "claimIds": ["fg-focalor-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-focalor-1",
+      "text": "第41の霊フォカロルは偉大で強い公爵で、グリフォンの翼をもつ男の姿で現れる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "fg-focalor-2",
+      "text": "フォカロルは人を殺して水に沈め、軍船を転覆させる。風と海を支配するが、術者が命じれば人にも物にも害を加えない。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "fg-focalor-3",
+      "text": "フォカロルは1000年の後に第7の座へ戻ることを望んでいる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    }
+  ],
+  "relatedFigureIds": ["bael", "buer", "barbatos"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["goetia"]
+}

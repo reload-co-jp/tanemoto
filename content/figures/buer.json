@@ -1,0 +1,52 @@
+{
+  "id": "buer",
+  "slug": "buer",
+  "name": "ブエル",
+  "reading": "ぶえる",
+  "originalName": "Buer",
+  "romanized": "Buer",
+  "alternativeNames": [],
+  "type": "demon",
+  "roles": ["ソロモン72柱の悪魔", "総裁"],
+  "mythologyIds": ["goetia"],
+  "description": "第10の霊。偉大な総裁。太陽が人馬宮（射手座）にあるときにその姿で現れる。道徳哲学・自然哲学・論理学と、薬草や植物の効能を教え、人のあらゆる病を癒やすとされる。50の軍団を率いる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『ゴエティア』のブエル"
+    },
+    {
+      "type": "paragraph",
+      "text": "ブエルは、魔術書『ゴエティア』に10番目に挙げられる霊（悪魔）で、位階は偉大な総裁です。太陽が人馬宮（射手座）にあるとき、その姿で現れるとされます。50の軍団を率います。",
+      "claimIds": ["fg-buer-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ブエルは道徳哲学と自然哲学、論理学、そして薬草や植物の効能を教え、人のあらゆる病を癒やし、よい使い魔を与えるといいます。",
+      "claimIds": ["fg-buer-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-buer-1",
+      "text": "第10の霊ブエルは偉大な総裁で、太陽が人馬宮にあるときその姿で現れる。50の軍団を率いる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第10の霊（Buer）"
+    },
+    {
+      "id": "fg-buer-2",
+      "text": "ブエルは道徳哲学・自然哲学・論理学と薬草や植物の効能を教え、人のあらゆる病を癒やし、よい使い魔を与える。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第10の霊（Buer）"
+    }
+  ],
+  "relatedFigureIds": ["bael", "barbatos", "morax"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["goetia"]
+}

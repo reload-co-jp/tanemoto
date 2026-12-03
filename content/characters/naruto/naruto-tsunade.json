@@ -1,0 +1,108 @@
+{
+  "id": "naruto-tsunade",
+  "slug": "naruto-tsunade",
+  "kind": "character",
+  "name": "綱手",
+  "reading": "つなで",
+  "alternativeNames": ["五代目火影"],
+  "workId": "naruto",
+  "description": {
+    "text": "「伝説の三忍」の一人で、蛞蝓を口寄せする医療忍者。のちに五代目火影となり、サクラの師となる。",
+    "claimIds": ["nrts-work"]
+  },
+  "nameOrigin": {
+    "text": "名前は、江戸時代の合巻『児雷也豪傑譚』の登場人物「綱手」から。",
+    "claimIds": ["nrts-myth", "nrts-work-origin"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "tsunade",
+      "label": "児雷也豪傑譚の綱手",
+      "inWork": {
+        "text": "綱手は蛞蝓を口寄せし、のちに五代目火影となる。",
+        "claimIds": ["nrts-work"]
+      },
+      "inMyth": {
+        "text": "『児雷也豪傑譚』の綱手は、蛞蝓仙人から武術と妙術を授かり、蛞蝓の術を使う女性で、児雷也の妻となる。",
+        "claimIds": ["nrts-myth"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "tsunade",
+      "label": "蝦蟇・蛇・蛞蝓の三すくみ",
+      "inWork": {
+        "text": "自来也は蝦蟇、大蛇丸は蛇、綱手は蛞蝓を口寄せする「伝説の三忍」。",
+        "claimIds": ["nrts-work-sannin"]
+      },
+      "inMyth": {
+        "text": "『児雷也豪傑譚』では、児雷也・大蛇丸・綱手が蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+        "claimIds": ["nrts-myth-sansukumi"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "名前と蛞蝓の術は『児雷也豪傑譚』の綱手と同じである。原典の綱手は児雷也の妻だが、作品の綱手と自来也は同じ班の仲間で、自来也の一方的な思いとして描かれる。",
+      "claimIds": ["nrts-myth", "nrts-work", "nrts-cmp"]
+    },
+    {
+      "text": "原典では蛞蝓の術が蛇の術に強く、綱手は大蛇丸に対抗する存在である。作品でも綱手は、かつての仲間・大蛇丸と敵対する立場になる。",
+      "claimIds": ["nrts-myth-sansukumi", "nrts-work-sannin", "nrts-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nrts-work",
+      "text": "綱手は「伝説の三忍」の一人で、蛞蝓を口寄せする。のちに五代目火影となり、サクラの師となる。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」「Orochimaru (Naruto)」、日本語版「NARUTO -ナルト-の登場人物」の記述で確認。"
+    },
+    {
+      "id": "nrts-work-origin",
+      "text": "伝説の三忍（自来也・大蛇丸・綱手）は『児雷也豪傑譚』の主要人物を基にしている。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「児雷也豪傑譚」、英語版「Orochimaru (Naruto)」の記述で確認。"
+    },
+    {
+      "id": "nrts-myth",
+      "text": "綱手は蛞蝓仙人から武術と妙術を授かり、蛞蝓の術を使う。児雷也の妻となる。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    },
+    {
+      "id": "nrts-cmp",
+      "text": "名前・術と人物関係の比較は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nrts-work-sannin",
+      "text": "自来也・大蛇丸・綱手は「伝説の三忍」と呼ばれ、それぞれ蝦蟇・蛇・蛞蝓を口寄せする。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」「Orochimaru (Naruto)」、日本語版「NARUTO -ナルト-の登場人物」の記述で確認。"
+    },
+    {
+      "id": "nrts-myth-sansukumi",
+      "text": "児雷也・大蛇丸・綱手は蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+    }
+  ],
+  "sourceIds": ["work-naruto", "jiraiya-goketsu-monogatari"],
+  "articleIds": []
+}

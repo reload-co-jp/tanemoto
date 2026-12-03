@@ -1,0 +1,102 @@
+{
+  "id": "genshin-impact-furina",
+  "slug": "genshin-impact-furina",
+  "kind": "character",
+  "name": "フリーナ",
+  "reading": "ふりーな",
+  "alternativeNames": ["水神", "フォカロルス"],
+  "workId": "genshin-impact",
+  "description": {
+    "text": "水の国フォンテーヌの水神として人々の前に立ち、オペラハウスで華やかにふるまう少女。実は本当の水神フォカロルスが神性と人性を分けたときに残された「人」の半身で、約500年にわたって水神を演じ続けていた。",
+    "claimIds": ["gi-fr-work"]
+  },
+  "nameOrigin": {
+    "text": "フリーナが演じていた水神の名「フォカロルス」は、魔術書『ゴエティア』の第41の霊フォカロル（Focalor）に由来すると考えられる。",
+    "claimIds": ["gi-fr-work", "gi-fr-myth", "gi-fr-cmp"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "focalor",
+      "label": "ソロモン72柱の悪魔フォカロル",
+      "inWork": {
+        "text": "フォンテーヌの本当の水神の名はフォカロルス。",
+        "claimIds": ["gi-fr-work"]
+      },
+      "inMyth": {
+        "text": "『ゴエティア』の第41の霊フォカロルは偉大で強い公爵。グリフォンの翼をもつ男の姿で現れ、風と海を支配する。",
+        "claimIds": ["gi-fr-myth"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "focalor",
+      "label": "人を水に沈める悪魔",
+      "inWork": {
+        "text": "フォンテーヌには、国が大洪水によって滅び、人々が水に溶けてしまうという予言があった。フォカロルスは最後に自らを処刑し、その力をヌヴィレットに移した。",
+        "claimIds": ["gi-fr-work-prophecy"]
+      },
+      "inMyth": {
+        "text": "フォカロルの務めは、人を殺して水に沈め、軍船を転覆させることとされる。一方で、1000年の後に第7の座へ戻ることを望んでいるとも記される。",
+        "claimIds": ["gi-fr-myth-water", "gi-fr-myth-throne"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のフォカロルは人を水に沈める海の悪魔である。作品では、その名をもつ水神の国が「人々が水に溶ける」大洪水の予言に脅かされる。水に沈める側の悪魔の名を、水の災いから人々を救おうとする神に与えた点が対照的である。",
+      "claimIds": ["gi-fr-myth-water", "gi-fr-work-prophecy", "gi-fr-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "gi-fr-work",
+      "text": "フリーナは本当の水神フォカロルスの人性の半身で、フォカロルスが約500年前に神性と人性を分けて以来、水神を演じてきた。フォンテーヌのオペラハウスでたびたび舞台に立つ。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版の各キャラクター記事（Raiden Shogun / Nahida (Genshin Impact) / Furina (Genshin Impact)）の記述で確認。"
+    },
+    {
+      "id": "gi-fr-work-prophecy",
+      "text": "フォンテーヌは大洪水によって滅び、人々が水に溶けて元の姿に戻るという予言があった。フォカロルスは自らを処刑し、その力をヌヴィレットに移した。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版の各キャラクター記事（Raiden Shogun / Nahida (Genshin Impact) / Furina (Genshin Impact)）の記述で確認。"
+    },
+    {
+      "id": "gi-fr-myth",
+      "text": "第41の霊フォカロルは偉大で強い公爵で、グリフォンの翼をもつ男の姿で現れ、風と海を支配する。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "gi-fr-myth-water",
+      "text": "フォカロルの務めは人を殺して水に沈め、軍船を転覆させることである。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "gi-fr-myth-throne",
+      "text": "フォカロルは1000年の後に第7の座へ戻ることを望んでいる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "gi-fr-cmp",
+      "text": "名前は『ゴエティア』の悪魔フォカロルに対応するが、作品側が由来を明言した資料は確認できていない。水の災いとの対比は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-genshin-impact", "goetia"],
+  "articleIds": []
+}
