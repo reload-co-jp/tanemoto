@@ -1189,5 +1189,28 @@
     "publishedPeriod": "天保10年（1839年）〜明治元年（1868年）、未完",
     "publisher": "和泉屋市兵衛",
     "notes": "蝦蟇の妖術を使う義賊・児雷也を主人公とする全43編の合巻。挿絵は歌川国貞・歌川国芳らが描いた。蝦蟇・蛇・蛞蝓の三すくみの趣向で知られ、嘉永5年（1852年）に河竹黙阿弥が歌舞伎『児雷也豪傑譚話』に仕立てた。各編が年ごとに分けて刊行されたため、編によって設定や展開に差異がある。"
+  },
+  {
+    "id": "da-zhidu-lun",
+    "title": "大智度論",
+    "originalTitle": "大智度論（Mahāprajñāpāramitā-upadeśa）",
+    "author": "龍樹（ナーガールジュナ）（とされる）",
+    "translator": "鳩摩羅什 漢訳",
+    "type": "primary",
+    "publishedPeriod": "5世紀初頭（漢訳）",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%A7%E6%99%BA%E5%BA%A6%E8%AB%96",
+    "urlLabel": "Wikisource（漢文）",
+    "notes": "『大品般若経』の注釈書。全100巻。仏教の教理や修行法を広く解説し、死体が朽ちていく九つの段階を観想して欲を断つ「九相」の修行も説く。箇所は巻数で示す。"
+  },
+  {
+    "id": "sir-gowther",
+    "title": "サー・ゴウザー",
+    "originalTitle": "Sir Gowther",
+    "author": "作者不詳",
+    "type": "primary",
+    "publishedPeriod": "1400年頃（成立）、15世紀の写本2点で伝わる",
+    "url": "https://metseditions.org/",
+    "urlLabel": "METS（Middle English Text Series）",
+    "notes": "中英語の尾韻ロマンス。ブルターニュのレー、聖人伝、騎士道物語の性格をあわせもつ。悪魔の子として生まれた騎士が罪を悔い、贖罪を果たすまでを語る。スコットランド国立図書館蔵の写本（756行）と大英図書館蔵の写本がある。"
   }
 ]

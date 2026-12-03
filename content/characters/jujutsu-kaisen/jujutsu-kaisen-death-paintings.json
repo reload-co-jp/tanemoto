@@ -1,0 +1,101 @@
+{
+  "id": "jujutsu-kaisen-death-paintings",
+  "slug": "jujutsu-kaisen-death-paintings",
+  "kind": "setting",
+  "name": "呪胎九相図",
+  "reading": "じゅたいくそうず",
+  "alternativeNames": [
+    "脹相",
+    "壊相",
+    "血塗",
+    "呪胎九相図（じゅたいくそうず）"
+  ],
+  "workId": "jujutsu-kaisen",
+  "description": {
+    "text": "呪霊と人間のあいだに生まれた九つの呪胎。明治のはじめに加茂憲倫（その体を乗っ取った羂索）が、呪霊の子を孕む体質の女性に九度の懐妊と堕胎をさせて生み出した。1番の脹相、2番の壊相、3番の血塗の三兄弟が受肉して現れ、血を操る術を使う。",
+    "claimIds": ["jjk-dp-work", "jjk-dp-work-origin"]
+  },
+  "nameOrigin": {
+    "text": "名前は、仏教で死体が朽ちていく九つの段階を表す「九相」と、それを描いた「九相図」から。兄弟の名「脹相」「壊相」「血塗」は九相の最初の三つと一致する。",
+    "claimIds": ["jjk-dp-myth", "jjk-dp-cmp"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "九相図",
+      "inWork": {
+        "text": "呪胎は1番から9番までの九つで、受肉した兄弟は脹相・壊相・血塗と名づけられている。",
+        "claimIds": ["jjk-dp-work"]
+      },
+      "inMyth": {
+        "text": "『大智度論』は、死体が朽ちていく九つの相として、脹相・壊相・血塗相・膿爛相・青相・噉相・散相・骨相・焼相を挙げる。",
+        "claimIds": ["jjk-dp-myth"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "label": "欲を断つための観想",
+      "inWork": {
+        "text": "呪胎九相図は、呪霊の子を孕む女性に懐妊と堕胎を九度くり返させて作られた、生と死をもてあそぶ呪物である。",
+        "claimIds": ["jjk-dp-work-origin"]
+      },
+      "inMyth": {
+        "text": "『大智度論』によれば、九相の観想は煩悩を断ち、とくに淫欲を滅するのにもっとも優れているとされ、淫欲を滅するために説かれた。",
+        "claimIds": ["jjk-dp-myth-purpose"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "兄弟の名「脹相」「壊相」「血塗」は、『大智度論』の九相の最初の三つ、脹相・壊相・血塗相と順番まで一致する。作品は、死体が膨れ（脹）、崩れ（壊）、血にまみれる（血塗）という腐敗の段階の名を、呪胎の番号に当てている。",
+      "claimIds": ["jjk-dp-myth", "jjk-dp-work", "jjk-dp-cmp"]
+    },
+    {
+      "text": "九相の観想は、身体への執着を断つために朽ちてゆく死体を見つめる修行で、日本ではその九段階を描いた「九相図」が絵巻などに描かれた。作品は、欲を断つための死の図像の名を、懐妊と堕胎という生命の操作から生まれた呪物に与えている。",
+      "claimIds": ["jjk-dp-myth-purpose", "jjk-dp-work-origin", "jjk-dp-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "jjk-dp-work",
+      "text": "呪胎九相図は1番から9番までの九つの呪胎で、壊相・血塗、その兄の脹相が受肉して登場する。羂索が作成時に自らの血を混ぜたことから、彼らは血液を操る赤血操術を使う。",
+      "classification": "creative",
+      "sourceIds": ["work-jujutsu-kaisen"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「呪術廻戦」、英語版「List of Jujutsu Kaisen characters」の記述で確認。"
+    },
+    {
+      "id": "jjk-dp-work-origin",
+      "text": "明治のはじめ（約150年前）、加茂憲倫が呪霊の子を孕む特異体質の女性に懐妊と堕胎を9回くり返させて呪胎九相図を作った。",
+      "classification": "creative",
+      "sourceIds": ["work-jujutsu-kaisen"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「呪術廻戦」、英語版「List of Jujutsu Kaisen characters」の記述で確認。"
+    },
+    {
+      "id": "jjk-dp-myth",
+      "text": "九相とは、脹相・壊相・血塗相・膿爛相・青相・噉相・散相・骨相・焼相である。",
+      "classification": "fact",
+      "sourceIds": ["da-zhidu-lun"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『大智度論』巻第21「釈初品中九相義第三十五」"
+    },
+    {
+      "id": "jjk-dp-myth-purpose",
+      "text": "九相はもろもろの煩悩を断ち、淫欲を滅するのにもっとも優れている。淫欲を滅するために九相が説かれた。",
+      "classification": "fact",
+      "sourceIds": ["da-zhidu-lun"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『大智度論』巻第21「釈初品中九相義第三十五」"
+    },
+    {
+      "id": "jjk-dp-cmp",
+      "text": "名前の対応と主題の比較は編集部の考察である。九相を描いた「九相図」には小野小町や檀林皇后を題材にしたものが知られるが、本項で登録した出典にもとづくものではない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-jujutsu-kaisen", "da-zhidu-lun"],
+  "articleIds": []
+}

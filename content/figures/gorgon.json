@@ -1,0 +1,60 @@
+{
+  "id": "gorgon",
+  "slug": "gorgon",
+  "name": "ゴルゴン",
+  "reading": "ごるごん",
+  "originalName": "Γοργώ",
+  "romanized": "Gorgō",
+  "alternativeNames": ["ゴルゴーン", "ゴルゴン三姉妹"],
+  "type": "monster",
+  "roles": ["三姉妹の怪物", "見た者を石に変える"],
+  "mythologyIds": ["greek"],
+  "description": "ギリシャ神話の三姉妹の怪物。ヘシオドス『神統記』によれば、海の老人ポルキュスとケトの娘で、ステンノ、エウリュアレ、メデューサの三人。メデューサだけが死すべき存在で、姉の二人は不死で不老だった。ゴルゴンたちは、見た者を石に変えたと伝えられる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ステンノ、エウリュアレ、メデューサ"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスの『神統記』によれば、ゴルゴンはポルキュスとケトの娘たちで、ステンノ、エウリュアレ、メデューサの三姉妹です。三人のうちメデューサだけが死すべき存在で、ステンノとエウリュアレは不死で不老でした。",
+      "claimIds": ["fg-gorgon-1", "fg-gorgon-2"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ゴルゴンたちは、見た者を石に変えたと伝えられます。英雄ペルセウスが首を取ったのは、三姉妹のうちただ一人、死すべき身だったメデューサでした。",
+      "claimIds": ["fg-gorgon-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-gorgon-1",
+      "text": "ゴルゴンはポルキュスとケトの娘で、ステンノ・エウリュアレ・メデューサの三姉妹である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』270–276行"
+    },
+    {
+      "id": "fg-gorgon-2",
+      "text": "三姉妹のうちメデューサだけが死すべき存在で、他の二人は不死で不老である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』276–277行"
+    },
+    {
+      "id": "fg-gorgon-3",
+      "text": "ゴルゴンたちは、見た者を石に変えた。ペルセウスはメデューサの首を取った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    }
+  ],
+  "relatedFigureIds": ["medusa", "perseus"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["hesiod-theogony", "apollodorus-library"]
+}

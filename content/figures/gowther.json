@@ -1,0 +1,68 @@
+{
+  "id": "gowther",
+  "slug": "gowther",
+  "name": "サー・ゴウザー",
+  "reading": "さー・ごうざー",
+  "originalName": "Sir Gowther",
+  "romanized": "Sir Gowther",
+  "alternativeNames": ["ゴウザー"],
+  "type": "fictional",
+  "roles": ["悪魔の子", "贖罪の騎士"],
+  "mythologyIds": ["arthurian"],
+  "description": "中英語のロマンス『サー・ゴウザー』（1400年頃）の主人公。オーストリア公の妃が夫の姿をした者にだまされて身ごもった子で、マーリンの異母兄弟とされる。乱暴な少年時代を送ったが、自らの出生を知ってローマ教皇のもとで贖罪を誓い、口をきかず、犬の口から得たものしか食べないという苦行を果たした。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "悪魔の子として生まれた騎士"
+    },
+    {
+      "type": "paragraph",
+      "text": "子に恵まれないオーストリア公の妃は、果樹園で夫だと思った者と交わり、ゴウザーを身ごもります。物語は、ゴウザーがマーリンの異母兄弟であると語ります。赤子のゴウザーは乳母たちを次々と死なせ、乳を与えようとした母の乳首を噛み切りました。",
+      "claimIds": ["fg-gowther-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "父に問いつめられたゴウザーは母から出生の秘密を聞き、ローマへ赦しを求めに行きます。教皇が課した贖罪は、口をきかず、犬の口に入ったものしか食べないことでした。ゴウザーは皇帝の宮廷で、食卓の下の犬たちと食事をとる「道化」として暮らします。",
+      "claimIds": ["fg-gowther-2"]
+    },
+    {
+      "type": "paragraph",
+      "text": "やがて皇帝の口のきけない娘をスルタンが求めて攻めてくると、ゴウザーは三日にわたって黒・赤・白の鎧で正体を隠して戦い、スルタンの首をはねます。皇女が神の赦しを告げ、二人は結婚し、ゴウザーは死後、その墓で奇跡が起きる聖人のように扱われました。",
+      "claimIds": ["fg-gowther-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-gowther-1",
+      "text": "子に恵まれないオーストリア公の妃は、夫だと思った者と果樹園で交わってゴウザーを身ごもる。ゴウザーはマーリンの異母兄弟とされる。赤子のゴウザーは乳母たちを死なせ、母の乳首を噛み切った。",
+      "classification": "fact",
+      "sourceIds": ["sir-gowther"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。"
+    },
+    {
+      "id": "fg-gowther-2",
+      "text": "ゴウザーは母から出生の秘密を聞き、ローマで赦しを求める。贖罪は口をきかず、犬の口に入ったものしか食べないことで、皇帝の宮廷で犬と食事をとる道化として暮らした。",
+      "classification": "fact",
+      "sourceIds": ["sir-gowther"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。"
+    },
+    {
+      "id": "fg-gowther-3",
+      "text": "皇帝の口のきけない娘を求めるスルタンとの戦いで、ゴウザーは三日にわたり黒・赤・白の鎧で正体を隠して戦い、スルタンの首をはねた。皇女が神の赦しを告げ、二人は結婚する。ゴウザーの墓では奇跡が起きた。",
+      "classification": "fact",
+      "sourceIds": ["sir-gowther"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。"
+    }
+  ],
+  "relatedFigureIds": ["merlin"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["sir-gowther"]
+}

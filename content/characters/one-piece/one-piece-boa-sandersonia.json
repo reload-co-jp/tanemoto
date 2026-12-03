@@ -1,0 +1,155 @@
+{
+  "id": "one-piece-boa-sandersonia",
+  "slug": "one-piece-boa-sandersonia",
+  "kind": "character",
+  "name": "ボア・サンダーソニア",
+  "reading": "ぼあ・さんだーそにあ",
+  "alternativeNames": ["ゴルゴン三姉妹"],
+  "workId": "one-piece",
+  "description": {
+    "text": "九蛇海賊団の一員で、ボア・ハンコックの妹。「ゴルゴン三姉妹」の次女。ヘビヘビの実 モデル“アナコンダ”の能力者で、アナコンダや半人半蛇の姿に変身する。",
+    "claimIds": ["op-sandersonia-work"]
+  },
+  "nameOrigin": {
+    "text": "「ゴルゴン三姉妹」という呼び名は、ギリシャ神話のゴルゴン（ステンノ・エウリュアレ・メデューサ）にもとづく。",
+    "claimIds": ["op-sandersonia-work-origin", "op-sandersonia-myth"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "gorgon",
+      "label": "ゴルゴン三姉妹",
+      "inWork": {
+        "text": "ハンコック・サンダーソニア・マリーゴールドの三人は「ゴルゴン三姉妹」と呼ばれ、ボア・サンダーソニアはその次女にあたる。",
+        "claimIds": ["op-sandersonia-work", "op-sandersonia-work-origin"]
+      },
+      "inMyth": {
+        "text": "ギリシャ神話のゴルゴンは、ステンノ、エウリュアレ、メデューサの三姉妹。メデューサだけが死すべき存在で、姉の二人は不死で不老だった。",
+        "claimIds": ["op-sandersonia-myth", "op-sandersonia-myth-mortal"]
+      }
+    },
+    {
+      "aspect": "appearance",
+      "figureId": "gorgon",
+      "label": "蛇の姿",
+      "inWork": {
+        "text": "ボア・サンダーソニアはヘビヘビの実 モデル“アナコンダ”の能力で、大蛇や半人半蛇の姿になる。",
+        "claimIds": ["op-sandersonia-work"]
+      },
+      "inMyth": {
+        "text": "ゴルゴンたちは見た者を石に変えたと伝えられ、蛇の髪をもつ怪物として知られる。",
+        "claimIds": ["op-sandersonia-myth-stone"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "label": "天竜人の奴隷",
+      "inWork": {
+        "text": "三姉妹は幼いころ天竜人に売られ、悪魔の実を無理やり食べさせられ、奴隷の印を焼きつけられた。解放されて路頭に迷っていたところをレイリーたちに保護された。",
+        "claimIds": ["op-sandersonia-work-slave"]
+      },
+      "inMyth": {
+        "text": "オウィディウス『変身物語』では、メデューサはもとは美しい娘だったが、女神ミネルウァの罰で髪を蛇に変えられたとされる。",
+        "claimIds": ["op-sandersonia-myth-punish"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "三人そろって「ゴルゴン三姉妹」と呼ばれる構図は、ギリシャ神話のゴルゴン三姉妹をそのまま借りている。原典で首を取られる末妹メデューサにあたる役回りは、作品では長女ハンコックに与えられ、原典で不死の姉二人にあたる位置に、妹のサンダーソニアとマリーゴールドが置かれている。",
+      "claimIds": [
+        "op-sandersonia-work-origin",
+        "op-sandersonia-myth-mortal",
+        "op-sandersonia-cmp"
+      ]
+    },
+    {
+      "text": "原典では、蛇の髪はメデューサの特徴として語られる。作品では長女ハンコックではなく、妹たちが蛇そのものに変身する能力をもち、ゴルゴンの「蛇」の要素を引き受けている。",
+      "claimIds": [
+        "op-sandersonia-work",
+        "op-sandersonia-myth-stone",
+        "op-sandersonia-cmp"
+      ]
+    },
+    {
+      "text": "原典のメデューサは女神の罰によって怪物の姿に変えられた。作品の三姉妹も、天竜人に奴隷として売られ、意に反して悪魔の実を食べさせられたことで蛇の力を背負うことになった。望まずに「怪物」の力を与えられた点で、両者は重なる。",
+      "claimIds": [
+        "op-sandersonia-myth-punish",
+        "op-sandersonia-work-slave",
+        "op-sandersonia-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "op-sandersonia-work",
+      "text": "ボア・サンダーソニアは九蛇海賊団の一員でボア・ハンコックの妹（三姉妹の次女）。ヘビヘビの実 モデル“アナコンダ”の能力者で、アナコンダや半人半蛇の姿に変身できる。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of One Piece pirates」（Kuja Pirates の節）の記述で確認。"
+    },
+    {
+      "id": "op-sandersonia-work-origin",
+      "text": "ハンコックと二人の妹は「ゴルゴン三姉妹」と呼ばれ、この呼び名はギリシャ神話の三人のゴルゴンにもとづく。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of One Piece pirates」（Kuja Pirates の節）の記述で確認。"
+    },
+    {
+      "id": "op-sandersonia-work-slave",
+      "text": "三姉妹は幼いころ天竜人に売られ、悪魔の実を無理やり食べさせられ、奴隷の印を焼きつけられた。解放されて路頭に迷っていたところをシルバーズ・レイリーらに保護された。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of One Piece pirates」（Kuja Pirates の節）の記述で確認。レイリーによる保護はWikipedia日本語版「ONE PIECEの登場人物一覧」で確認。"
+    },
+    {
+      "id": "op-sandersonia-myth",
+      "text": "ゴルゴンはポルキュスとケトの娘で、ステンノ・エウリュアレ・メデューサの三姉妹である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』270–276行"
+    },
+    {
+      "id": "op-sandersonia-myth-mortal",
+      "text": "三姉妹のうちメデューサだけが死すべき存在で、他の二人は不死で不老である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』276–277行"
+    },
+    {
+      "id": "op-sandersonia-myth-stone",
+      "text": "ゴルゴンたちは、見た者を石に変えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "op-sandersonia-myth-punish",
+      "text": "ミネルウァは、自分の神殿で起きた行為を罰するため、ゴルゴン（メデューサ）の髪を蛇に変えた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』4.799–801"
+    },
+    {
+      "id": "op-sandersonia-cmp",
+      "text": "姉妹の配置・蛇の能力・人物像の比較は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-one-piece",
+    "hesiod-theogony",
+    "apollodorus-library",
+    "ovid-metamorphoses"
+  ],
+  "articleIds": []
+}

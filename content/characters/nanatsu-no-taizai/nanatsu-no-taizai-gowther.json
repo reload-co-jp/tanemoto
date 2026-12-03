@@ -1,0 +1,100 @@
+{
+  "id": "nanatsu-no-taizai-gowther",
+  "slug": "nanatsu-no-taizai-gowther",
+  "kind": "character",
+  "name": "ゴウセル",
+  "reading": "ごうせる",
+  "alternativeNames": ["色欲の罪のゴウセル"],
+  "workId": "nanatsu-no-taizai",
+  "description": {
+    "text": "〈七つの大罪〉の一員で〈色欲の罪（ゴート・シン）〉。右胸に山羊の印をもつ。人の心に入りこみ記憶や精神を操る魔力「侵入（インベイション）」を使う。感情に乏しく、人の心の機微がわからない。正体は、同じ名をもつ魔神族の魔術士ゴウセルが作り出した人形である。",
+    "claimIds": ["nnt-gw-work", "nnt-gw-work-doll"]
+  },
+  "nameOrigin": {
+    "text": "中英語のロマンス『サー・ゴウザー』（Sir Gowther）の主人公と同じ名である。",
+    "claimIds": ["nnt-gw-myth-birth", "nnt-gw-cmp"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "gowther",
+      "label": "サー・ゴウザー",
+      "inWork": {
+        "text": "ゴウセルという名は、彼を作った魔神族の魔術士の名でもある。",
+        "claimIds": ["nnt-gw-work-doll"]
+      },
+      "inMyth": {
+        "text": "中英語のロマンス『サー・ゴウザー』の主人公ゴウザーは、オーストリア公の妃が夫の姿をした者にだまされて身ごもった子で、マーリンの異母兄弟とされる。",
+        "claimIds": ["nnt-gw-myth-birth"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "gowther",
+      "label": "罪と贖い",
+      "inWork": {
+        "text": "ゴウセルは〈色欲の罪〉を背負う〈七つの大罪〉の一人である。",
+        "claimIds": ["nnt-gw-work"]
+      },
+      "inMyth": {
+        "text": "ゴウザーは自らの出生を知ってローマ教皇に赦しを求め、口をきかず、犬の口に入ったものしか食べないという贖罪を果たして、神の赦しを得た。",
+        "claimIds": ["nnt-gw-myth-penance"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のゴウザーは人ならぬ者の血を引いて生まれ、作品のゴウセルは魔神族の魔術士に作られた人形である。どちらも「人ではない者から生まれた存在」として描かれ、人間らしい心をもつことが物語の主題になっている。",
+      "claimIds": ["nnt-gw-myth-birth", "nnt-gw-work-doll", "nnt-gw-cmp"]
+    },
+    {
+      "text": "『七つの大罪』はアーサー王伝説を下敷きにし、メリオダスやエスカノールなどの名を伝説から取っている。原典のゴウザーはマーリンの異母兄弟とされ、作品にもマーリンが同じ〈七つの大罪〉の仲間として登場する。ただし作品側がゴウザーとの関係を明言した資料は確認できていない。",
+      "claimIds": ["nnt-gw-myth-birth", "nnt-gw-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nnt-gw-work",
+      "text": "ゴウセルは〈色欲の罪（ゴート・シン）〉で、右胸に山羊の印をもつ。人の心に侵入して操る魔力「侵入（インベイション）」を使う。当初は感情に乏しく、人づきあいが苦手な人物として描かれる。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of The Seven Deadly Sins characters」の記述で確認。"
+    },
+    {
+      "id": "nnt-gw-work-doll",
+      "text": "ゴウセルの正体は、同じ名をもつ魔神族の魔術士ゴウセルが作り出した人形である。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of The Seven Deadly Sins characters」の記述で確認。"
+    },
+    {
+      "id": "nnt-gw-myth-birth",
+      "text": "子に恵まれないオーストリア公の妃は、夫だと思った者と交わってゴウザーを身ごもる。ゴウザーはマーリンの異母兄弟とされる。",
+      "classification": "fact",
+      "sourceIds": ["sir-gowther"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。"
+    },
+    {
+      "id": "nnt-gw-myth-penance",
+      "text": "ゴウザーは出生の秘密を知ってローマで赦しを求め、口をきかず、犬の口に入ったものしか食べない贖罪を果たし、のちに神の赦しを得た。",
+      "classification": "fact",
+      "sourceIds": ["sir-gowther"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。"
+    },
+    {
+      "id": "nnt-gw-cmp",
+      "text": "名前の対応と人物像の比較は編集部の考察で、作品側が由来を明言した資料は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-nanatsu-no-taizai", "sir-gowther"],
+  "articleIds": []
+}
