@@ -130,9 +130,9 @@
       "type": "quote",
       "text": "カルナは燃え立つ槍を受け取ると、生来の鎧を剝がしはじめた。己の体を切り裂きながら、カルナは顔をゆがめることもなかった。……そして血のしたたる鎧をヴァーサヴァに与え、耳からは耳飾りを切り取って渡した。",
       "sourceId": "mahabharata",
-      "location": "森の巻 308節",
+      "location": "森の巻 308節（Ganguli 英訳の節番号）",
       "claimIds": ["ka-peel"],
-      "translationNote": "Ganguli の英訳をもとにした編集部訳"
+      "translationNote": "K. M. Ganguli の英訳（1883〜1896年）をもとにした編集部訳。節番号は Ganguli 英訳のもので、批判校訂版（プーナ版）など他の版・訳とは章立てが異なる"
     },
     {
       "type": "heading",
@@ -144,7 +144,7 @@
       "type": "note",
       "classification": "fact",
       "title": "「カルナ」の名",
-      "text": "始まりの巻は、もとの名はヴァスシェーナで、鎧と耳飾りを切り取って与えた行いからカルナと呼ばれるようになったと語ります。ドローナの巻でクリシュナは、同じ理由で彼が「ヴァイカルタナ（切り取った者）」と呼ばれると述べています。",
+      "text": "始まりの巻と森の巻は、もとの名はヴァスシェーナで、鎧と耳飾りを自分の体から切り取って与えた行いから「カルナ」と呼ばれるようになったと語ります。これは叙事詩の中で語られる名の由来です。サンスクリット語の karṇa は一般に「耳」を意味する語で、耳飾りの逸話と結びつけて読むこともできますが、言語学的な語源の説明とは区別して扱う必要があります。またドローナの巻でクリシュナは、同じ行いのためにカルナは「ヴァイカルタナ」と呼ばれると述べています。",
       "claimIds": ["ka-name", "ka-ghatotkacha"]
     },
     {
@@ -374,12 +374,12 @@
     },
     {
       "id": "ka-name",
-      "text": "この行いのためにカルナと呼ばれるようになった。もとの名はヴァスシェーナである。",
+      "text": "原典は、カルナのもとの名はヴァスシェーナで、生来の鎧（と耳飾り）を体から切り取って与えた行いのためにカルナと呼ばれるようになったと語る。",
       "classification": "fact",
       "sourceIds": ["mahabharata"],
       "verificationStatus": "verified",
-      "sourceLocation": "『マハーバーラタ』森の巻 308節、始まりの巻 67節（Ganguli 英訳）",
-      "note": "カルナ（karṇa）は「耳」を意味する語で、耳飾りを切り取った逸話と結びつけられる。"
+      "sourceLocation": "『マハーバーラタ』始まりの巻 67節・111節、森の巻 308節（Ganguli 英訳）",
+      "note": "叙事詩の中で語られる名の由来の説明。Ganguli は始まりの巻111節の該当箇所に「Karna (the cutter or peeler of his own cover)」と括弧で補っているが、これは訳者による補足で原文の語義説明ではない。サンスクリット語の karṇa は一般に「耳」を意味する語であり、言語学的な語源とは区別して扱う。"
     },
     {
       "id": "ka-ghatotkacha",
@@ -387,7 +387,8 @@
       "classification": "fact",
       "sourceIds": ["mahabharata"],
       "verificationStatus": "verified",
-      "sourceLocation": "『マハーバーラタ』ドローナの巻 179–180節（Ganguli 英訳）"
+      "sourceLocation": "『マハーバーラタ』ドローナの巻 179–180節（Ganguli 英訳）",
+      "note": "「ヴァイカルタナ」について、Ganguli はドローナの巻の訳注（訳注222）で、この語は本来「ヴィカルタナ（太陽）の子」を意味しうるが、カルナの出生の秘密は死後まで明かされないため、注釈家はこうした箇所では「（鎧を）剝ぎ取った者」の意味に解釈している、と説明している。"
     },
     {
       "id": "ka-krishna-offer",
@@ -419,7 +420,7 @@
       "classification": "fact",
       "sourceIds": ["mahabharata"],
       "verificationStatus": "verified",
-      "sourceLocation": "『マハーバーラタ』平和の巻 3節（Ganguli 英訳）"
+      "sourceLocation": "『マハーバーラタ』平和の巻 2–3節（Ganguli 英訳）"
     },
     {
       "id": "ka-curse",
@@ -456,16 +457,16 @@
       "text": "赤のランサーは肉体と一体化したかのような黄金の鎧を纏う青年で、真名はマハーバーラタの大英雄カルナ。慎ましくも誇り高い性格で、敵であろうとその手練は賞賛する。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "アニメ『Fate/Apocrypha』公式サイトのキャラクター一覧で、赤のランサーがカルナであることを確認。人物像・宝具名の詳細は Wikipedia 日本語版「Fate/Apocrypha」の記述によるもので、作品本編・公式資料での照合は未実施。"
     },
     {
       "id": "ka-work-np",
       "text": "赤のランサーは宝具「日輪よ、具足となれ（カヴァーチャ＆クンダーラ）」「梵天よ、我を呪え（ブラフマーストラ・クンダーラ）」「日輪よ、死に随え（ヴァサヴィ・シャクティ）」を有する。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "アニメ『Fate/Apocrypha』公式サイトのキャラクター一覧で、赤のランサーがカルナであることを確認。人物像・宝具名の詳細は Wikipedia 日本語版「Fate/Apocrypha」の記述によるもので、作品本編・公式資料での照合は未実施。"
     },
     {
       "id": "ka-cmp",

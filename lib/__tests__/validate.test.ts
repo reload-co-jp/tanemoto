@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest"
 import { readContent } from "../content/load"
-import { articleSchema, characterSchema, sourceSchema } from "../content/schema"
+import {
+  articleSchema,
+  characterSchema,
+  claimSchema,
+  sourceSchema,
+} from "../content/schema"
 import { ContentData, validateContent } from "../content/validate"
 
 const source = sourceSchema.parse({
@@ -277,6 +282,217 @@ describe("validateContent: characters", () => {
     expect(
       errors(data({ works: [missing], characters: [character()] })).some((m) =>
         m.includes("存在しない claim")
+      )
+    ).toBe(true)
+  })
+})
+
+describe("validateContent: sources and verification status", () => {
+  const wikipedia = sourceSchema.parse({
+    id: "wikipedia-x",
+    title: "X（Wikipedia 日本語版）",
+    author: "Wikipedia 執筆者",
+    type: "web",
+    publishedPeriod: "2026年閲覧",
+  })
+  const claim = (overrides: Record<string, unknown>) => ({
+    id: "claim-1",
+    text: "主張",
+    classification: "fact",
+    sourceIds: ["wikipedia-x"],
+    sourceLocation: "概要",
+    verificationStatus: "verified",
+    ...overrides,
+  })
+  const withClaim = (overrides: Record<string, unknown>) =>
+    data({
+      sources: [source, wikipedia],
+      articles: [
+        baseArticle({
+          sourceIds: ["theogony", "wikipedia-x"],
+          claims: [claim(overrides)],
+        }),
+      ],
+    })
+
+  it("accepts the four verification statuses and rejects others", () => {
+    for (const status of [
+      "verified",
+      "partially_verified",
+      "unverified",
+      "disputed",
+    ])
+      expect(
+        claimSchema.safeParse(claim({ verificationStatus: status })).success
+      ).toBe(true)
+    expect(
+      claimSchema.safeParse(claim({ verificationStatus: "checked" })).success
+    ).toBe(false)
+    expect(
+      claimSchema.safeParse(claim({ classification: "rumor" })).success
+    ).toBe(false)
+  })
+
+  it("rejects a fact verified only by Wikipedia", () => {
+    expect(
+      errors(withClaim({})).some((m) => m.includes("一般的な参考資料"))
+    ).toBe(true)
+    expect(
+      errors(
+        withClaim({
+          verificationStatus: "partially_verified",
+          note: "原資料未確認",
+        })
+      )
+    ).toEqual([])
+    expect(
+      errors(withClaim({ sourceIds: ["theogony", "wikipedia-x"] }))
+    ).toEqual([])
+  })
+
+  it("treats a web source marked as primary as reliable", () => {
+    const official = { ...wikipedia, reliability: "primary" as const }
+    expect(
+      errors(
+        data({
+          sources: [source, official],
+          articles: [
+            baseArticle({
+              sourceIds: ["theogony", "wikipedia-x"],
+              claims: [claim({})],
+            }),
+          ],
+        })
+      )
+    ).toEqual([])
+  })
+
+  it("warns about partially_verified claims without a note", () => {
+    const issues = validateContent(
+      withClaim({ verificationStatus: "partially_verified" })
+    )
+    expect(
+      issues.some(
+        (i) => i.level === "warning" && i.message.includes("partially_verified")
+      )
+    ).toBe(true)
+  })
+
+  it("detects duplicate source ids", () => {
+    expect(
+      errors(data({ sources: [source, source] })).some((m) =>
+        m.includes("重複")
+      )
+    ).toBe(true)
+  })
+})
+
+describe("validateContent: headings, links and empty text", () => {
+  const body = (blocks: unknown[]) =>
+    data({ articles: [baseArticle({ body: blocks })] })
+  const p = { type: "paragraph", text: "本文", claimIds: ["claim-1"] }
+
+  it("detects skipped heading levels and bodies starting below h2", () => {
+    expect(
+      errors(
+        body([{ type: "heading", level: 3, text: "いきなり h3" }, p])
+      ).some((m) => m.includes("h2 から始めて"))
+    ).toBe(true)
+    expect(
+      errors(
+        body([
+          { type: "heading", level: 2, text: "h2" },
+          p,
+          { type: "heading", level: 4, text: "h4" },
+          p,
+        ])
+      ).some((m) => m.includes("飛んでいます"))
+    ).toBe(true)
+    expect(
+      errors(
+        body([
+          { type: "heading", level: 2, text: "h2" },
+          p,
+          { type: "heading", level: 3, text: "h3" },
+          p,
+          { type: "heading", level: 4, text: "h4" },
+          p,
+          { type: "heading", level: 2, text: "h2" },
+          p,
+        ])
+      )
+    ).toEqual([])
+  })
+
+  it("requires level 3 or deeper in work bodies", () => {
+    const work = {
+      id: "w",
+      slug: "w",
+      title: "作品",
+      type: "manga" as const,
+      mediaTypes: [],
+      author: "作者",
+      description: "d",
+      highlights: [],
+      imageIds: [],
+      mythologyIds: [],
+      articleIds: [],
+      sourceIds: [],
+      body: [
+        { type: "heading" as const, level: 2 as const, text: "大見出し" },
+        { type: "paragraph" as const, text: "本文", claimIds: [] },
+      ],
+      claims: [],
+    }
+    expect(
+      errors(data({ works: [work] })).some((m) => m.includes("level: 3 以上"))
+    ).toBe(true)
+  })
+
+  it("detects broken internal links and links to drafts", () => {
+    const draft = baseArticle({
+      id: "draft",
+      slug: "draft",
+      status: "draft",
+      claims: [],
+      body: [],
+    })
+    const linking = (href: string) =>
+      baseArticle({
+        body: [
+          { type: "heading", level: 2, text: "h", anchor: "basics" },
+          { ...p, text: `[リンク](${href})` },
+        ],
+      })
+    const result = (href: string) =>
+      errors(data({ articles: [linking(href), draft] }))
+    expect(
+      result("/figures/nobody/").some((m) => m.includes("存在しません"))
+    ).toBe(true)
+    expect(result("/articles/draft/").some((m) => m.includes("下書き"))).toBe(
+      true
+    )
+    expect(
+      result("/articles/medusa-origin/#missing").some((m) =>
+        m.includes("アンカー")
+      )
+    ).toBe(true)
+    expect(result("/articles/medusa-origin/#basics")).toEqual([])
+    expect(result("/about/")).toEqual([])
+  })
+
+  it("detects whitespace-only text", () => {
+    expect(
+      errors(
+        body([
+          { type: "heading", level: 2, text: "h" },
+          { ...p, text: "  " },
+        ])
+      ).some((m) => m.includes("空のテキスト"))
+    ).toBe(true)
+    expect(
+      errors(data({ articles: [baseArticle({ title: " " })] })).some((m) =>
+        m.includes("title が空")
       )
     ).toBe(true)
   })

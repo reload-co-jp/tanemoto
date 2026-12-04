@@ -1034,5 +1034,16 @@
     "type": "work",
     "publishedPeriod": "2016〜2017年（テレビアニメ）",
     "notes": "作品内の設定について述べる際の出典。"
+  },
+  {
+    "id": "tougen-anki-official",
+    "title": "TVアニメ『桃源暗鬼』公式サイト",
+    "author": "アニメ『桃源暗鬼』製作委員会",
+    "type": "web",
+    "reliability": "primary",
+    "publishedPeriod": "2026年12月4日閲覧",
+    "url": "https://tougenanki-anime.com/",
+    "urlLabel": "TVアニメ『桃源暗鬼』公式サイト",
+    "notes": "作品の公式サイト。INTRODUCTION と STORY で作品の基本設定（桃太郎の血を引く者と鬼の血を引く者の争い、主人公・一ノ瀬四季が襲撃をきっかけに自分の鬼の血を知ること）を確認できる。"
   }
 ]
