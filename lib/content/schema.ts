@@ -321,6 +321,11 @@ export const characterSchema = z.object({
   description: evidenceText,
   /** 名前の由来（確認できる範囲で。未確認なら省略） */
   nameOrigin: evidenceText.optional(),
+  /**
+   * 元ネタの呼び方（例: 「仏典」）。元ネタの人物（figureId）がないモチーフで
+   * 「原典の〇〇では」「〇〇の元ネタは？△△の〇〇」に使う。省略時は「神話」
+   */
+  originNoun: z.string().min(1).optional(),
   /** モチーフ（元ネタ）。最初の要素を「主な元ネタ」として扱う */
   motifs: z
     .array(

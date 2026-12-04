@@ -73,9 +73,19 @@ const originNoun = (figure?: Figure) => {
   ]
 }
 
+/**
+ * モチーフの元ネタの呼び方。元ネタの人物がいればその体系から決め、
+ * いなければキャラクターの originNoun（例: 仏典）、それもなければ「神話」。
+ */
+const motifOriginNoun = (character: Character, figure?: Figure) =>
+  figure ? originNoun(figure) : (character.originNoun ?? originNoun())
+
 const mainOriginNoun = (character: Character) => {
   const figureId = character.motifs[0].figureId
-  return originNoun(figureId ? getFiguresByIds([figureId])[0] : undefined)
+  return motifOriginNoun(
+    character,
+    figureId ? getFiguresByIds([figureId])[0] : undefined
+  )
 }
 
 /** 主な元ネタの人物名（タイトル・説明文用。検索されやすい固有名を前に出す） */
@@ -285,7 +295,7 @@ const Page = async ({ params }: Props) => {
                     </div>
                     {motif.inMyth && (
                       <div className="t-motif__col">
-                        <h4>原典の{originNoun(figure)}では</h4>
+                        <h4>原典の{motifOriginNoun(character, figure)}では</h4>
                         <p>
                           <EvidenceText value={motif.inMyth} claims={claims} />
                         </p>
