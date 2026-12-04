@@ -1,22 +1,23 @@
 {
   "id": "karna",
   "slug": "karna",
-  "title": "カルナとは？『Fate/Apocrypha』赤のランサーの元ネタ、黄金の鎧と施しの英雄を『マハーバーラタ』から解説",
-  "shortTitle": "カルナの元ネタ",
+  "title": "カルナとは？黄金の鎧と耳飾りを持つ英雄｜マハーバーラタの物語と正体",
+  "shortTitle": "カルナと黄金の鎧",
   "eyecatchText": "カルナ",
-  "description": "『Fate/Apocrypha』赤のランサーの真名カルナ。太陽神の子として鎧と耳飾りをもって生まれ、インドラに鎧を差し出して槍を得た「施しの英雄」。宿敵アルジュナとの最後の戦いまで、『マハーバーラタ』の原典から解説します。",
-  "lead": "『Fate/Apocrypha』で黄金の鎧をまとう赤のランサー、カルナ。その宝具「カヴァーチャ＆クンダーラ」「ヴァサヴィ・シャクティ」「ブラフマーストラ」は、どれも『マハーバーラタ』のカルナの物語に由来します。悲運の英雄の生涯を原典からたどります。",
+  "description": "『マハーバーラタ』の英雄カルナは、太陽神スーリヤの子として黄金の鎧と耳飾りをつけて生まれました。鎧はなぜ失われたのか、インドラとの取引、宿敵アルジュナとの最後の戦いまでを原典の英訳から解説し、『Fate』の設定との違いも紹介します。",
+  "lead": "カルナは、インドの叙事詩『マハーバーラタ』で、生まれながらに黄金の鎧と耳飾りを身につけていた英雄です。鎧と耳飾りがあるかぎり誰にも倒されないとされましたが、カルナは雷神インドラに乞われ、自らの体から切り剝がして与えてしまいます。その出生の秘密から最期までを、原典にもとづいてたどります。",
   "category": "character-origins",
   "tags": [
     "カルナ",
-    "Fate/Apocrypha",
-    "赤のランサー",
+    "黄金の鎧",
     "マハーバーラタ",
     "アルジュナ",
-    "インド神話"
+    "インド神話",
+    "Fate/Apocrypha",
+    "赤のランサー"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-04",
   "status": "published",
   "featured": false,
   "figureIds": ["karna", "surya", "indra", "arjuna", "krishna"],
@@ -31,12 +32,218 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "『Fate/Apocrypha』の赤のランサー",
-      "anchor": "character"
+      "text": "カルナとは何者か",
+      "anchor": "about"
     },
     {
       "type": "paragraph",
-      "text": "『Fate/Apocrypha』の赤のランサーは、肉体と一体化したかのような黄金の鎧をまとう青年です。真名はインドの叙事詩『マハーバーラタ』の大英雄カルナ。慎ましくも誇り高く、敵であってもその技量を称えます。",
+      "text": "カルナは、古代インドの叙事詩『マハーバーラタ』に登場する英雄です。太陽神[スーリヤ](/figures/surya/)と王女クンティーの子で、パーンダヴァ五兄弟の異父兄にあたります。しかし生まれてすぐ川に流され、御者の夫婦に育てられたため、自分の出自を知らないまま、パーンダヴァと敵対するカウラヴァ側の将として戦いました。",
+      "claimIds": ["ka-birth", "ka-arjuna"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "父：太陽神スーリヤ ／ 母：クンティー（のちのパーンドゥ王妃）",
+        "育ての親：御者アディラタとその妻ラーダー",
+        "もとの名：ヴァスシェーナ（別名ヴリシャ、ヴァイカルタナ）",
+        "生まれながらの持ち物：黄金の鎧と耳飾り",
+        "宿敵：異父弟[アルジュナ](/figures/arjuna/)",
+        "最期：クルクシェートラの大戦でアルジュナに討たれる"
+      ],
+      "claimIds": ["ka-birth", "ka-golden", "ka-name", "ka-end"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "出生の秘密",
+      "anchor": "birth"
+    },
+    {
+      "type": "paragraph",
+      "text": "クンティーは嫁ぐ前の娘時代に、聖仙から授かった呪文を試そうと太陽神スーリヤを呼び出し、身ごもりました。生まれた子は耳飾りと鎧を身につけ、太陽のように輝いていました。親族の目を恐れたクンティーは子を川に流し、子は御者アディラタとその妻ラーダーに拾われて育てられます。",
+      "claimIds": ["ka-birth"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "パーンダヴァ兄弟との関係",
+      "anchor": "pandavas"
+    },
+    {
+      "type": "paragraph",
+      "text": "のちにクンティーはパーンドゥ王に嫁ぎ、雷神[インドラ](/figures/indra/)を呼び出してアルジュナを授かります。カルナとアルジュナは、互いにそれと知らない異父兄弟でした。カルナがそのことを知るのは、大戦の直前になってからです。",
+      "claimIds": ["ka-arjuna", "ka-krishna-offer"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "カルナの黄金の鎧と耳飾り",
+      "anchor": "armor"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "生まれながらに持つ鎧と耳飾り",
+      "anchor": "armor-birth"
+    },
+    {
+      "type": "paragraph",
+      "text": "カルナの鎧と耳飾りは、後から授かった武具ではなく、生まれたときから体についていたものです。原典の英訳は、川を流れてきた赤子が「黄金の鎧」をまとい、耳飾りで顔を飾っていたと描きます。鎧は体と一体で、のちにカルナが手放すときには、自分の体から切り剝がさなければなりませんでした。",
+      "claimIds": ["ka-golden", "ka-peel"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "なぜ鎧を持っていたのか——不死身の守り",
+      "anchor": "armor-why"
+    },
+    {
+      "type": "paragraph",
+      "text": "父スーリヤは、耳飾りを身につけているかぎり、カルナはいかなる者にも殺されないと語っています。インドラがこの鎧と耳飾りを手に入れようとしたのは、そのままでは息子アルジュナがカルナに勝てないからでした。",
+      "claimIds": ["ka-invincible", "ka-warn"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "鎧と耳飾りが意味するもの",
+      "text": "鎧と耳飾りは、カルナが太陽神の子であることのしるしであり、同時に彼を守る力そのものでした。御者の子として育ったカルナにとって、それは本人も知らない高貴な出自の証でもあります。",
+      "claimIds": ["ka-why"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "インドラとの取引",
+      "anchor": "indra"
+    },
+    {
+      "type": "paragraph",
+      "text": "カルナは、バラモンに乞われればどんなものでも与える、施しの英雄として知られていました。インドラはそれにつけ込み、バラモンの姿で鎧と耳飾りを乞おうとします。スーリヤは夢でこれを警告しましたが、カルナは施しの誓いを曲げませんでした。",
+      "claimIds": ["ka-warn"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ただしスーリヤの助言どおり、カルナはただでは渡しませんでした。鎧と耳飾りと引き換えに、必ず敵を倒す槍を求めたのです。インドラは「私の手にあればこの槍は敵を百人単位で倒して戻ってくるが、お前の手では一人の強大な敵を倒したのち私のもとへ戻る」と条件をつけ、さらに、命が危ういとき以外に投げれば槍は自分に降りかかると戒めました。",
+      "claimIds": ["ka-invincible", "ka-shakti", "ka-peril"]
+    },
+    {
+      "type": "quote",
+      "text": "カルナは燃え立つ槍を受け取ると、生来の鎧を剝がしはじめた。己の体を切り裂きながら、カルナは顔をゆがめることもなかった。……そして血のしたたる鎧をヴァーサヴァに与え、耳からは耳飾りを切り取って渡した。",
+      "sourceId": "mahabharata",
+      "location": "森の巻 308節",
+      "claimIds": ["ka-peel"],
+      "translationNote": "Ganguli の英訳をもとにした編集部訳"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鎧を手放したあと",
+      "anchor": "after-armor"
+    },
+    {
+      "type": "note",
+      "classification": "fact",
+      "title": "「カルナ」の名",
+      "text": "始まりの巻は、もとの名はヴァスシェーナで、鎧と耳飾りを切り取って与えた行いからカルナと呼ばれるようになったと語ります。ドローナの巻でクリシュナは、同じ理由で彼が「ヴァイカルタナ（切り取った者）」と呼ばれると述べています。",
+      "claimIds": ["ka-name", "ka-ghatotkacha"]
+    },
+    {
+      "type": "paragraph",
+      "text": "インドラの槍は一度しか使えません。カルナはこれをアルジュナのためにとっておきましたが、大戦の夜戦で、ビーマの子ガトートカチャがカウラヴァ軍を追いつめたため、やむなく投じてしまいます。クリシュナは、鎧と耳飾りがあればアルジュナも自分もカルナには勝てなかったと語っており、カルナは鎧に続いて槍も失ったまま、最後の戦いに臨むことになりました。",
+      "claimIds": ["ka-ghatotkacha"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "カルナの生涯と物語",
+      "anchor": "life"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ドゥルヨーダナとの友情",
+      "anchor": "duryodhana"
+    },
+    {
+      "type": "paragraph",
+      "text": "カルナが王子たちの武芸披露の場でアルジュナに挑んだとき、師クリパは家柄を問い、王子は素性の知れない者とは戦わないと告げました。言葉に詰まったカルナを救ったのが、カウラヴァの長男ドゥルヨーダナです。ドゥルヨーダナはその場でカルナをアンガ国の王に据えましたが、ビーマは育ての父の御者を見て、カルナを御者の子とあざけりました。",
+      "claimIds": ["ka-anga"]
+    },
+    {
+      "type": "paragraph",
+      "text": "出自で退けられた場で手を差しのべたドゥルヨーダナに、カルナは生涯恩義を尽くします。",
+      "claimIds": ["ka-anga", "ka-kunti"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "母クンティーとの対面",
+      "anchor": "kunti"
+    },
+    {
+      "type": "paragraph",
+      "text": "大戦の直前、[クリシュナ](/figures/krishna/)はカルナに、彼こそクンティーの長子でパーンダヴァの兄だと明かし、パーンダヴァの側につけば王位につけると誘いました。続いてクンティー自身も母であることを打ち明けます。",
+      "claimIds": ["ka-krishna-offer", "ka-kunti"]
+    },
+    {
+      "type": "paragraph",
+      "text": "しかしカルナは、恩を受けたドゥルヨーダナを裏切ることはできないと断りました。そのうえで、アルジュナ以外の兄弟は討たないと約束し、「あなたの息子の数は五人を下ることはない。私かアルジュナか、どちらかが残る」と告げています。",
+      "claimIds": ["ka-kunti"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "二つの呪い",
+      "anchor": "curses"
+    },
+    {
+      "type": "paragraph",
+      "text": "カルナの最期には、若いころに受けた二つの呪いが関わっています。一つは、バラモンと偽ってパラシュラーマに弟子入りし、それが露見したことで受けた「同等の戦士と戦うときブラフマーストラを思い出せない」という呪い。もう一つは、誤ってバラモンの牛を殺したことで受けた「宿敵と戦うとき大地が戦車の車輪を呑む」という呪いです。",
+      "claimIds": ["ka-curse-rama", "ka-curse-cow"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アルジュナとの対決と最期",
+      "anchor": "death"
+    },
+    {
+      "type": "paragraph",
+      "text": "クルクシェートラの大戦で、カルナはついにアルジュナと対決します。しかしその死の時が来ると、呪いのとおりブラフマーストラの使い方が記憶から失われ、大地が戦車の左の車輪を呑み込みました。",
+      "claimIds": ["ka-curse"]
+    },
+    {
+      "type": "paragraph",
+      "text": "車輪を引き上げようとするカルナは、「戦車を降りた者を討つのは卑怯だ」とアルジュナに訴えます。しかし御者クリシュナはカルナの過去の不正を挙げて退け、アルジュナはアンジャリカという矢でカルナの首を射落としました。",
+      "claimIds": ["ka-end"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "カルナの人物像と評価",
+      "anchor": "character-image"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典のカルナは、乞われれば鎧さえ与える気前のよさ、出自を明かされても恩人を裏切らない忠義、そしてアルジュナと並ぶ武勇をそなえた英雄として描かれます。一方で、クリシュナが最期の場面で「過去の不正」を数えあげるように、カウラヴァの側で非道に加わった人物としても語られ、単純な善人ではありません。",
+      "claimIds": ["ka-warn", "ka-kunti", "ka-end"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "施しと誓いが招いた悲劇",
+      "text": "カルナは出自を知らずに育ち、知ったときには恩義と誓いに縛られて引き返せませんでした。施しの誓いで鎧を、偽りの代償でブラフマーストラを、誤って殺した牛の呪いで戦車の自由を失い、最後の戦いでそれらが一度に効いてきます。読者がカルナに惹かれるのは、この避けようのなさゆえでしょう。",
+      "claimIds": ["ka-tragedy"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "カルナをモチーフにした創作作品",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "カルナを題材にした作品として知られるのが『Fate/Apocrypha』です。[赤のランサー](/characters/fate-apocrypha-red-lancer/)は肉体と一体化したかのような黄金の鎧をまとう青年で、真名は『マハーバーラタ』の大英雄カルナ。慎ましくも誇り高く、敵であってもその技量を称えます。",
       "claimIds": ["ka-work"]
     },
     {
@@ -51,77 +258,14 @@
     },
     {
       "type": "heading",
-      "level": 2,
-      "text": "鎧と耳飾りをもって生まれた子",
-      "anchor": "birth"
-    },
-    {
-      "type": "paragraph",
-      "text": "カルナの母クンティーは、嫁ぐ前の娘時代に、聖仙から授かった呪文を試そうと太陽神スーリヤを呼び出し、身ごもりました。生まれた子は、耳飾りと鎧を身につけ、太陽のように輝いていました。親族の目を恐れたクンティーは子を川に流し、子は御者アディラタとその妻ラーダーに拾われて育てられます。",
-      "claimIds": ["ka-birth"]
-    },
-    {
-      "type": "paragraph",
-      "text": "のちにクンティーはパーンドゥ王に嫁ぎ、インドラを呼び出してアルジュナを授かります。カルナとアルジュナは、互いにそれと知らない異父兄弟でした。",
-      "claimIds": ["ka-arjuna"]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "インドラへの施し",
-      "anchor": "armor"
-    },
-    {
-      "type": "paragraph",
-      "text": "カルナは、バラモンに乞われればどんなものでも与える、施しの英雄として知られていました。息子アルジュナを勝たせたいインドラは、それにつけ込んでカルナの鎧と耳飾りを手に入れようとします。父スーリヤは夢でこれを警告しましたが、カルナは施しの誓いを曲げませんでした。",
-      "claimIds": ["ka-warn"]
-    },
-    {
-      "type": "paragraph",
-      "text": "カルナはインドラに、鎧と耳飾りと引き換えに、必ず敵を倒す槍を求めます。インドラは「私の手にあればこの槍は敵を百人単位で倒して戻ってくるが、お前の手では一人の強大な敵を倒したのち私のもとへ戻る」と条件をつけて槍を与えました。",
-      "claimIds": ["ka-shakti"]
-    },
-    {
-      "type": "quote",
-      "text": "カルナは燃え立つ槍を受け取ると、生来の鎧を剝がしはじめた。己の体を切り裂きながら、カルナは顔をゆがめることもなかった。……そして血のしたたる鎧をヴァーサヴァに与え、耳からは耳飾りを切り取って渡した。",
-      "sourceId": "mahabharata",
-      "location": "森の巻 308節",
-      "claimIds": ["ka-peel"],
-      "translationNote": "Ganguli の英訳をもとにした編集部訳"
-    },
-    {
-      "type": "note",
-      "classification": "fact",
-      "title": "「カルナ」の名",
-      "text": "Ganguli の英訳は、この行いによって彼が「カルナ」と呼ばれるようになったと記しています。始まりの巻でも、もとの名はヴァスシェーナで、のちにその行いからカルナと呼ばれたと語られます。",
-      "claimIds": ["ka-name"]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "最後の戦い",
-      "anchor": "death"
-    },
-    {
-      "type": "paragraph",
-      "text": "クルクシェートラの大戦で、カルナはついにアルジュナと対決します。しかしその死の時が来ると、バラモンの呪いのために、師パラシュラーマから授かったブラフマーストラの使い方がカルナの記憶から失われ、大地が戦車の左の車輪を呑み込みました。",
-      "claimIds": ["ka-curse"]
-    },
-    {
-      "type": "paragraph",
-      "text": "車輪を引き上げようとするカルナは、「戦車を降りた者を討つのは卑怯だ」とアルジュナに訴えます。しかし御者クリシュナはカルナの過去の不正を挙げて退け、アルジュナはアンジャリカという矢でカルナの首を射落としました。",
-      "claimIds": ["ka-end"]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "作品との共通点",
+      "level": 3,
+      "text": "原典との共通点と相違点",
       "anchor": "comparison"
     },
     {
       "type": "paragraph",
       "text": "作品の三つの宝具は、いずれも原典のカルナの物語に対応しています。黄金の鎧と耳飾りは生まれながらの鎧と耳飾り、ヴァサヴィ・シャクティはインドラ（ヴァーサヴァ）から得た槍、ブラフマーストラはパラシュラーマから授かり、呪いによって失われた武器です。",
-      "claimIds": ["ka-work-np", "ka-peel", "ka-curse", "ka-cmp"]
+      "claimIds": ["ka-work-np", "ka-peel", "ka-curse-rama", "ka-cmp"]
     },
     {
       "type": "note",
@@ -129,6 +273,11 @@
       "title": "鎧と槍を両方もつサーヴァント",
       "text": "原典では、槍は鎧と耳飾りと引き換えに得たものなので、カルナが両方を同時に持つことはありません。作品で鎧とヴァサヴィ・シャクティがともに宝具として扱われているのは、英霊としての生涯全体を表す作品ならではの設定といえます。",
       "claimIds": ["ka-shakti", "ka-cmp-both"]
+    },
+    {
+      "type": "paragraph",
+      "text": "宿敵アルジュナもまた、多くの作品でカルナと対になる英雄として描かれます。アルジュナ側の元ネタは[アルジュナ（Fate/Grand Order）の元ネタ解説](/characters/fgo-arjuna/)で紹介しています。",
+      "claimIds": ["ka-arjuna"]
     },
     {
       "type": "heading",
@@ -140,31 +289,16 @@
       "type": "list",
       "ordered": false,
       "items": [
-        "カルナは太陽神スーリヤの子で、生まれながらに鎧と耳飾りをもっていた",
+        "カルナは太陽神スーリヤとクンティーの子で、パーンダヴァ五兄弟の異父兄",
+        "黄金の鎧と耳飾りは生まれながらに体についており、身につけているかぎり不死身とされた",
         "インドラに乞われ、自らの体から鎧を剝がして与え、代わりに一度だけ使える槍を得た",
-        "最後の戦いでは呪いでブラフマーストラを忘れ、車輪を大地に呑まれてアルジュナに討たれた",
-        "作品の三つの宝具は、いずれも原典の物語に対応している"
+        "槍はガトートカチャに使ってしまい、最後は二つの呪いのためにアルジュナに討たれた",
+        "『Fate/Apocrypha』の三つの宝具は、いずれも原典の物語に対応している"
       ],
       "claimIds": []
     }
   ],
   "claims": [
-    {
-      "id": "ka-work",
-      "text": "赤のランサーは肉体と一体化したかのような黄金の鎧を纏う青年で、真名はマハーバーラタの大英雄カルナ。慎ましくも誇り高い性格で、敵であろうとその手練は賞賛する。",
-      "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
-    },
-    {
-      "id": "ka-work-np",
-      "text": "赤のランサーは宝具「日輪よ、具足となれ（カヴァーチャ＆クンダーラ）」「梵天よ、我を呪え（ブラフマーストラ・クンダーラ）」「日輪よ、死に随え（ヴァサヴィ・シャクティ）」を有する。",
-      "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
-    },
     {
       "id": "ka-birth",
       "text": "娘時代のクンティーはスーリヤを呼び出して身ごもり、耳飾りと鎧を身につけた子を密かに産んだ。親族を恐れて子を水に流し、ラーダーの夫が拾って妻と育てた。",
@@ -174,12 +308,37 @@
       "sourceLocation": "『マハーバーラタ』始まりの巻 67節（Ganguli 英訳）"
     },
     {
+      "id": "ka-golden",
+      "text": "箱に入って川を流れてきた子は、朝日のように輝き、黄金の鎧（golden mail）を身につけ、耳飾りで顔を飾っていた。御者アディラタとその妻ラーダーが養子とし、輝く鎧と黄金の耳飾りを見たバラモンたちは、子をヴァスシェーナと名づけた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』森の巻 307節（Ganguli 英訳）"
+    },
+    {
       "id": "ka-arjuna",
       "text": "パーンドゥの妃となったクンティーは、インドラを呼び出してアルジュナを授かった。",
       "classification": "fact",
       "sourceIds": ["mahabharata"],
       "verificationStatus": "verified",
       "sourceLocation": "『マハーバーラタ』始まりの巻 123節（Ganguli 英訳）"
+    },
+    {
+      "id": "ka-anga",
+      "text": "武芸披露の場でアルジュナに挑んだカルナは、クリパに家柄を問われて言葉に詰まった。ドゥルヨーダナは「アルジュナが王でない者と戦わぬなら、カルナをアンガの王にする」と言って、その場でカルナを王位につけた。御者アディラタが現れると、ビーマはカルナを御者の子とあざけった。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』始まりの巻 138–139節（Ganguli 英訳）",
+      "note": "節番号は Internet Archive 所収の Ganguli 英訳テキストによる。底本・Web 版によって前後する。"
+    },
+    {
+      "id": "ka-invincible",
+      "text": "スーリヤはカルナに、耳飾りを身につけているかぎり、お前はいかなる者にも殺されないと告げ、インドラに耳飾りを与えるなら、代わりに敵を必ず倒す槍を求めよと助言した。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』森の巻 300節（Ganguli 英訳）"
     },
     {
       "id": "ka-warn",
@@ -192,6 +351,14 @@
     {
       "id": "ka-shakti",
       "text": "カルナは鎧と耳飾りと引き換えに必ず敵を倒す槍を求めた。インドラは、自分の手では敵を百人単位で倒して戻るが、カルナの手では一人の強大な敵を倒したのち自分のもとに戻ると告げて槍を与えた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』森の巻 308節（Ganguli 英訳）"
+    },
+    {
+      "id": "ka-peril",
+      "text": "インドラは、ほかの武器があるうちや命が危うくないときに怒りにまかせてこの槍を投げれば、槍はカルナ自身に降りかかると告げ、カルナは命が危ういときにだけ使うと誓った。",
       "classification": "fact",
       "sourceIds": ["mahabharata"],
       "verificationStatus": "verified",
@@ -215,6 +382,46 @@
       "note": "カルナ（karṇa）は「耳」を意味する語で、耳飾りを切り取った逸話と結びつけられる。"
     },
     {
+      "id": "ka-ghatotkacha",
+      "text": "カルナは、アルジュナのためにとっておいたインドラの槍を、夜戦で大暴れするビーマの子ガトートカチャに投じて倒した。クリシュナは、鎧と耳飾りがあればアルジュナも自分もカルナを倒せなかったが、それをインドラが奪い、いま槍も失われたと語った。クリシュナはまた、鎧と耳飾りを切り取って与えたためにカルナはヴァイカルタナと呼ばれると述べている。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』ドローナの巻 179–180節（Ganguli 英訳）"
+    },
+    {
+      "id": "ka-krishna-offer",
+      "text": "クリシュナはカルナに、あなたはクンティーの子でありパーンダヴァの長兄だと明かし、パーンダヴァの側につけば王位につけると申し出た。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』努力の巻 140節（Ganguli 英訳）"
+    },
+    {
+      "id": "ka-kunti",
+      "text": "クンティーはカルナに母であることを明かし、パーンダヴァの側につくよう願った。カルナは、ドゥルヨーダナの恩に背くことはできないとして断ったが、アルジュナ以外の兄弟は討たないと約束し、「あなたの息子の数は五人を下ることはない。私かアルジュナか、どちらかが残る」と告げた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』努力の巻 144–146節（Ganguli 英訳）"
+    },
+    {
+      "id": "ka-curse-cow",
+      "text": "カルナは誤ってバラモンの供物の牛を殺してしまい、バラモンに「宿敵と戦うとき大地がお前の戦車の車輪を呑み、気を取られたお前の首を敵が落とすだろう」と呪われた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』平和の巻 2節（Ganguli 英訳）"
+    },
+    {
+      "id": "ka-curse-rama",
+      "text": "カルナはバラモンと偽ってパラシュラーマ（バールガヴァ）に弟子入りし、武器を学んだ。素性が露見すると、パラシュラーマは「偽って得たブラフマーストラは、自分と同等の戦士と戦うとき記憶にとどまらない」と呪った。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』平和の巻 3節（Ganguli 英訳）"
+    },
+    {
       "id": "ka-curse",
       "text": "カルナの死の時が来ると、バラモンの呪いにより、バールガヴァ（パラシュラーマ）から授かったブラフマーストラが記憶から失われ、大地が戦車の左の車輪を呑み込んだ。",
       "classification": "fact",
@@ -229,6 +436,36 @@
       "sourceIds": ["mahabharata"],
       "verificationStatus": "verified",
       "sourceLocation": "『マハーバーラタ』カルナの巻 90–91節（Ganguli 英訳）"
+    },
+    {
+      "id": "ka-why",
+      "text": "生来の鎧と耳飾りは、太陽神の子という出自のしるしであると同時に、カルナを不死身にする守りとして物語の中で働いている。インドラがそれを狙ったのは、息子アルジュナを勝たせるためだった。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ka-tragedy",
+      "text": "カルナの悲劇は、出自を知らずに育ち、知ったときには恩義と誓いに縛られて引き返せなかったことにある。施しの誓いで鎧を、偽りの代償でブラフマーストラを、誤って殺した牛の呪いで戦車を失い、最後の戦いでそれらが一度に効いてくる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ka-work",
+      "text": "赤のランサーは肉体と一体化したかのような黄金の鎧を纏う青年で、真名はマハーバーラタの大英雄カルナ。慎ましくも誇り高い性格で、敵であろうとその手練は賞賛する。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+    },
+    {
+      "id": "ka-work-np",
+      "text": "赤のランサーは宝具「日輪よ、具足となれ（カヴァーチャ＆クンダーラ）」「梵天よ、我を呪え（ブラフマーストラ・クンダーラ）」「日輪よ、死に随え（ヴァサヴィ・シャクティ）」を有する。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
     },
     {
       "id": "ka-cmp",

@@ -179,6 +179,53 @@ export const validateContent = (
     return claimIds
   }
 
+  /**
+   * 人物・作品・キャラクターの解説本文（body）の検証。
+   * 参照する claim の存在、引用元・画像の存在を確認し、未参照の claim を警告する。
+   * usedClaims に本文以外で参照済みの claim を渡すと、それも参照済みとして扱う。
+   */
+  const checkBody = (
+    f: string | undefined,
+    owner: { body: Block[]; claims: Claim[]; sourceIds: string[] },
+    claimIds: Set<string>,
+    usedClaims: Set<string> = new Set()
+  ) => {
+    owner.body.forEach((block, i) => {
+      const at = `body[${i}]`
+      for (const claimId of blockClaimIds(block)) {
+        if (!claimIds.has(claimId))
+          error(f, `${at}: 存在しない claim「${claimId}」を参照しています`)
+        usedClaims.add(claimId)
+      }
+      if (block.type === "quote" && !owner.sourceIds.includes(block.sourceId))
+        error(
+          f,
+          `${at}: 引用元「${block.sourceId}」が sourceIds に含まれていません`
+        )
+      if (block.type === "image" && !images.has(block.imageId))
+        error(f, `${at}: 存在しない画像「${block.imageId}」`)
+      if (
+        block.type === "paragraph" &&
+        owner.claims.length > 0 &&
+        block.claimIds.length === 0
+      )
+        warn(f, `${at}: 根拠となる claimIds がありません`)
+      if (
+        block.type === "note" &&
+        SOURCE_REQUIRED.includes(block.classification) &&
+        block.claimIds.length === 0
+      )
+        error(
+          f,
+          `${at}: ${block.classification} の囲み記事には根拠となる claimIds が必要です`
+        )
+    })
+    for (const claimId of claimIds) {
+      if (!usedClaims.has(claimId))
+        warn(f, `claim「${claimId}」が本文から参照されていません`)
+    }
+  }
+
   // --- 記事 -----------------------------------------------------------------
   for (const article of data.articles) {
     const f = article.__file
@@ -288,33 +335,7 @@ export const validateContent = (
       warn(f, "relatedFigureIds に自分自身が含まれています")
 
     // 本文と主張
-    const figureClaimIds = checkClaims(f, figure, true)
-    const usedFigureClaims = new Set<string>()
-    figure.body.forEach((block, i) => {
-      const at = `body[${i}]`
-      for (const claimId of blockClaimIds(block)) {
-        if (!figureClaimIds.has(claimId))
-          error(f, `${at}: 存在しない claim「${claimId}」を参照しています`)
-        usedFigureClaims.add(claimId)
-      }
-      if (block.type === "quote" && !figure.sourceIds.includes(block.sourceId))
-        error(
-          f,
-          `${at}: 引用元「${block.sourceId}」が sourceIds に含まれていません`
-        )
-      if (block.type === "image" && !images.has(block.imageId))
-        error(f, `${at}: 存在しない画像「${block.imageId}」`)
-      if (
-        block.type === "paragraph" &&
-        figure.claims.length > 0 &&
-        block.claimIds.length === 0
-      )
-        warn(f, `${at}: 根拠となる claimIds がありません`)
-    })
-    for (const claimId of figureClaimIds) {
-      if (!usedFigureClaims.has(claimId))
-        warn(f, `claim「${claimId}」が本文から参照されていません`)
-    }
+    checkBody(f, figure, checkClaims(f, figure, true))
   }
 
   for (const myth of data.mythologies) {
@@ -345,6 +366,7 @@ export const validateContent = (
     refs(f, "articleIds", work.articleIds, articles, "article")
     refs(f, "sourceIds", work.sourceIds, sources, "source")
     refs(f, "imageIds", work.imageIds, images, "image")
+    checkBody(f, work, checkClaims(f, work, true))
   }
 
   // --- キャラクター -----------------------------------------------------------
@@ -396,8 +418,7 @@ export const validateContent = (
     character.comparison.forEach((c, i) =>
       checkEvidence(`comparison[${i}]`, c, true)
     )
-    for (const claimId of claimIds)
-      if (!used.has(claimId)) warn(f, `claim「${claimId}」が参照されていません`)
+    checkBody(f, character, claimIds, used)
   }
 
   for (const topic of data.topics) {

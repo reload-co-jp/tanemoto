@@ -12,7 +12,13 @@
   "synopsis": "銃が好きな17歳の少年・一ノ瀬四季は、高校を退学になるほどの問題児。ある日、謎の男に襲われたことをきっかけに、四季は自分が父から鬼の血を受け継いでいることを知らされます。そして父・一ノ瀬剛志は、桃太郎機関の圧倒的な攻撃から四季を守り抜き、命を落としてしまいました。\n\n失意の四季の前に現れたのは、羅刹学園の教官・無陀野無人。四季は父の敵を討つため羅刹学園に入学し、同じ組になった皇后崎迅、屏風ヶ浦帆稀らとともに、退学をかけた「鬼ごっこ」の試験に挑むことになります。",
   "mythologyIds": ["japanese-legends"],
   "articleIds": [],
-  "sourceIds": ["work-tougen-anki"],
+  "sourceIds": [
+    "work-tougen-anki",
+    "iwaya-nihon-mukashibanashi",
+    "akutagawa-momotaro",
+    "wikipedia-ja-momotaro",
+    "wikipedia-ja-oni"
+  ],
   "highlights": [
     {
       "title": "昔話「桃太郎」",
@@ -27,5 +33,226 @@
       "text": "鬼の子どもたちが通う「羅刹学園」の羅刹は、インドの神話に登場する魔物ラークシャサに由来します。仏教に取り入れられてからは、人を食らう恐ろしい鬼であると同時に、仏法を守る護法神としても信仰されました。恐ろしさと守護という二面性は、本作の鬼の姿にも通じます。"
     }
   ],
-  "imageIds": []
+  "imageIds": [],
+  "seoTitle": "桃源暗鬼の元ネタとは？桃太郎伝説と鬼の伝承から作品設定を解説",
+  "seoDescription": "『桃源暗鬼』の元ネタは昔話「桃太郎」と日本の鬼の伝承。桃太郎機関・羅刹学園・血蝕解放などの設定を、桃太郎の成立史や「おに」の語源、芥川龍之介「桃太郎」と比べながら、原典と作品独自の設定を区別して解説します。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『桃源暗鬼』は、昔話の桃太郎を題材に、現代を舞台として鬼の子孫と桃太郎の子孫の戦いを**鬼の側**から描く漫画です。桃太郎の子孫は「桃太郎機関」、鬼の子孫は「鬼機関」を組織して対立し、鬼の子どもたちは鬼機関の「羅刹学園」で戦い方を学びます。ここでは、こうした設定の元ネタである桃太郎伝説と鬼の伝承を、**原典・研究で確認できること**と**作品独自の設定**とに分けて解説します。",
+      "claimIds": ["ta-w-setting"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "桃太郎伝説と作品の関係"
+    },
+    {
+      "type": "paragraph",
+      "text": "現在よく知られる桃太郎は、明治の児童文学者・巖谷小波の『日本昔噺』の形です。桃から生まれた桃太郎は、黍団子を持って鬼ヶ島へ向かい、団子を分け与えた犬・猿・雉を家来にして、鬼を降参させ宝物を持ち帰ります。[桃太郎](/figures/momotaro/)の人物ページでも原典を紹介しています。",
+      "claimIds": ["ta-w-momo"]
+    },
+    {
+      "type": "paragraph",
+      "text": "もっとも、この形は昔から一つだったわけではありません。物語の原型は室町時代末期から江戸時代初期ごろに生まれたとされ、江戸時代の草双紙では、桃を食べて若返ったおじいさんとおばあさんが子をもうける「回春型」が多く、桃から生まれる「果生型」は19世紀初頭から見られるようになります。1887年には教科書『尋常小学読本』に採用され、犬・猿・雉が「家来」とされるのも明治時代からとされます。",
+      "claimIds": ["ta-w-origin", "ta-w-meiji"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "「鬼退治のその後」を描く物語",
+      "text": "昔話の鬼退治は一度きりの出来事ですが、作品はそれを、桃太郎の子孫と鬼の子孫による現代まで続く抗争として描き直しています。勝者の英雄譚として定着した桃太郎を、その「続き」から問い直す構図です。",
+      "claimIds": ["ta-w-cmp-sequel", "ta-w-setting"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鬼の設定と日本の伝承"
+    },
+    {
+      "type": "paragraph",
+      "text": "「おに」という言葉は、「おぬ（隠）」が転じたもので、もとは姿の見えないもの、この世ならざるものを指したという説が古くからあります。角を生やし虎の皮の褌をつけた、私たちがよく知る鬼の姿は、その後に形づくられたイメージです。",
+      "claimIds": ["ta-w-oni-name", "ta-w-oni-look"]
+    },
+    {
+      "type": "paragraph",
+      "text": "作品の鬼の子孫たちは、角や虎皮の姿ではなく、ふだんは人間社会に紛れて暮らしています。主人公の一ノ瀬四季も、襲われるまで自分が鬼の血を引くことを知りませんでした。",
+      "claimIds": ["ta-w-setting", "ta-w-blood"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "「隠れた者」としての鬼",
+      "text": "人間社会に紛れ、自分の正体さえ知らずに暮らす鬼の子孫の姿は、「おに」がもともと隠れて見えないものを指したという語源説と響き合います。",
+      "claimIds": ["ta-w-cmp-hidden", "ta-w-oni-name"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "登場人物・設定と伝承上のモチーフ"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**[一ノ瀬四季](/characters/tougen-anki-shiki/)**：炎属性を司る鬼神の子「炎鬼」。昔話で桃太郎に退治される側の鬼を、主人公の位置に置いている",
+        "**[桃太郎機関](/characters/tougen-anki-momotaro-kikan/)**：桃太郎の子孫の組織。隊員の多くが桃屋・桃宮・桃寺など「桃」の字の姓をもつ",
+        "**血蝕解放**：鬼の子孫が血液を武器や力に変える能力。四季は血液で銃器を作り出すが、撃ちすぎると貧血で命を落としかねない",
+        "**羅刹学園**：鬼の子どもたちが通う鬼機関の学校で、桃太郎機関と戦うための訓練を受ける"
+      ],
+      "claimIds": ["ta-w-setting", "ta-w-blood", "ta-w-names"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "名前に刻まれた「桃」",
+      "text": "桃太郎機関の隊員の姓に「桃」の字が入っているのは、桃太郎の血筋であることを示すためと読めます。一方で、昔話の家来である犬・猿・雉は、作品の主要な設定としては前面に出ていません。",
+      "claimIds": ["ta-w-cmp-names", "ta-w-names"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典の伝承と作品独自の設定の違い"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**鬼の描かれ方**：昔話の鬼は名前も心情も語られない「退治される相手」。作品では鬼の子孫が主人公で、その視点から物語が進む",
+        "**戦いの規模**：昔話では桃太郎と家来による一度きりの鬼ヶ島行き。作品では両者の子孫が組織をつくって現代まで抗争を続ける",
+        "**能力**：血液を武器に変える「血蝕解放」や、鬼を育てる「羅刹学園」は、昔話や鬼の伝承には見られない作品独自の設定"
+      ],
+      "claimIds": ["ta-w-momo", "ta-w-setting", "ta-w-blood", "ta-w-cmp-sequel"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鬼の側から見た桃太郎——芥川龍之介の先例"
+    },
+    {
+      "type": "paragraph",
+      "text": "鬼の側から桃太郎を見直す試みは、近代文学にもあります。芥川龍之介の短編「桃太郎」（1924年）では、鬼が島は椰子がそびえ極楽鳥がさえずる「天然の楽土」で、鬼たちは平和を愛して暮らしていました。そこへ、働くのがいやで征伐を思い立った桃太郎が攻め込み、降参した鬼の酋長に理由を問われても、まともに答えません。",
+      "claimIds": ["ta-w-akutagawa"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "影響関係ではなく「先例」として",
+      "text": "鬼の側から桃太郎の正義を問い直す発想は、芥川の作品のように100年前から見られます。ただし『桃源暗鬼』が芥川の「桃太郎」を参考にしたという作者の発言は確認できないため、ここでは直接の元ネタではなく、同じ問いを扱った先例として紹介しています。",
+      "claimIds": ["ta-w-cmp-view"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "関連する日本の伝承"
+    },
+    {
+      "type": "paragraph",
+      "text": "桃太郎をはじめとする日本の伝説は[日本の伝説の解説](/articles/japanese-legends-overview/)で、同じく桃太郎を元ネタにしたキャラクターは[モモワロウ（ポケモン）の元ネタ](/characters/pokemon-sv-momowarou/)で紹介しています。",
+      "claimIds": ["ta-w-momo"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ta-w-setting",
+      "text": "『桃源暗鬼』は桃太郎を題材とし、現代を舞台に、鬼の子孫と桃太郎の子孫の戦いを鬼の側の視点で描く。桃太郎の子孫は「桃太郎機関」、鬼の子孫は「鬼機関」を組織して対立し、鬼の子どもたちは鬼機関の「羅刹学園」で戦い方を学ぶ。",
+      "classification": "creative",
+      "sourceIds": ["work-tougen-anki"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「桃源暗鬼」の記述で確認。"
+    },
+    {
+      "id": "ta-w-blood",
+      "text": "鬼の子孫は、自らの血液を武器や力に変える「血蝕解放」という能力をもつ。主人公・一ノ瀬四季は、謎の男に襲われたことをきっかけに父から鬼の血を受け継いでいると知らされた。炎属性を司る鬼神の子「炎鬼」で、血液で銃器を発現させるが、撃ちすぎると貧血を起こし、最悪の場合は死に至る。",
+      "classification": "creative",
+      "sourceIds": ["work-tougen-anki"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「桃源暗鬼」の記述で確認。"
+    },
+    {
+      "id": "ta-w-names",
+      "text": "桃太郎機関の隊員には、桃屋五月雨、桃宮唾切、桃寺神門、桃華月詠など、姓に「桃」の字をもつ人物が多い。",
+      "classification": "creative",
+      "sourceIds": ["work-tougen-anki"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「桃源暗鬼」の記述で確認。"
+    },
+    {
+      "id": "ta-w-momo",
+      "text": "巖谷小波の『日本昔噺』では、桃から生まれた桃太郎がおじいさんとおばあさんに育てられ、黍団子を持って鬼ヶ島へ鬼退治に出かける。途中で団子を分け与えた犬・猿・雉を家来にし、鬼を降参させて宝物を持ち帰る。",
+      "classification": "fact",
+      "sourceIds": ["iwaya-nihon-mukashibanashi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巖谷小波『日本昔噺』第1編「桃太郎」"
+    },
+    {
+      "id": "ta-w-origin",
+      "text": "桃太郎の物語の原型（口承）は室町時代末期から江戸時代初期ごろに生まれたとされ、現存最古の刊本は享保8年（1723年）刊の赤小本『もゝ太郎』である。桃から生まれる「果生型」は19世紀初頭から見られるもので、それ以前の草双紙では、桃を食べて若返った老夫婦が子をもうける「回春型」が多かった。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-momotaro"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「成立」「標準型」節"
+    },
+    {
+      "id": "ta-w-meiji",
+      "text": "桃太郎は1887年（明治20年）に『尋常小学読本』に採用され、明治期には巖谷小波の再話が広く読まれた。犬・猿・雉が「家来」とされるようになったのは明治時代からである。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-momotaro"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「標準型」「教科書」節"
+    },
+    {
+      "id": "ta-w-oni-name",
+      "text": "「おに」の語は「おぬ（隠）」が転じたもので、もとは姿の見えないもの、この世ならざるものを意味する、という説が古くからある。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-oni"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「語源」節",
+      "note": "この説は平安時代の辞書『和名類聚抄』に見えるとされる。"
+    },
+    {
+      "id": "ta-w-oni-look",
+      "text": "一般的な鬼の姿は、頭に1本か2本の角が生え、虎の皮の褌や腰布をつけたものとして描かれる。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-oni"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「概要」節"
+    },
+    {
+      "id": "ta-w-akutagawa",
+      "text": "芥川龍之介の「桃太郎」（1924年）では、鬼が島は椰子がそびえ極楽鳥がさえずる「天然の楽土」で、そこに生まれた鬼は平和を愛していた。働くのがいやで鬼が島征伐を思い立った桃太郎は、この罪のない鬼たちを襲い、降参した鬼の酋長にも、征伐の理由をまともに答えない。",
+      "classification": "fact",
+      "sourceIds": ["akutagawa-momotaro"],
+      "verificationStatus": "verified",
+      "sourceLocation": "芥川龍之介「桃太郎」"
+    },
+    {
+      "id": "ta-w-cmp-sequel",
+      "text": "作品は、昔話で一度きりだった鬼退治を、桃太郎と鬼それぞれの子孫による現代まで続く抗争として描き直している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ta-w-cmp-hidden",
+      "text": "人間社会に紛れ、自分が鬼の血を引くことさえ知らずに暮らす鬼の子孫たちの姿は、「おに」がもともと「隠れて見えないもの」を指したという語源説と響き合う。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ta-w-cmp-names",
+      "text": "隊員の姓に「桃」の字を入れることで、桃太郎の血筋であることを示していると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ta-w-cmp-view",
+      "text": "鬼の側から桃太郎を見直す発想そのものは、芥川の「桃太郎」のように近代文学にも先例がある。ただし『桃源暗鬼』がこの作品を参考にしたという作者の発言は確認できない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

@@ -6,8 +6,8 @@
   "alternativeNames": [],
   "workId": "persona-4",
   "description": {
-    "text": "主人公のクラスメートで、デパート「ジュネス」八十稲羽店の店長の息子。陽気で面倒見のよいムードメーカー。",
-    "claimIds": ["p4-yosuke-work"]
+    "text": "『ペルソナ4』の主人公（アニメ版では鳴上悠）のクラスメートで、デパート「ジュネス」八十稲羽店の店長の息子。陽気で面倒見のよいムードメーカーで、主人公とともに最初にテレビの中の世界へ入る相棒的な存在。花村陽介自身は主人公ではない。",
+    "claimIds": ["p4-yosuke-work", "p4-yosuke-hero"]
   },
   "motifs": [
     {
@@ -16,32 +16,45 @@
       "label": "スサノオ",
       "inWork": {
         "text": "陽介のペルソナはジライヤから、スサノオ、さらにタケハヤスサノオへと進化する。",
-        "claimIds": ["p4-yosuke-work-persona"]
+        "claimIds": ["p4-yosuke-work-jiraiya"]
       },
       "inMyth": {
         "text": "『古事記』では建速須佐之男命（たけはやすさのおのみこと）と呼ばれる。イザナギに海原を治めるよう命じられたが従わず泣きわめき、のちに高天原で乱暴を働いて追放された。",
         "claimIds": ["p4-yosuke-myth"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "jiraiya",
+      "label": "児雷也（ジライヤ）",
+      "inWork": {
+        "text": "陽介が最初に目覚めるペルソナがジライヤ。のちにスサノオ、タケハヤスサノオへと変化する。",
+        "claimIds": ["p4-yosuke-work-jiraiya"]
+      },
+      "inMyth": {
+        "text": "『児雷也豪傑譚』の児雷也（尾形周馬弘行）は、蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かった義賊。",
+        "claimIds": ["p4-yosuke-jiraiya-myth"]
       }
     }
   ],
   "comparison": [
     {
       "text": "最終形の名「タケハヤスサノオ」は、『古事記』での正式な神名「建速須佐之男命」に由来する。",
-      "claimIds": ["p4-yosuke-work-persona", "p4-yosuke-myth", "p4-yosuke-cmp"]
+      "claimIds": ["p4-yosuke-work-jiraiya", "p4-yosuke-myth", "p4-yosuke-cmp"]
+    },
+    {
+      "text": "最初のペルソナ「ジライヤ」は神話の神ではなく、江戸時代の合巻・歌舞伎で人気を得た妖術使いの義賊・児雷也に由来する。進化後のスサノオ、タケハヤスサノオで日本神話の神へと移っていく。",
+      "claimIds": [
+        "p4-yosuke-work-jiraiya",
+        "p4-yosuke-jiraiya-myth",
+        "p4-yosuke-cmp-jiraiya"
+      ]
     }
   ],
   "claims": [
     {
       "id": "p4-yosuke-work",
       "text": "花村陽介は主人公のクラスメートで、デパート「ジュネス」八十稲羽店店長の息子。陽気で社交性のあるムードメーカー。",
-      "classification": "creative",
-      "sourceIds": ["work-persona-4"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
-    },
-    {
-      "id": "p4-yosuke-work-persona",
-      "text": "花村陽介のペルソナは、ジライヤ → スサノオ → タケハヤスサノオと変化する。",
       "classification": "creative",
       "sourceIds": ["work-persona-4"],
       "verificationStatus": "verified",
@@ -61,8 +74,98 @@
       "classification": "editorial",
       "sourceIds": [],
       "verificationStatus": "verified"
+    },
+    {
+      "id": "p4-yosuke-work-jiraiya",
+      "text": "花村陽介が最初に目覚めるペルソナはジライヤで、のちにスサノオ、タケハヤスサノオへと変化する。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-4"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
+    },
+    {
+      "id": "p4-yosuke-jiraiya-myth",
+      "text": "江戸時代後期の合巻『児雷也豪傑譚』で、肥後の尾形家の遺児・尾形周馬弘行は、妙香山で蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かり、児雷也と名乗る。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全編の梗概"
+    },
+    {
+      "id": "p4-yosuke-hero",
+      "text": "『ペルソナ4』の主人公は、八十神高校に転入してきた高校2年生。名前はプレイヤーが自由に付けられ、アニメ版では鳴上悠という名が設定されている。複数のペルソナを付け替えられる「ワイルド」の能力をもち、最初のペルソナはイザナギ。陽介はそのクラスメートで、主人公・里中千枝とともに初めてテレビの中へ入り、「自称特別捜査隊」の一員となる。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-4"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
+    },
+    {
+      "id": "p4-yosuke-izanagi-myth",
+      "text": "『古事記』のイザナギはイザナミとともに国を生み、亡くなったイザナミを追って黄泉国へ行ったが、変わり果てた妻の姿を見て逃げ帰り、黄泉比良坂を千引の石でふさいで別れた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（黄泉国）"
+    },
+    {
+      "id": "p4-yosuke-cmp-jiraiya",
+      "text": "児雷也は江戸時代の読本・合巻と歌舞伎で人気を得た架空の義賊・妖術使いで、神話の神ではない。スサノオ、タケハヤスサノオという日本神話の神へと進化していくことで、陽介のペルソナは江戸の大衆文芸の英雄から神話の神へと格を上げていく。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-persona-4", "kojiki"],
-  "articleIds": []
+  "sourceIds": ["work-persona-4", "kojiki", "jiraiya-goketsu-monogatari"],
+  "articleIds": [],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『ペルソナ4』の主人公と花村陽介の関係"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ペルソナ4』の**主人公**は、八十神高校に転入してきた高校2年生です。名前はプレイヤーが自由に付けられ、アニメ版では**鳴上悠**という名が設定されています。複数のペルソナを付け替えられる「ワイルド」の能力をもち、最初のペルソナは日本神話の神**イザナギ**です。",
+      "claimIds": ["p4-yosuke-hero"]
+    },
+    {
+      "type": "paragraph",
+      "text": "花村陽介は主人公ではなく、そのクラスメートです。主人公・里中千枝とともに初めてテレビの中の世界へ入り、事件の真相を追う「自称特別捜査隊」の一員になります。主人公の元ネタは[主人公（鳴上悠）の元ネタ](/characters/persona-4-protagonist/)、作品全体は[『ペルソナ4』の作品ページ](/works/persona-4/)で解説しています。",
+      "claimIds": ["p4-yosuke-hero", "p4-yosuke-work"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "主人公のペルソナ「イザナギ」と日本神話"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』のイザナギは、妻イザナミとともに国を生んだ男神です。亡くなったイザナミを追って黄泉国へ行きますが、変わり果てた妻の姿を見て逃げ帰り、黄泉比良坂を大岩でふさいで別れました。『ペルソナ4』では、この神話が物語の核心に置かれています。詳しくは[『ペルソナ4』の元ネタ解説記事](/articles/persona-4-japanese-mythology/)を参照してください。",
+      "claimIds": ["p4-yosuke-izanagi-myth"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "陽介のペルソナ「ジライヤ」と児雷也"
+    },
+    {
+      "type": "paragraph",
+      "text": "陽介が最初に目覚めるペルソナ「ジライヤ」の元ネタは、神話ではなく江戸時代の物語です。合巻『児雷也豪傑譚』の主人公・[児雷也](/figures/jiraiya/)は、肥後の尾形家の遺児・尾形周馬弘行が、妙香山で蝦蟇の精霊から蝦蟇をあやつる妖術を授かって名乗った義賊でした。",
+      "claimIds": ["p4-yosuke-work-jiraiya", "p4-yosuke-jiraiya-myth"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ジライヤはのちに、イザナギの子である荒ぶる神[スサノオ](/figures/susanoo/)、さらに『古事記』の神名にちなむタケハヤスサノオへと変化します。",
+      "claimIds": ["p4-yosuke-work-jiraiya", "p4-yosuke-myth", "p4-yosuke-cmp"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "大衆文芸の英雄から神話の神へ",
+      "text": "児雷也は江戸の読本・合巻や歌舞伎で人気を得た架空の妖術使いで、神話の神ではありません。進化によって日本神話の神スサノオへと移っていくことで、陽介のペルソナは物語の中で格を上げていきます。",
+      "claimIds": ["p4-yosuke-cmp-jiraiya"]
+    }
+  ],
+  "seoTitle": "花村陽介の元ネタは？ペルソナ4主人公の相棒、ジライヤとスサノオの由来",
+  "seoDescription": "『ペルソナ4』花村陽介のペルソナの元ネタは、江戸の合巻『児雷也豪傑譚』の児雷也と、日本神話のスサノオ。主人公（鳴上悠）との関係や、主人公のペルソナ「イザナギ」と日本神話の関係もあわせて解説します。"
 }

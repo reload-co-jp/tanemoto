@@ -160,6 +160,8 @@ describe("validateContent: characters", () => {
     mythologyIds: [],
     articleIds: [],
     sourceIds: [],
+    body: [],
+    claims: [],
   }
   const character = (overrides: Record<string, unknown> = {}) =>
     characterSchema.parse({
@@ -236,6 +238,47 @@ describe("validateContent: characters", () => {
     const result = errors(data({ works: [work], characters: [c] }))
     expect(result.some((m) => m.includes("missing"))).toBe(true)
     expect(result.some((m) => m.includes("nobody"))).toBe(true)
+  })
+
+  it("checks claims referenced from a character body", () => {
+    const c = character({
+      body: [{ type: "paragraph", text: "本文", claimIds: ["nothing"] }],
+    })
+    expect(
+      errors(data({ works: [work], characters: [c] })).some((m) =>
+        m.includes("nothing")
+      )
+    ).toBe(true)
+  })
+
+  it("checks work body claims and their sources", () => {
+    const w = {
+      ...work,
+      body: [{ type: "paragraph" as const, text: "本文", claimIds: ["w-1"] }],
+      claims: [
+        {
+          id: "w-1",
+          text: "主張",
+          classification: "fact" as const,
+          sourceIds: [],
+          verificationStatus: "verified" as const,
+        },
+      ],
+    }
+    expect(
+      errors(data({ works: [w], characters: [character()] })).some((m) =>
+        m.includes("出典がありません")
+      )
+    ).toBe(true)
+    const missing = {
+      ...work,
+      body: [{ type: "paragraph" as const, text: "本文", claimIds: ["x"] }],
+    }
+    expect(
+      errors(data({ works: [missing], characters: [character()] })).some((m) =>
+        m.includes("存在しない claim")
+      )
+    ).toBe(true)
   })
 })
 

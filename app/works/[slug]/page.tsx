@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation"
 import { ArticleList } from "@/components/article/ArticleCard"
 import { OriginSummary } from "@/components/character/OriginSummary"
+import { ArticleBody } from "@/components/article/ArticleBody"
+import { ClaimList, SourceList } from "@/components/article/SourceList"
 import { AdSlot } from "@/components/common/AdSlot"
 import { Breadcrumbs } from "@/components/common/Breadcrumbs"
 import { ImageFigure } from "@/components/common/ImageFigure"
@@ -17,6 +19,7 @@ import {
   getWorkImage,
   getMotifFigures,
   getMythologiesByIds,
+  getSourcesByIds,
   getWork,
   getWorks,
 } from "@/lib/content/repository"
@@ -43,16 +46,20 @@ export const generateMetadata = async ({ params }: Props) => {
   if (!work) return {}
   const characters = getCharactersForWork(work)
   return buildMetadata({
-    title: `『${work.title}』${kindsLabel(characters)}の元ネタ一覧｜神話・伝承のモチーフ`,
-    description: `『${work.title}』に登場する${characters
-      .slice(0, 4)
-      .map((c) => c.name)
-      .join(
-        "・"
-      )}などの${kindsLabel(characters)}の元ネタ・モチーフを、原典の神話とあわせて解説します。`.slice(
-      0,
-      160
-    ),
+    title:
+      work.seoTitle ??
+      `『${work.title}』${kindsLabel(characters)}の元ネタ一覧｜神話・伝承のモチーフ`,
+    description:
+      work.seoDescription ??
+      `『${work.title}』に登場する${characters
+        .slice(0, 4)
+        .map((c) => c.name)
+        .join(
+          "・"
+        )}などの${kindsLabel(characters)}の元ネタ・モチーフを、原典の神話とあわせて解説します。`.slice(
+        0,
+        160
+      ),
     path: paths.work(work.slug),
     image: getWorkImage(work),
     noindex: characters.length === 0 && getArticlesForWork(work).length === 0,
@@ -111,6 +118,7 @@ const Page = async ({ params }: Props) => {
   if (!work) notFound()
   const mythologies = getMythologiesByIds(work.mythologyIds)
   const characters = getCharactersForWork(work)
+  const sources = getSourcesByIds(work.sourceIds)
   const direct = getArticlesForWork(work)
   const motifFigures = [...new Set(characters.flatMap(getMotifFigures))]
   const motifArticles = getArticles().filter(
@@ -161,6 +169,20 @@ const Page = async ({ params }: Props) => {
       {work.synopsis && (
         <Section title="あらすじ" en="Story" id="story">
           <Paragraphs text={work.synopsis} />
+        </Section>
+      )}
+      {work.body.length > 0 && (
+        <Section
+          title={`『${work.title}』の元ネタ・モチーフ`}
+          en="Origins"
+          id="origins"
+        >
+          <ArticleBody
+            blocks={work.body}
+            claims={work.claims}
+            sources={sources}
+            images={[]}
+          />
         </Section>
       )}
 
@@ -265,7 +287,18 @@ const Page = async ({ params }: Props) => {
           ]}
         />
       </Section>
-      <SourceRefs sourceIds={work.sourceIds} />
+      {work.claims.length > 0 ? (
+        <>
+          <Section title="根拠" en="Evidence" id="evidence">
+            <ClaimList claims={work.claims} sources={sources} />
+          </Section>
+          <Section title="出典" en="Sources" id="sources">
+            <SourceList sources={sources} />
+          </Section>
+        </>
+      ) : (
+        <SourceRefs sourceIds={work.sourceIds} />
+      )}
     </>
   )
 }

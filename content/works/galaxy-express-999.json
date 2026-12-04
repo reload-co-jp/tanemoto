@@ -12,7 +12,15 @@
   "synopsis": "貧しい少年・星野鉄郎は、母親とともにメガロポリスを目指して雪の中を歩いていたところ、機械伯爵の人間狩りに遭い、母を殺されてしまいます。母の最後の願いは、鉄郎が機械の体を手に入れて長生きすることでした。\n\nひとりになった鉄郎の前に、亡き母によく似た謎の美女メーテルが現れます。メーテルは、自分といっしょに旅をすることを条件に、999号の無期限パスを鉄郎に与えました。こうして鉄郎は、機械の体をただでくれる星を目指して、メーテルとともに999号に乗り込みます。",
   "mythologyIds": ["night-on-the-galactic-railroad"],
   "articleIds": [],
-  "sourceIds": ["work-galaxy-express-999"],
+  "sourceIds": [
+    "work-galaxy-express-999",
+    "miyazawa-galactic-railroad",
+    "maeterlinck-blue-bird",
+    "wikipedia-ja-galaxy-express-999",
+    "wikipedia-ja-matsumoto-leiji",
+    "wikipedia-ja-maetel",
+    "wikipedia-ja-hoshino-tetsuro"
+  ],
   "highlights": [
     {
       "title": "宮沢賢治『銀河鉄道の夜』",
@@ -27,5 +35,209 @@
       "text": "999号が停車する星々は、それぞれが一話完結の寓話のように描かれます。永遠の命を得た機械化人の空しさや、生身の体で生きる人々の強さ。機械の体を求めていた鉄郎の気持ちが、旅を通じて少しずつ揺らいでいくところに、物語の大きなテーマがあります。"
     }
   ],
-  "imageIds": ["miyazawa-kenji-portrait"]
+  "imageIds": ["miyazawa-kenji-portrait"],
+  "seoTitle": "銀河鉄道999の元ネタ・モチーフとは？作品に影響を与えた物語や設定を解説",
+  "seoDescription": "『銀河鉄道999』の元ネタは、宮沢賢治『銀河鉄道の夜』とメーテルリンク『青い鳥』。作者・松本零士の上京体験、メーテルや鉄郎の名前の由来、「999」の意味まで、作者の発言と編集部の解釈を分けて解説します。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『銀河鉄道999』は、機械の体をただでくれるという星を目指して、少年・星野鉄郎が謎の美女メーテルとともに宇宙を走る超特急999号で旅をする、松本零士の漫画・アニメです。ここでは、作品の元ネタとされる物語や作者の体験を、**作者が語った事実**と、**編集部の解釈**とを分けて紹介します。",
+      "claimIds": ["ge-w-story"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "元ネタ①：宮沢賢治『銀河鉄道の夜』"
+    },
+    {
+      "type": "paragraph",
+      "text": "『銀河鉄道999』は、宮沢賢治の童話『銀河鉄道の夜』と、メーテルリンクの童話劇『青い鳥』をヒントに描き始められました。宇宙を走る鉄道という物語の枠組みは『銀河鉄道の夜』の銀河鉄道をもとにしており、一方で列車や運行のしくみの細部は、日本の旧国鉄をモデルにしています。",
+      "claimIds": ["ge-w-hint"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『銀河鉄道の夜』では、少年[ジョバンニ](/figures/giovanni/)が親友[カムパネルラ](/figures/campanella/)とともに銀河を走る列車に乗り、鳥捕りや、船が氷山にぶつかって沈んだという青年と姉弟などに出会います。二人は「みんなのほんとうのさいわい」を探しにどこまでも一緒に行こうと誓いますが、カムパネルラは姿を消してしまいます。",
+      "claimIds": ["ge-w-night"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "共通点と違い",
+      "text": "銀河を走る列車の旅のなかで出会いと別れを重ね、生と死や幸福の意味を問うという骨格は共通しています。ただし賢治の列車が死者を天上へ運ぶ幻想の旅であるのに対し、999号は停車駅と終着駅をもつ定期運行の列車で、旅の目的も「機械の体」という具体的なものに置き換えられています。",
+      "claimIds": ["ge-w-cmp-frame", "ge-w-cmp-diff"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "元ネタ②：メーテルリンク『青い鳥』"
+    },
+    {
+      "type": "paragraph",
+      "text": "ベルギーの作家メーテルリンクの『青い鳥』は、兄妹チルチルとミチルが幸福の青い鳥を探して旅に出て、亡くなった祖父母のいる思い出の国や未来の国などをめぐる物語です。幸せとは何かを探して不思議な土地を旅していく構成は、星から星へと停車していく999号の旅にも通じます。",
+      "claimIds": ["ge-w-bluebird", "ge-w-hint"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "元ネタ③：作者自身の上京体験"
+    },
+    {
+      "type": "paragraph",
+      "text": "作者の松本零士は、高校卒業後に故郷の小倉から上京したとき、東京行きの夜行列車（当時は蒸気機関車）の窓から見た夜景や煙の匂いが、『銀河鉄道999』の原点になったと語っています。999号が蒸気機関車の姿をしているのも、この体験と結びつけて読むことができます。",
+      "claimIds": ["ge-w-trip"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "タイトル「999」の意味"
+    },
+    {
+      "type": "paragraph",
+      "text": "タイトルの「999」には、大人を意味する1000になる一歩手前、つまり未完成の青春の終わりという意味が込められているとされます。少年が大人になるまでの旅という作品の性格が、題名にも表れています。",
+      "claimIds": ["ge-w-999"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "登場人物のモチーフ"
+    },
+    {
+      "type": "paragraph",
+      "text": "**星野鉄郎**：名前は「星の海を鉄道で行く少年」に由来すると作者は語っています。銀河の鉄道で旅をする少年という役割は、『銀河鉄道の夜』のジョバンニと重なります。詳しくは[星野鉄郎の元ネタ](/characters/galaxy-express-999-tetsuro/)で解説しています。",
+      "claimIds": ["ge-w-tetsuro", "ge-w-night"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**メーテル**：名前の由来について、作者は1978年の時点では『青い鳥』の作者メーテルリンクからと説明し、のちにはギリシア語の「メーテール（母）」と「メーター（機械）」を掛け合わせたものとも説明しています。",
+      "claimIds": ["ge-w-maetel"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "「似ている」と「元ネタ」は別",
+      "text": "少年と、旅の途中で別れることになる謎めいた同行者という組み合わせは、ジョバンニとカムパネルラの関係を思わせます。ただし、メーテルがカムパネルラをモデルにしたという作者の発言は確認できません。ここでは作品全体の着想の元（作者が語ったもの）と、個々の人物の類似（編集部の解釈）を区別しています。",
+      "claimIds": ["ge-w-pair"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "作品に込められたテーマ"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**旅と成長**：999号の旅は、少年が大人になるまでの道のりとして描かれる",
+        "**生と死**：裕福な人々は機械の体で永遠の生を得ているが、鉄郎は旅を通じて限りある命の意味に向き合う",
+        "**機械化された身体と人間性**：機械化人と生身の人間の対立が、星ごとの寓話として繰り返し描かれる"
+      ],
+      "claimIds": ["ge-w-story", "ge-w-999", "ge-w-theme"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典・影響元と作品の違い"
+    },
+    {
+      "type": "paragraph",
+      "text": "『銀河鉄道の夜』が「ほんとうのさいわい」という問いを死者たちとの旅のなかで描いたのに対し、『銀河鉄道999』は「機械の体で永遠に生きることは幸せか」という、未来社会ならではの問いに置き換えています。元ネタの物語の骨格を借りながら、問いの中身を作品独自のものにしている点に、この作品の大きな特徴があります。",
+      "claimIds": ["ge-w-cmp-diff", "ge-w-theme"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ge-w-story",
+      "text": "機械の体をただでくれるというアンドロメダの星を目指し、母を機械伯爵に殺された少年・星野鉄郎が、謎の美女メーテルとともに宇宙を走る超特急999号で旅をする。裕福な人々は機械の体に魂を移した機械化人となって永遠の生を謳歌し、生身の人間は差別されている。",
+      "classification": "creative",
+      "sourceIds": ["work-galaxy-express-999"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「銀河鉄道999」の記述で確認。"
+    },
+    {
+      "id": "ge-w-hint",
+      "text": "『銀河鉄道999』は、宮沢賢治の『銀河鉄道の夜』とモーリス・メーテルリンクの『青い鳥』をヒントに執筆が始められた。物語の枠組みは『銀河鉄道の夜』の銀河鉄道をもとにし、列車や運行システムの細部は日本の旧国鉄をモデルにしている。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-galaxy-express-999"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「概要」節",
+      "note": "同項目は作者の発言などを脚注で出典に挙げている。"
+    },
+    {
+      "id": "ge-w-trip",
+      "text": "松本零士は、高校卒業後に小倉から上京する際、東京行きの夜行列車（当時は蒸気機関車）の窓から見た夜景や煙の匂いが『銀河鉄道999』の原点になったと語っている。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-matsumoto-leiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「人物」節"
+    },
+    {
+      "id": "ge-w-999",
+      "text": "タイトルの「999」には、大人の1000になる前の、未完成の青春の終わりという意味が込められている。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-galaxy-express-999"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「概要」節"
+    },
+    {
+      "id": "ge-w-night",
+      "text": "『銀河鉄道の夜』で、ジョバンニとカムパネルラは銀河を走る列車に乗り、途中で鳥捕りや、乗っていた船が氷山にぶつかって沈んだという青年と姉弟などに出会う。二人は「みんなのほんとうのさいわい」を探しにどこまでも一緒に行こうと誓うが、カムパネルラは姿を消し、目覚めたジョバンニは彼が川に落ちた級友を助けて行方不明になったことを知る。",
+      "classification": "fact",
+      "sourceIds": ["miyazawa-galactic-railroad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『銀河鉄道の夜』九、ジョバンニの切符"
+    },
+    {
+      "id": "ge-w-bluebird",
+      "text": "『青い鳥』では、木こりの子の兄妹チルチルとミチルが、妖女に頼まれて幸福の青い鳥を探す旅に出て、亡くなった祖父母のいる思い出の国や未来の国などをめぐる。",
+      "classification": "fact",
+      "sourceIds": ["maeterlinck-blue-bird"],
+      "verificationStatus": "verified",
+      "sourceLocation": "全幕"
+    },
+    {
+      "id": "ge-w-maetel",
+      "text": "作者はメーテルの名の由来を、1978年の時点では『青い鳥』の作者メーテルリンクからと説明していた。のちには、ギリシア語の「メーテール（母）」と「メーター（機械）」を掛け合わせたものとも説明している。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-ja-maetel"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「補足」節",
+      "note": "作者自身の説明が時期によって異なるため、異説として扱う。"
+    },
+    {
+      "id": "ge-w-tetsuro",
+      "text": "星野鉄郎の名は「星の海を鉄道で行く少年」に由来すると作者は語っている。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-hoshino-tetsuro"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「補足」節"
+    },
+    {
+      "id": "ge-w-cmp-frame",
+      "text": "『銀河鉄道999』は、銀河を走る列車の旅のなかで出会いと別れを重ね、生と死や幸福の意味を問うという骨格を『銀河鉄道の夜』と共有している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ge-w-cmp-diff",
+      "text": "『銀河鉄道の夜』の列車は死者が天上へ向かう幻想の旅として描かれるのに対し、999号は終着駅と停車駅をもつ定期運行の列車で、旅の目的も「機械の体」という具体的なものに置き換えられている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ge-w-pair",
+      "text": "少年と、旅の途中で別れることになる謎めいた同行者という組み合わせは、ジョバンニとカムパネルラの関係を思わせるが、メーテルやカムパネルラを互いのモデルとする作者の発言は確認できない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ge-w-theme",
+      "text": "機械の体による永遠の命を求めて旅立った少年が、さまざまな星の人々との出会いを通じて、限りある命の意味に向き合っていく。旅そのものが少年の成長の物語になっている点に、作品の中心的なテーマがある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }
