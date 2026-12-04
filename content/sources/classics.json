@@ -1232,5 +1232,17 @@
     "url": "https://metseditions.org/",
     "urlLabel": "METS（Middle English Text Series）",
     "notes": "中英語の尾韻ロマンス。ブルターニュのレー、聖人伝、騎士道物語の性格をあわせもつ。悪魔の子として生まれた騎士が罪を悔い、贖罪を果たすまでを語る。スコットランド国立図書館蔵の写本（756行）と大英図書館蔵の写本がある。"
+  },
+  {
+    "id": "tolkien-letters",
+    "title": "The Letters of J. R. R. Tolkien",
+    "author": "J. R. R. トールキン",
+    "translator": "ハンフリー・カーペンター 編（クリストファー・トールキン協力）",
+    "type": "primary",
+    "publishedPeriod": "1981年（初版）、2023年（増補改訂版）",
+    "publisher": "George Allen & Unwin / HarperCollins",
+    "url": "https://www.tolkienestate.com/letters/letter-to-the-poet-w-h-auden-7-jun-1955/",
+    "urlLabel": "Tolkien Estate（W. H. オーデン宛書簡 1955年6月7日の抜粋）",
+    "notes": "トールキンの書簡集。書簡番号は初版の番号で示す。オーデン宛書簡（第163信）は Tolkien Estate 公式サイト掲載の抜粋で本文を確認した。エディス・ブラット宛（第1信）とミルトン・ウォルドマン宛（第131信）の該当箇所は、書簡集の原本ではなく研究書・解説での引用によって確認している。"
   }
 ]

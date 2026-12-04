@@ -61,8 +61,8 @@
       "text": "『銀河鉄道999』は宮沢賢治の『銀河鉄道の夜』とメーテルリンクの『青い鳥』をヒントに執筆が始められた。物語の枠組みは『銀河鉄道の夜』に登場する銀河鉄道を元にしているが、列車や運行システムの細部は日本の旧国鉄をモデルとしている。",
       "classification": "creative",
       "sourceIds": ["work-galaxy-express-999"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「銀河鉄道999」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「銀河鉄道999」の記述で確認。同項目が出典とする作者の発言の原資料は未確認。作者が原点として確認できるのは上京時の夜行列車の体験（作品ページ参照）。"
     },
     {
       "id": "ge-tetsuro-myth",

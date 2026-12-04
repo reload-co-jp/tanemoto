@@ -55,8 +55,13 @@ const styles = css`
     padding-left: 0.8em;
     border-left: 3px solid ${color.accent};
   }
+  .t-body h4 {
+    font-size: 1.02rem;
+    margin-top: 1.6em;
+  }
   .t-body h2 + *,
-  .t-body h3 + * {
+  .t-body h3 + *,
+  .t-body h4 + * {
     margin-top: 1em;
   }
   .t-body ul,
@@ -164,7 +169,7 @@ export const ArticleBody = ({
   const renderBlock = (block: Block, i: number) => {
     switch (block.type) {
       case "heading": {
-        const H = block.level === 2 ? "h2" : "h3"
+        const H = (["h2", "h3", "h4"] as const)[block.level - 2]
         return (
           <H key={i} id={anchors.get(i)}>
             <Inline text={block.text} />

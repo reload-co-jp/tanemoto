@@ -48,10 +48,11 @@ export const headingAnchors = (blocks: Block[]): Map<number, string> => {
   return map
 }
 
+/** 目次（h2・h3 のみ。h4 は目次に載せない） */
 export const buildToc = (blocks: Block[]): TocItem[] => {
   const anchors = headingAnchors(blocks)
   return blocks.flatMap((block, i) =>
-    block.type === "heading"
+    block.type === "heading" && block.level !== 4
       ? [
           {
             id: anchors.get(i)!,

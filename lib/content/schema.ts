@@ -36,7 +36,8 @@ const claimRefs = { claimIds: ids }
 export const blockSchema = z.discriminatedUnion("type", [
   z.object({
     type: z.literal("heading"),
-    level: z.union([z.literal(2), z.literal(3)]),
+    /** 見出しレベル。記事の大見出しは 2、その下は 3、さらに細分化する場合は 4 */
+    level: z.union([z.literal(2), z.literal(3), z.literal(4)]),
     text: z.string().min(1),
     /** 目次・アンカー用ID。省略時は自動採番 */
     anchor: id.optional(),
@@ -83,6 +84,28 @@ export type Block = z.infer<typeof blockSchema>
 // 主張（Claim）
 // ---------------------------------------------------------------------------
 
+/**
+ * 検証ステータス。判定基準は README「検証ステータス（verificationStatus）」を参照。
+ * - verified: 信頼できる出典を確認し、その出典が主張を直接裏付けている
+ * - partially_verified: 主張の一部は確認できたが、全体を裏付けるには不足がある
+ *   （原資料未確認で、Wikipedia など一般的な参考資料のみで確認した場合を含む）
+ * - unverified: 出典が未確認、または主張との対応が確認できていない（公開不可）
+ * - disputed: 資料によって説明が異なる、または学術的に見解が分かれている
+ */
+export const verificationStatuses = {
+  verified: "確認済み",
+  partially_verified: "一部確認",
+  unverified: "未確認",
+  disputed: "諸説あり",
+} as const
+export type VerificationStatus = keyof typeof verificationStatuses
+export const verificationStatusSchema = z.enum(
+  Object.keys(verificationStatuses) as [
+    VerificationStatus,
+    ...VerificationStatus[],
+  ]
+)
+
 export const claimSchema = z.object({
   id,
   text: z.string().min(1),
@@ -90,8 +113,8 @@ export const claimSchema = z.object({
   sourceIds: ids,
   /** 該当箇所。sourceIds が複数の場合は「出典ID: 箇所」の形で書いてもよい */
   sourceLocation: z.string().optional(),
-  verificationStatus: z.enum(["verified", "unverified", "disputed"]),
-  /** 補足（解釈の幅、異説など） */
+  verificationStatus: verificationStatusSchema,
+  /** 補足（解釈の幅、異説、確認できていない範囲など） */
   note: z.string().optional(),
 })
 export type Claim = z.infer<typeof claimSchema>
@@ -409,6 +432,22 @@ export const sourceTypes = {
   work: "エンタメ作品",
   web: "Webリソース",
 } as const
+
+/**
+ * 出典の信頼度の区分（優先順位の高い順）。
+ * - primary: 一次資料（原典・作者本人の発言・公式資料・公的機関の資料）
+ * - scholarly: 学術資料（査読論文・大学や研究機関の出版物・学術書）
+ * - secondary: 信頼できる二次資料（専門家の解説・博物館/図書館の解説・出版社や報道機関の資料）
+ * - general: 一般的な参考資料（Wikipedia・個人ブログ・まとめサイトなど）
+ * 省略時は type から決まる（sourceReliability を参照）。
+ */
+export const sourceReliabilities = {
+  primary: "一次資料",
+  scholarly: "学術資料",
+  secondary: "信頼できる二次資料",
+  general: "一般的な参考資料",
+} as const
+export type SourceReliability = keyof typeof sourceReliabilities
 export const sourceSchema = z.object({
   id,
   title: z.string().min(1),
@@ -423,8 +462,32 @@ export const sourceSchema = z.object({
   url: z.union([z.literal(""), z.url()]).default(""),
   urlLabel: z.string().optional(),
   notes: z.string().optional(),
+  /** 信頼度の区分。省略時は type から推定する */
+  reliability: z
+    .enum(
+      Object.keys(sourceReliabilities) as [
+        SourceReliability,
+        ...SourceReliability[],
+      ]
+    )
+    .optional(),
 })
 export type Source = z.infer<typeof sourceSchema>
+
+/** type ごとの信頼度の既定値 */
+const defaultReliability: Record<Source["type"], SourceReliability> = {
+  primary: "primary",
+  translation: "primary",
+  work: "primary",
+  secondary: "scholarly",
+  reference: "secondary",
+  web: "general",
+}
+
+/** 出典の信頼度（reliability が未指定なら type から推定） */
+export const sourceReliability = (
+  source: Pick<Source, "type" | "reliability">
+): SourceReliability => source.reliability ?? defaultReliability[source.type]
 
 // ---------------------------------------------------------------------------
 // 画像

@@ -1,3 +1,13 @@
+import {
+  checkInternalLink,
+  linksInBlocks,
+  linksInText,
+  STATIC_PATHS,
+  anchorsOf,
+  type InternalLink,
+  type RouteTable,
+} from "./links"
+import { sourceReliability } from "./schema"
 import type {
   Article,
   Block,
@@ -45,6 +55,16 @@ const SOURCE_REQUIRED: Claim["classification"][] = [
   "scholarship",
   "variant",
 ]
+
+/** 主張の note が Wikipedia 経由の確認であることを示しているか */
+const WIKIPEDIA_NOTE = /wikipedia|ウィキペディア/i
+
+/** 空白だけのテキストか */
+const isBlank = (text: string | undefined) =>
+  text !== undefined && text.trim() === ""
+
+/** 同じページから同じリンク先へのリンクがこの数を超えたら警告する */
+const MAX_LINKS_TO_SAME_PAGE = 3
 
 type Options = {
   /** 画像ファイルの存在確認（public/ 以下のパスを受け取る） */
@@ -127,7 +147,36 @@ export const validateContent = (
     }
   }
 
+  // --- サイト内のパス（内部リンクの確認用） ---------------------------------
+  const routes: RouteTable = {
+    paths: new Set(STATIC_PATHS),
+    unpublished: new Set(),
+    anchors: new Map(),
+  }
+  for (const a of data.articles) {
+    const path = `/articles/${a.slug}/`
+    if (a.status === "published") {
+      routes.paths.add(path)
+      routes.anchors.set(path, anchorsOf(a.body))
+    } else routes.unpublished.add(path)
+  }
+  for (const c of data.categories)
+    routes.paths.add(`/articles/category/${c.slug}/`)
+  for (const x of data.figures) routes.paths.add(`/figures/${x.slug}/`)
+  for (const x of data.works) routes.paths.add(`/works/${x.slug}/`)
+  for (const x of data.characters) routes.paths.add(`/characters/${x.slug}/`)
+  for (const x of data.topics) routes.paths.add(`/topics/${x.slug}/`)
+  for (const m of data.mythologies) {
+    for (const base of ["mythologies", "sources"]) {
+      const path = `/${base}/${m.slug}/`
+      if (m.comingSoon) routes.unpublished.add(path)
+      else routes.paths.add(path)
+    }
+  }
+
   // --- 主張（記事・キャラクター共通） ---------------------------------------
+  /** Wikipedia 経由で確認したと注記された verified の creative/editorial（ファイル別件数） */
+  const wikipediaCreative = new Map<string, number>()
   const globalClaimIds = new Map<string, string>()
   const checkClaims = (
     f: string | undefined,
@@ -175,8 +224,129 @@ export const validateContent = (
         error(f, `公開データに未検証の claim「${claim.id}」があります`)
       if (claim.verificationStatus === "disputed" && !claim.note)
         warn(f, `claim「${claim.id}」は disputed ですが note がありません`)
+      if (claim.verificationStatus === "partially_verified" && !claim.note)
+        warn(
+          f,
+          `claim「${claim.id}」は partially_verified ですが、確認できていない範囲を書く note がありません`
+        )
+      if (isBlank(claim.text)) error(f, `claim「${claim.id}」の本文が空です`)
+
+      // 出典の品質と検証ステータスの矛盾
+      const claimSources = claim.sourceIds
+        .map((id) => sources.get(id))
+        .filter((s): s is NonNullable<typeof s> => s !== undefined)
+      if (
+        SOURCE_REQUIRED.includes(claim.classification) &&
+        claim.verificationStatus === "verified" &&
+        claimSources.length > 0 &&
+        claimSources.every((s) => sourceReliability(s) === "general")
+      )
+        error(
+          f,
+          `claim「${claim.id}」は一般的な参考資料（Wikipedia など）だけを根拠に verified になっています。一次資料・学術資料で確認するか、partially_verified などにしてください`
+        )
+      if (
+        claim.verificationStatus === "verified" &&
+        claim.note &&
+        WIKIPEDIA_NOTE.test(claim.note)
+      ) {
+        if (SOURCE_REQUIRED.includes(claim.classification))
+          warn(
+            f,
+            `claim「${claim.id}」(${claim.classification}) は Wikipedia 経由で確認したと注記されていますが verified です。原資料を確認するか partially_verified にしてください`
+          )
+        else
+          wikipediaCreative.set(
+            f ?? owner.id,
+            (wikipediaCreative.get(f ?? owner.id) ?? 0) + 1
+          )
+      }
     }
     return claimIds
+  }
+
+  /**
+   * 見出し階層の検証。
+   * minLevel: 本文の最上位の見出しレベル（記事は 2、ページの節の中に入る本文は 3）
+   */
+  const checkHeadings = (
+    f: string | undefined,
+    blocks: Block[],
+    minLevel: 2 | 3
+  ) => {
+    let prev: number | null = null
+    blocks.forEach((block, i) => {
+      if (block.type !== "heading") return
+      const at = `body[${i}]`
+      if (block.level < minLevel)
+        error(
+          f,
+          `${at}: この本文はページの h${minLevel - 1} の節の中に入るため、見出しは level: ${minLevel} 以上にしてください（h${block.level}「${block.text}」）`
+        )
+      else if (prev === null && block.level > minLevel)
+        error(
+          f,
+          `${at}: 最初の見出しが h${block.level} です。h${minLevel} から始めてください（「${block.text}」）`
+        )
+      else if (prev !== null && block.level > prev + 1)
+        error(
+          f,
+          `${at}: 見出しレベルが h${prev} から h${block.level} に飛んでいます（「${block.text}」）`
+        )
+      prev = block.level
+    })
+  }
+
+  /** 空のテキスト・中身のない節の検出 */
+  const checkEmptyBlocks = (f: string | undefined, blocks: Block[]) => {
+    blocks.forEach((block, i) => {
+      const at = `body[${i}]`
+      const texts =
+        block.type === "list"
+          ? block.items
+          : block.type === "image"
+            ? []
+            : [block.text]
+      if (texts.some(isBlank)) error(f, `${at}: 空のテキストがあります`)
+      const next = blocks[i + 1]
+      if (
+        block.type === "heading" &&
+        (next === undefined ||
+          (next.type === "heading" && next.level <= block.level))
+      )
+        warn(f, `${at}: 見出し「${block.text}」の節に本文がありません`)
+    })
+  }
+
+  /** 内部リンクの検証（リンク切れ・下書きへのリンク・同じページへの過剰なリンク） */
+  const checkLinks = (
+    f: string | undefined,
+    links: InternalLink[],
+    selfPath: string | undefined,
+    published: boolean
+  ) => {
+    const report = published ? error : warn
+    const counts = new Map<string, number>()
+    for (const link of links) {
+      const problem = checkInternalLink(link.href, routes)
+      const label = `${link.at}: リンク「${link.text}」(${link.href})`
+      if (problem?.kind === "not-found")
+        report(f, `${label} のリンク先が存在しません`)
+      else if (problem?.kind === "unpublished")
+        report(f, `${label} のリンク先は公開されていません（下書き）`)
+      else if (problem?.kind === "no-trailing-slash")
+        warn(f, `${label} の末尾に / がありません`)
+      else if (problem?.kind === "anchor-not-found")
+        report(f, `${label} のアンカー「#${problem.anchor}」が見つかりません`)
+      const path = link.href.split("#")[0]
+      if (selfPath && path === selfPath)
+        warn(f, `${label} は自分自身へのリンクです`)
+      counts.set(path, (counts.get(path) ?? 0) + 1)
+    }
+    for (const [path, n] of counts) {
+      if (n > MAX_LINKS_TO_SAME_PAGE)
+        warn(f, `同じページ（${path}）へのリンクが ${n} 回あります`)
+    }
   }
 
   /**
@@ -190,6 +360,8 @@ export const validateContent = (
     claimIds: Set<string>,
     usedClaims: Set<string> = new Set()
   ) => {
+    checkHeadings(f, owner.body, 3)
+    checkEmptyBlocks(f, owner.body)
     owner.body.forEach((block, i) => {
       const at = `body[${i}]`
       for (const claimId of blockClaimIds(block)) {
@@ -256,7 +428,23 @@ export const validateContent = (
     // 本文
     const usedClaims = new Set<string>()
     const anchors = new Set<string>()
-    let seenH2 = false
+    checkHeadings(f, article.body, 2)
+    checkEmptyBlocks(f, article.body)
+    for (const [label, text] of [
+      ["title", article.title],
+      ["description", article.description],
+      ["lead", article.lead],
+    ] as const)
+      if (isBlank(text)) error(f, `${label} が空です`)
+    checkLinks(
+      f,
+      [
+        ...linksInText(article.lead ?? "", "lead"),
+        ...linksInBlocks(article.body),
+      ],
+      `/articles/${article.slug}/`,
+      published
+    )
     article.body.forEach((block, i) => {
       const at = `body[${i}]`
       for (const claimId of blockClaimIds(block)) {
@@ -268,8 +456,6 @@ export const validateContent = (
         usedClaims.add(claimId)
       }
       if (block.type === "heading") {
-        if (block.level === 2) seenH2 = true
-        else if (!seenH2) warn(f, `${at}: h2 より前に h3 があります`)
         if (block.anchor) {
           if (anchors.has(block.anchor))
             error(f, `${at}: 見出しアンカー「${block.anchor}」が重複しています`)
@@ -336,6 +522,17 @@ export const validateContent = (
 
     // 本文と主張
     checkBody(f, figure, checkClaims(f, figure, true))
+    if (isBlank(figure.name) || isBlank(figure.description))
+      error(f, "name または description が空です")
+    checkLinks(
+      f,
+      [
+        ...linksInText(figure.description, "description"),
+        ...linksInBlocks(figure.body),
+      ],
+      `/figures/${figure.slug}/`,
+      true
+    )
   }
 
   for (const myth of data.mythologies) {
@@ -367,6 +564,22 @@ export const validateContent = (
     refs(f, "sourceIds", work.sourceIds, sources, "source")
     refs(f, "imageIds", work.imageIds, images, "image")
     checkBody(f, work, checkClaims(f, work, true))
+    if (isBlank(work.title) || isBlank(work.description))
+      error(f, "title または description が空です")
+    checkLinks(
+      f,
+      [
+        ...linksInText(work.description, "description"),
+        ...linksInText(work.world ?? "", "world"),
+        ...linksInText(work.synopsis ?? "", "synopsis"),
+        ...work.highlights.flatMap((h, i) =>
+          linksInText(h.text, `highlights[${i}]`)
+        ),
+        ...linksInBlocks(work.body),
+      ],
+      `/works/${work.slug}/`,
+      true
+    )
   }
 
   // --- キャラクター -----------------------------------------------------------
@@ -419,6 +632,38 @@ export const validateContent = (
       checkEvidence(`comparison[${i}]`, c, true)
     )
     checkBody(f, character, claimIds, used)
+    if (isBlank(character.name) || isBlank(character.description.text))
+      error(f, "name または description が空です")
+    checkLinks(
+      f,
+      [
+        ...linksInText(character.description.text, "description"),
+        ...linksInText(character.nameOrigin?.text ?? "", "nameOrigin"),
+        ...character.motifs.flatMap((m, i) => [
+          ...linksInText(m.inWork.text, `motifs[${i}].inWork`),
+          ...linksInText(m.inMyth?.text ?? "", `motifs[${i}].inMyth`),
+        ]),
+        ...character.comparison.flatMap((c, i) =>
+          linksInText(c.text, `comparison[${i}]`)
+        ),
+        ...linksInBlocks(character.body),
+      ],
+      `/characters/${character.slug}/`,
+      true
+    )
+  }
+
+  for (const myth of data.mythologies) {
+    checkHeadings(myth.__file, myth.body, 3)
+    checkLinks(
+      myth.__file,
+      [
+        ...linksInText(myth.description, "description"),
+        ...linksInBlocks(myth.body),
+      ],
+      `/mythologies/${myth.slug}/`,
+      !myth.comingSoon
+    )
   }
 
   for (const topic of data.topics) {
@@ -430,6 +675,31 @@ export const validateContent = (
   for (const image of data.images) {
     if (options.fileExists && !options.fileExists(image.src))
       error(image.__file, `画像ファイルが存在しません: public${image.src}`)
+  }
+
+  // --- Wikipedia 経由で確認した作品設定など（ファイル単位でまとめて警告） ------
+  for (const [file, n] of wikipediaCreative)
+    warn(
+      file,
+      `Wikipedia 経由で確認したと注記された verified の creative/editorial claim が ${n} 件あります（作品・公式資料での確認、または partially_verified への見直しを推奨）`
+    )
+
+  // --- どこからも参照されていない出典 ---------------------------------------
+  const usedSources = new Set<string>()
+  const owners = [
+    ...data.articles,
+    ...data.figures,
+    ...data.mythologies,
+    ...data.stories,
+    ...data.works,
+    ...data.characters,
+  ]
+  for (const owner of owners) {
+    for (const id of owner.sourceIds) usedSources.add(id)
+  }
+  for (const source of data.sources) {
+    if (!usedSources.has(source.id))
+      warn(source.__file, `出典「${source.id}」はどこからも参照されていません`)
   }
 
   // --- トップページ設定 --------------------------------------------------------

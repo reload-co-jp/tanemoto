@@ -57,8 +57,8 @@
       "text": "花村陽介は主人公のクラスメートで、デパート「ジュネス」八十稲羽店店長の息子。陽気で社交性のあるムードメーカー。",
       "classification": "creative",
       "sourceIds": ["work-persona-4"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。ゲーム本編・公式資料での照合は未実施。"
     },
     {
       "id": "p4-yosuke-myth",
@@ -80,32 +80,25 @@
       "text": "花村陽介が最初に目覚めるペルソナはジライヤで、のちにスサノオ、タケハヤスサノオへと変化する。",
       "classification": "creative",
       "sourceIds": ["work-persona-4"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。ゲーム本編・公式資料での照合は未実施。"
     },
     {
       "id": "p4-yosuke-jiraiya-myth",
       "text": "江戸時代後期の合巻『児雷也豪傑譚』で、肥後の尾形家の遺児・尾形周馬弘行は、妙香山で蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かり、児雷也と名乗る。",
       "classification": "fact",
       "sourceIds": ["jiraiya-goketsu-monogatari"],
-      "verificationStatus": "verified",
-      "sourceLocation": "全編の梗概"
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概で確認（人物ページ「児雷也」と同じ）。合巻の本文・研究書での照合は未実施。"
     },
     {
       "id": "p4-yosuke-hero",
-      "text": "『ペルソナ4』の主人公は、八十神高校に転入してきた高校2年生。名前はプレイヤーが自由に付けられ、アニメ版では鳴上悠という名が設定されている。複数のペルソナを付け替えられる「ワイルド」の能力をもち、最初のペルソナはイザナギ。陽介はそのクラスメートで、主人公・里中千枝とともに初めてテレビの中へ入り、「自称特別捜査隊」の一員となる。",
+      "text": "『ペルソナ4』の主人公は、八十神高校に転入してきた高校2年生。名前はプレイヤーが自由に付けられ、アニメ版では鳴上悠という名が設定されている。複数のペルソナを付け替えられる「ワイルド」の能力をもつ。陽介はそのクラスメートで、主人公・里中千枝とともに初めてテレビの中へ入り、「自称特別捜査隊」の一員となる。",
       "classification": "creative",
       "sourceIds": ["work-persona-4"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
-    },
-    {
-      "id": "p4-yosuke-izanagi-myth",
-      "text": "『古事記』のイザナギはイザナミとともに国を生み、亡くなったイザナミを追って黄泉国へ行ったが、変わり果てた妻の姿を見て逃げ帰り、黄泉比良坂を千引の石でふさいで別れた。",
-      "classification": "fact",
-      "sourceIds": ["kojiki"],
-      "verificationStatus": "verified",
-      "sourceLocation": "『古事記』上巻（黄泉国）"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。ゲーム本編・公式資料での照合は未実施。"
     },
     {
       "id": "p4-yosuke-cmp-jiraiya",
@@ -125,23 +118,13 @@
     },
     {
       "type": "paragraph",
-      "text": "『ペルソナ4』の**主人公**は、八十神高校に転入してきた高校2年生です。名前はプレイヤーが自由に付けられ、アニメ版では**鳴上悠**という名が設定されています。複数のペルソナを付け替えられる「ワイルド」の能力をもち、最初のペルソナは日本神話の神**イザナギ**です。",
+      "text": "『ペルソナ4』の**主人公**は、八十神高校に転入してきた高校2年生です。名前はプレイヤーが自由に付けられ、アニメ版では**鳴上悠**という名が設定されています。複数のペルソナを付け替えられる「ワイルド」の能力をもちます。",
       "claimIds": ["p4-yosuke-hero"]
     },
     {
       "type": "paragraph",
-      "text": "花村陽介は主人公ではなく、そのクラスメートです。主人公・里中千枝とともに初めてテレビの中の世界へ入り、事件の真相を追う「自称特別捜査隊」の一員になります。主人公の元ネタは[主人公（鳴上悠）の元ネタ](/characters/persona-4-protagonist/)、作品全体は[『ペルソナ4』の作品ページ](/works/persona-4/)で解説しています。",
+      "text": "花村陽介は主人公ではなく、そのクラスメートです。主人公・里中千枝とともに初めてテレビの中の世界へ入り、事件の真相を追う「自称特別捜査隊」の一員になります。主人公のペルソナ「イザナギ」と日本神話の関係は[主人公（鳴上悠）の元ネタ](/characters/persona-4-protagonist/)で、作品全体の神話モチーフは[『ペルソナ4』の元ネタ解説記事](/articles/persona-4-japanese-mythology/)で解説しています。",
       "claimIds": ["p4-yosuke-hero", "p4-yosuke-work"]
-    },
-    {
-      "type": "heading",
-      "level": 3,
-      "text": "主人公のペルソナ「イザナギ」と日本神話"
-    },
-    {
-      "type": "paragraph",
-      "text": "『古事記』のイザナギは、妻イザナミとともに国を生んだ男神です。亡くなったイザナミを追って黄泉国へ行きますが、変わり果てた妻の姿を見て逃げ帰り、黄泉比良坂を大岩でふさいで別れました。『ペルソナ4』では、この神話が物語の核心に置かれています。詳しくは[『ペルソナ4』の元ネタ解説記事](/articles/persona-4-japanese-mythology/)を参照してください。",
-      "claimIds": ["p4-yosuke-izanagi-myth"]
     },
     {
       "type": "heading",
@@ -166,6 +149,6 @@
       "claimIds": ["p4-yosuke-cmp-jiraiya"]
     }
   ],
-  "seoTitle": "花村陽介の元ネタは？ペルソナ4主人公の相棒、ジライヤとスサノオの由来",
-  "seoDescription": "『ペルソナ4』花村陽介のペルソナの元ネタは、江戸の合巻『児雷也豪傑譚』の児雷也と、日本神話のスサノオ。主人公（鳴上悠）との関係や、主人公のペルソナ「イザナギ」と日本神話の関係もあわせて解説します。"
+  "seoTitle": "花村陽介（ペルソナ4）の元ネタは？ペルソナ「ジライヤ」と「スサノオ」の由来",
+  "seoDescription": "『ペルソナ4』花村陽介のペルソナの元ネタは、江戸の合巻『児雷也豪傑譚』の児雷也と、日本神話のスサノオ。陽介は主人公（鳴上悠）のクラスメートで相棒的な存在です。主人公の元ネタは別ページで解説しています。"
 }

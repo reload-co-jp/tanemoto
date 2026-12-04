@@ -19,7 +19,8 @@
     "publishedPeriod": "1987年〜（オンライン公開）",
     "url": "http://www.perseus.tufts.edu/hopper/",
     "urlLabel": "Perseus Digital Library",
-    "notes": "ギリシャ・ラテン古典の原文と英訳を公開するデジタルライブラリ。タネトモでは原典の該当箇所の確認に使用している。"
+    "notes": "ギリシャ・ラテン古典の原文と英訳を公開するデジタルライブラリ。タネトモでは原典の該当箇所の確認に使用している。",
+    "reliability": "primary"
   },
   {
     "id": "pernoud-joan-of-arc",
@@ -39,17 +40,8 @@
     "publishedPeriod": "2026年12月4日閲覧",
     "url": "https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93999",
     "urlLabel": "Wikipedia 日本語版",
-    "notes": "作品の成立事情（着想のヒント、タイトルの意味など）の確認に使用。該当記述が脚注で示す資料（作者インタビュー等）は、タネトモでは原本を確認していない。"
-  },
-  {
-    "id": "wikipedia-ja-matsumoto-leiji",
-    "title": "松本零士（Wikipedia 日本語版）",
-    "author": "Wikipedia 執筆者",
-    "type": "web",
-    "publishedPeriod": "2026年12月4日閲覧",
-    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E9%9B%B6%E5%A3%AB",
-    "urlLabel": "Wikipedia 日本語版",
-    "notes": "作者の経歴と、作品の原点についての発言の確認に使用。該当記述が脚注で示す資料の原本は確認していない。"
+    "notes": "作品の成立事情（着想のヒント、タイトルの意味など）の確認に使用。該当記述が脚注で示す資料（作者インタビュー等）は、タネトモでは原本を確認していない。",
+    "reliability": "general"
   },
   {
     "id": "wikipedia-ja-maetel",
@@ -59,17 +51,8 @@
     "publishedPeriod": "2026年12月4日閲覧",
     "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%BC%E3%83%86%E3%83%AB",
     "urlLabel": "Wikipedia 日本語版",
-    "notes": "名前の由来についての作者の説明の確認に使用。記述は『アニメ画集 銀河鉄道999』（少年画報社、1978年）所収の作者インタビューなどを出典として挙げているが、原本は確認していない。"
-  },
-  {
-    "id": "wikipedia-ja-hoshino-tetsuro",
-    "title": "星野鉄郎（Wikipedia 日本語版）",
-    "author": "Wikipedia 執筆者",
-    "type": "web",
-    "publishedPeriod": "2026年12月4日閲覧",
-    "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E9%87%8E%E9%89%84%E9%83%8E",
-    "urlLabel": "Wikipedia 日本語版",
-    "notes": "名前の由来についての作者の発言の確認に使用。記述はテレビ番組『SMAP×SMAP』（2002年5月27日放送）での作者のコメントを出典として挙げているが、原本は確認していない。"
+    "notes": "名前の由来についての作者の説明の確認に使用。記述は『アニメ画集 銀河鉄道999』（少年画報社、1978年）所収の作者インタビューなどを出典として挙げているが、原本は確認していない。",
+    "reliability": "general"
   },
   {
     "id": "wikipedia-ja-momotaro",
@@ -79,7 +62,8 @@
     "publishedPeriod": "2026年12月4日閲覧",
     "url": "https://ja.wikipedia.org/wiki/%E6%A1%83%E5%A4%AA%E9%83%8E",
     "urlLabel": "Wikipedia 日本語版",
-    "notes": "昔話「桃太郎」の成立時期や話型（回春型・果生型）、教科書への採用など、研究史の要約の確認に使用。各記述が脚注で示す研究書の原本は確認していない。"
+    "notes": "昔話「桃太郎」の成立時期や話型（回春型・果生型）、教科書への採用など、研究史の要約の確認に使用。各記述が脚注で示す研究書の原本は確認していない。",
+    "reliability": "general"
   },
   {
     "id": "wikipedia-ja-oni",
@@ -89,6 +73,113 @@
     "publishedPeriod": "2026年12月4日閲覧",
     "url": "https://ja.wikipedia.org/wiki/%E9%AC%BC",
     "urlLabel": "Wikipedia 日本語版",
-    "notes": "「おに」の語源説や、鬼の一般的な姿についての記述の確認に使用。語源説は平安時代の辞書『和名類聚抄』の記述にさかのぼるとされる。"
+    "notes": "「おに」の語源説や、鬼の一般的な姿についての記述の確認に使用。語源説は平安時代の辞書『和名類聚抄』の記述にさかのぼるとされる。",
+    "reliability": "general"
+  },
+  {
+    "id": "gendai-matsumoto-999-origin",
+    "title": "【追悼】松本零士の担当が警官に「こんな時間に何してるんだ」「999を担当しています」「ご苦労さまです！」と同情されたワケ",
+    "author": "週刊現代 編集部",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2023年3月3日（現代ビジネス掲載）",
+    "publisher": "講談社",
+    "url": "https://gendai.media/articles/-/106733",
+    "urlLabel": "現代ビジネス",
+    "notes": "『週刊現代』の追悼記事。松本零士が同誌に語った『銀河鉄道999』の原点（上京時の夜行列車）についての発言を、本人の言葉として引用している。"
+  },
+  {
+    "id": "gendai-matsumoto-2019-books",
+    "title": "『宇宙戦艦ヤマト』『銀河鉄道999』の松本零士さんが、幼少期に「宇宙への興味」が広がったキッカケ",
+    "author": "週刊現代 編集部（松本零士インタビュー）",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2019年取材、2023年2月20日（現代ビジネス掲載）",
+    "publisher": "講談社",
+    "url": "https://gendai.media/articles/-/106437",
+    "urlLabel": "現代ビジネス",
+    "notes": "松本零士が大切にしていた本を語った2019年のインタビュー。荒木俊馬『大宇宙の旅』の主人公の姓「星野」についての発言を含む。"
+  },
+  {
+    "id": "gcores-matsumoto-interview",
+    "title": "松本零士：青春不息，创作不止",
+    "author": "机核 GCORES 編集部（松本零士インタビュー）",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "『銀河鉄道999』40周年の年（2017〜2018年頃）。2026年12月4日閲覧",
+    "publisher": "机核 GCORES",
+    "url": "https://www.gcores.com/articles/101439",
+    "urlLabel": "机核 GCORES（中国語）",
+    "notes": "中国のゲーム・アニメメディアによる短いインタビュー。松本零士の回答は中国語訳で掲載されている。タネトモでは中国語訳から日本語に訳して要約しており、日本語の原発言は確認していない。"
+  },
+  {
+    "id": "westjr-matsumoto-essay",
+    "title": "出会いの旅",
+    "author": "松本零士",
+    "type": "web",
+    "reliability": "primary",
+    "publishedPeriod": "JR西日本『Blue Signal』vol.159 掲載。2026年12月4日閲覧",
+    "publisher": "西日本旅客鉄道",
+    "url": "https://www.westjr.co.jp/company/info/issue/bsignal/15_vol_159/essay/",
+    "urlLabel": "JR西日本「Blue Signal」",
+    "notes": "松本零士本人のエッセイ。18歳の秋、上りだけの切符を買って小倉駅から24時間かけて東京へ向かった上京の旅を回想している。エッセイ自体は『銀河鉄道999』に言及していない。"
+  },
+  {
+    "id": "oricon-matsumoto-2018",
+    "title": "松本零士氏『銀河鉄道999』完結へ執筆は進まず「まだ描きたくない。今はブラックホールの中」",
+    "author": "オリコンニュース",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2018年11月20日",
+    "publisher": "オリコン",
+    "url": "https://www.oricon.co.jp/news/2123776/full/",
+    "urlLabel": "ORICON NEWS",
+    "notes": "『銀河鉄道999 ANOTHER STORY アルティメットジャーニー』記者発表会（西武池袋線の車内）の報道。松本零士の発言を引用している。"
+  },
+  {
+    "id": "yamaguchi-oni-2013",
+    "title": "瘟神の形成と日本におけるその波紋――オニ（鬼）の発生と怨霊・御霊",
+    "author": "山口建治",
+    "type": "secondary",
+    "publishedPeriod": "2013年",
+    "publisher": "神奈川大学日本常民文化研究所 非文字資料研究センター『年報 非文字資料研究』第9号、1–18頁",
+    "url": "https://kanagawa-u.repo.nii.ac.jp/records/8178",
+    "urlLabel": "神奈川大学 学術機関リポジトリ",
+    "notes": "「おに」の語は、8世紀ごろ中国から伝わった五瘟神（疫病の鬼神）信仰の「瘟」の字音が変化したものとする説を論じる。タネトモでは論文の英文要旨で論旨を確認した（本文 PDF は文字を抽出できず未精読）。"
+  },
+  {
+    "id": "artwiki-mukashibanashi-momotaro",
+    "title": "昔話桃太郎",
+    "author": "立命館大学アート・リサーチセンター ArtWiki",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年12月4日閲覧",
+    "publisher": "立命館大学アート・リサーチセンター",
+    "url": "https://www.arc.ritsumei.ac.jp/artwiki/index.php/%E6%98%94%E8%A9%B1%E6%A1%83%E5%A4%AA%E9%83%8E",
+    "urlLabel": "ArtWiki",
+    "notes": "大学の研究センターが運営する Wiki 形式の解説。江戸時代の桃太郎本（享保8年刊『もゝ太郎』など）の一覧と、回春型・果生型の説明、江戸期は回春譚が大半で江戸末期を過渡期として明治以降は果生譚になったという整理を載せる。"
+  },
+  {
+    "id": "sano-kamigata-momotaro",
+    "title": "上方絵本『桃太郎』考――狂言「節分」の取り入れ",
+    "author": "佐野佳那実",
+    "type": "secondary",
+    "publishedPeriod": "2019年",
+    "publisher": "尾道市立大学日本文学会『尾道市立大学日本文学論叢』第15号、195–200頁",
+    "url": "https://onomichi-u.repo.nii.ac.jp/records/562",
+    "urlLabel": "尾道市立大学 機関リポジトリ",
+    "notes": "江戸の赤本「桃太郎」と上方絵本『桃太郎』を比較する論文。赤本の桃太郎は、桃を食べて若返った夫婦が子をなす回春型であることを述べる。著者名はリポジトリの書誌では「佐野佳那美」と表記されている。"
+  },
+  {
+    "id": "nagamine-momotaro-2022",
+    "title": "桃太郎、瀬戸内海を渡る――山行き桃太郎の伝播を中心に",
+    "author": "永峰一樹",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2022年度",
+    "publisher": "京都先端科学大学 人間文化学会（ゼミ論文集）",
+    "url": "https://lab.kuas.ac.jp/~jinbungakkai/pdf/2022/h2022_02.pdf",
+    "urlLabel": "京都先端科学大学 人間文化学会",
+    "notes": "学部ゼミの論文。滑川道夫『桃太郎像の変容』（東京書籍、1981年）などの研究を引いて、桃太郎の成立と、1887年（明治20年）の教科書採用による画一化を整理している。学生の論文であるため、ここに頼る記述は原典・研究書で再確認するまで「一部確認」として扱う。"
   }
 ]

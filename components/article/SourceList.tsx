@@ -1,6 +1,11 @@
 import { ClassificationLabel } from "@/components/common/ClassificationLabel"
 import { Link } from "@/components/common/Link"
-import { sourceTypes, type Claim, type Source } from "@/lib/content/schema"
+import {
+  sourceTypes,
+  verificationStatuses,
+  type Claim,
+  type Source,
+} from "@/lib/content/schema"
 import { css, Style } from "@/lib/styles/css"
 import { color, font } from "@/lib/styles/theme"
 import { claimAnchor } from "./ClaimMarks"
@@ -37,6 +42,17 @@ const styles = css`
   .t-evidence__src {
     color: ${color.muted};
     font-size: 0.82rem;
+  }
+  .t-evidence__status {
+    display: inline-block;
+    margin-left: 8px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: ${color.accentDeep};
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    padding: 0 8px;
+    vertical-align: 0.1em;
   }
   .t-evidence__note {
     color: ${color.muted};
@@ -99,6 +115,11 @@ export const ClaimList = ({
           <li key={claim.id} id={claimAnchor(claim.id)}>
             <span className="t-evidence__num">{i + 1}.</span>
             <ClassificationLabel classification={claim.classification} showJa />
+            {claim.verificationStatus !== "verified" && (
+              <span className="t-evidence__status">
+                {verificationStatuses[claim.verificationStatus]}
+              </span>
+            )}
             <p className="t-evidence__text">{claim.text}</p>
             {claimSources.length > 0 && (
               <p className="t-evidence__src">
