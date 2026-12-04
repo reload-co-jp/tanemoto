@@ -821,6 +821,15 @@
     "notes": "孤独な少年ジョバンニが、友人カムパネルラとともに銀河を走る鉄道に乗って旅をする童話。作者の生前には完成せず、何度も書き直された草稿が残る。"
   },
   {
+    "id": "maeterlinck-blue-bird",
+    "title": "青い鳥",
+    "originalTitle": "L'Oiseau bleu",
+    "author": "モーリス・メーテルリンク",
+    "type": "primary",
+    "publishedPeriod": "1908年（モスクワ芸術座で初演）",
+    "notes": "ベルギーの詩人・劇作家メーテルリンクの童話劇。木こりの子の兄妹チルチルとミチルが、妖女に頼まれて幸福の青い鳥を探し、思い出の国や夜の御殿、未来の国などをめぐる。邦訳に堀口大學訳（新潮文庫）などがある。"
+  },
+  {
     "id": "andersen-snow-queen",
     "title": "雪の女王",
     "originalTitle": "Snedronningen",
@@ -878,6 +887,17 @@
     "publishedPeriod": "1894年（明治27年）",
     "publisher": "博文館",
     "notes": "明治の児童文学者・巖谷小波が昔話を再話した叢書『日本昔噺』（全24編）の第1編。江戸時代の草双紙などで広まった桃太郎の話を、桃から生まれた桃太郎が犬・猿・雉を連れて鬼ヶ島へ鬼退治に行く、現在よく知られる形で語る。"
+  },
+  {
+    "id": "akutagawa-momotaro",
+    "title": "桃太郎",
+    "author": "芥川龍之介",
+    "type": "primary",
+    "publishedPeriod": "1924年（大正13年）",
+    "publisher": "『サンデー毎日』夏期特別号",
+    "url": "https://www.aozora.gr.jp/cards/000879/card100.html",
+    "urlLabel": "青空文庫",
+    "notes": "昔話の桃太郎を、平和に暮らす鬼が島の鬼たちを一方的に征伐する侵略者として描き直した短編。"
   },
   {
     "id": "liezi",

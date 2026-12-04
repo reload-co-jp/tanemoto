@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation"
 import { ArticleList } from "@/components/article/ArticleCard"
+import { ArticleBody } from "@/components/article/ArticleBody"
 import { ClaimList, SourceList } from "@/components/article/SourceList"
 import { EvidenceText } from "@/components/character/EvidenceText"
 import { OriginSummary } from "@/components/character/OriginSummary"
@@ -100,6 +101,7 @@ const originNames = (character: Character, max: number) =>
  * 元ネタの人物が未登録のときは最初のモチーフの見出しで代用する。
  */
 const characterTitle = (character: Character, work?: Work) => {
+  if (character.seoTitle) return character.seoTitle
   const names = originNames(character, 2)
   const origin = names.length > 0 ? names.join("・") : character.motifs[0].label
   return `${character.name}（${work?.title ?? "作品"}）の元ネタは？${origin}の${mainOriginNoun(character)}`
@@ -111,6 +113,7 @@ const characterTitle = (character: Character, work?: Work) => {
  * キャラクターの紹介文で補う。
  */
 const characterDescription = (character: Character, work?: Work) => {
+  if (character.seoDescription) return character.seoDescription
   const names = originNames(character, 3)
   const labels = character.motifs.map((m) => m.label).join("・")
   const subject =
@@ -328,6 +331,17 @@ const Page = async ({ params }: Props) => {
                   </li>
                 ))}
               </ul>
+            </Section>
+          )}
+
+          {character.body.length > 0 && (
+            <Section title="詳しい解説" en="Notes" id="notes">
+              <ArticleBody
+                blocks={character.body}
+                claims={claims}
+                sources={sources}
+                images={[]}
+              />
             </Section>
           )}
 

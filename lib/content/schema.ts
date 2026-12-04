@@ -262,6 +262,14 @@ export const workSchema = z.object({
     .default([]),
   /** 作品ページに掲載する画像（キャラクター・元ネタ人物の画像も自動で掲載する） */
   imageIds: ids,
+  /** 検索結果に出す title（省略時は「『作品名』キャラクターの元ネタ一覧｜…」） */
+  seoTitle: z.string().min(1).optional(),
+  /** meta description（省略時は登場キャラクター名から自動生成） */
+  seoDescription: z.string().min(1).optional(),
+  /** 元ネタ・モチーフの解説本文（任意）。見出しは level: 3。段落の claimIds で claims を参照する */
+  body: z.array(blockSchema).default([]),
+  /** 本文の根拠となる主張（記事と同じ形式） */
+  claims: z.array(claimSchema).default([]),
   mythologyIds: ids,
   articleIds: ids,
   sourceIds: ids,
@@ -351,6 +359,12 @@ export const characterSchema = z.object({
   /** 詳しく解説する記事（記事側の characterIds からも自動で関連付く） */
   articleIds: ids,
   imageId: id.optional(),
+  /** 検索結果に出す title（省略時は「〇〇（作品）の元ネタは？…」） */
+  seoTitle: z.string().min(1).optional(),
+  /** meta description（省略時は元ネタの人物名と紹介文から自動生成） */
+  seoDescription: z.string().min(1).optional(),
+  /** 補足の解説本文（任意）。見出しは level: 3。段落の claimIds で claims を参照する */
+  body: z.array(blockSchema).default([]),
 })
 export type Character = z.infer<typeof characterSchema>
 

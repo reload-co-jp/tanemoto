@@ -30,5 +30,65 @@
     "publishedPeriod": "1986年（原著）、1998年（英訳）",
     "publisher": "St. Martin's Press",
     "notes": "ジャンヌ・ダルク研究の第一人者ペルヌーらによる評伝。処刑裁判と復権裁判の記録にもとづいて生涯をたどる。"
+  },
+  {
+    "id": "wikipedia-ja-galaxy-express-999",
+    "title": "銀河鉄道999（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月4日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93999",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の成立事情（着想のヒント、タイトルの意味など）の確認に使用。該当記述が脚注で示す資料（作者インタビュー等）は、タネトモでは原本を確認していない。"
+  },
+  {
+    "id": "wikipedia-ja-matsumoto-leiji",
+    "title": "松本零士（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月4日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E9%9B%B6%E5%A3%AB",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作者の経歴と、作品の原点についての発言の確認に使用。該当記述が脚注で示す資料の原本は確認していない。"
+  },
+  {
+    "id": "wikipedia-ja-maetel",
+    "title": "メーテル（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月4日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%BC%E3%83%86%E3%83%AB",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "名前の由来についての作者の説明の確認に使用。記述は『アニメ画集 銀河鉄道999』（少年画報社、1978年）所収の作者インタビューなどを出典として挙げているが、原本は確認していない。"
+  },
+  {
+    "id": "wikipedia-ja-hoshino-tetsuro",
+    "title": "星野鉄郎（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月4日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E9%87%8E%E9%89%84%E9%83%8E",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "名前の由来についての作者の発言の確認に使用。記述はテレビ番組『SMAP×SMAP』（2002年5月27日放送）での作者のコメントを出典として挙げているが、原本は確認していない。"
+  },
+  {
+    "id": "wikipedia-ja-momotaro",
+    "title": "桃太郎（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月4日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A1%83%E5%A4%AA%E9%83%8E",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "昔話「桃太郎」の成立時期や話型（回春型・果生型）、教科書への採用など、研究史の要約の確認に使用。各記述が脚注で示す研究書の原本は確認していない。"
+  },
+  {
+    "id": "wikipedia-ja-oni",
+    "title": "鬼（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月4日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AC%BC",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "「おに」の語源説や、鬼の一般的な姿についての記述の確認に使用。語源説は平安時代の辞書『和名類聚抄』の記述にさかのぼるとされる。"
   }
 ]
