@@ -229,6 +229,21 @@ describe("workPageTitle / workPageDescription", () => {
   })
 })
 
+describe("workPageDescription（1件）", () => {
+  it("掲載が1件なら元ネタを括弧書きにせず自然な文にする", () => {
+    expect(
+      workPageDescription({
+        title: "進撃の巨人",
+        kinds: "キャラクター",
+        entries: [{ name: "始祖ユミル", origin: "ユミル" }],
+        mythologyNames: ["北欧神話"],
+      })
+    ).toBe(
+      "『進撃の巨人』に登場する始祖ユミルの元ネタを、北欧神話の原典とあわせて解説。作品の設定と原典の違いも紹介します。"
+    )
+  })
+})
+
 describe("mythologyPageTitle", () => {
   it("元ネタにした作品があれば title に含める", () => {
     expect(mythologyPageTitle("北欧神話", "myth", true)).toBe(

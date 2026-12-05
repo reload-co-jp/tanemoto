@@ -148,9 +148,7 @@ const styles = css`
     font-size: 0.9rem;
     line-height: 1.7;
   }
-  .t-table caption {
-    caption-side: top;
-    text-align: left;
+  .t-table__caption {
     font-family: ${font.display};
     font-weight: 600;
     padding: 0 0 0.5em;
@@ -292,17 +290,17 @@ export const ArticleBody = ({
       case "table":
         return (
           <figure key={i} className="t-table">
+            {block.caption && (
+              <figcaption className="t-table__caption">
+                <Inline text={block.caption} />
+              </figcaption>
+            )}
             <div
               className="t-table__scroll"
               role="region"
               aria-label={block.caption ?? "表"}
             >
               <table>
-                {block.caption && (
-                  <caption>
-                    <Inline text={block.caption} />
-                  </caption>
-                )}
                 <thead>
                   <tr>
                     {block.head.map((cell, j) => (

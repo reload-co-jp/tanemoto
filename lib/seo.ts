@@ -246,6 +246,18 @@ export const workPageDescription = ({
   entries: { name: string; origin?: string }[]
   mythologyNames: string[]
 }) => {
+  const myths =
+    mythologyNames.length > 0
+      ? `${joinNames(mythologyNames, 3)}の原典`
+      : "原典の神話・伝承"
+  if (entries.length === 1) {
+    const [e] = entries
+    const origin =
+      e.origin && !overlaps(e.name, e.origin) ? `「${e.origin}」` : ""
+    return metaDescription(
+      `『${title}』に登場する${e.name}の元ネタ${origin}を、${myths}とあわせて解説。作品の設定と原典の違いも紹介します。`
+    )
+  }
   const listed = entries
     .slice(0, 3)
     .map((e) =>
@@ -255,10 +267,6 @@ export const workPageDescription = ({
     )
     .join("・")
   const count = entries.length > 3 ? `など${entries.length}件の` : "の"
-  const myths =
-    mythologyNames.length > 0
-      ? `${joinNames(mythologyNames, 3)}の原典`
-      : "原典の神話・伝承"
   return metaDescription(
     `『${title}』に登場する${listed}${count}${kinds}の元ネタを、${myths}とあわせて解説。作品の設定と原典の違いも紹介します。`
   )
