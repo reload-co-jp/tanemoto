@@ -137,6 +137,21 @@ export const getArticlesForFigure = (figure: Figure): Article[] =>
     (a) => a.figureIds.includes(figure.id) || figure.articleIds.includes(a.id)
   )
 
+/**
+ * 人物・怪物を主題として詳しく解説する記事（公開記事のみ）。
+ * slug が人物と同じ記事を優先し、なければ figureIds の先頭がその人物の記事。
+ * 人物ページ（プロフィール）と解説記事で検索意図を分けるために使う。
+ */
+export const getMainArticleForFigure = (
+  figure: Figure
+): Article | undefined => {
+  const articles = getArticles()
+  return (
+    articles.find((a) => a.slug === figure.slug) ??
+    articles.find((a) => a.figureIds[0] === figure.id)
+  )
+}
+
 /** 関連人物（明示指定 + 同じ物語に登場する人物） */
 export const getRelatedFigures = (figure: Figure): Figure[] => {
   const viaStories = content()

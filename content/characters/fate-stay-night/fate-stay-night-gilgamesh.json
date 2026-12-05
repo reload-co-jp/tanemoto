@@ -74,32 +74,32 @@
       "text": "ギルガメッシュは存在するはずのない8人目のサーヴァントで、前回の聖杯戦争のアーチャー。そのまま現界し続けている。「王」を自称し、この世の全ては自分の所有物だと言って憚らない。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-gil-work-origin",
       "text": "ギルガメッシュは古代メソポタミアのギルガメシュ叙事詩など多くの神話で人類最古の英雄王として収められている。スキルに神性をもつ。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-gil-work-chain",
       "text": "対神兵装「天の鎖（エルキドゥ）」は神を律する鎖で、相手の神性が高いほど制約・拘束力が高まる。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-gil-work-ea",
       "text": "「乖離剣・エア」と呼ぶ無銘の剣の宝具によるEXランクの一撃「天地乖離す開闢の星（エヌマ・エリシュ）」は空間を切断する。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-gil-myth-king",

@@ -181,5 +181,16 @@
     "url": "https://lab.kuas.ac.jp/~jinbungakkai/pdf/2022/h2022_02.pdf",
     "urlLabel": "京都先端科学大学 人間文化学会",
     "notes": "学部ゼミの論文。滑川道夫『桃太郎像の変容』（東京書籍、1981年）などの研究を引いて、桃太郎の成立と、1887年（明治20年）の教科書採用による画一化を整理している。学生の論文であるため、ここに頼る記述は原典・研究書で再確認するまで「一部確認」として扱う。"
+  },
+  {
+    "id": "wikipedia-zh-sanzang",
+    "title": "三藏（Wikipedia 中国語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月5日閲覧",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E8%97%8F",
+    "urlLabel": "Wikipedia 中国語版",
+    "notes": "「三蔵」が経・律・論に通じた高僧の称号であることの確認に使用。"
   }
 ]

@@ -171,6 +171,11 @@
       "claimIds": ["heracles-cmp"]
     },
     {
+      "type": "paragraph",
+      "text": "ディズニー映画『ヘラクレス』と神話の違いは[ディズニー『ヘラクレス』の元ネタ解説](/articles/disney-hercules/)で比べています。",
+      "claimIds": []
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "まとめ",

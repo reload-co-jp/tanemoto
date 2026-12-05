@@ -1,0 +1,309 @@
+{
+  "id": "saiyuki-journey-to-the-west",
+  "slug": "saiyuki-journey-to-the-west",
+  "title": "最遊記の元ネタ『西遊記』とは？三蔵一行の原典と作品の違いを回ごとに解説",
+  "shortTitle": "最遊記と西遊記",
+  "eyecatchText": "西遊記",
+  "description": "漫画『最遊記』の元ネタ、明代の小説『西遊記』を回ごとにたどります。石から生まれた孫悟空、天界を追われた沙悟浄と猪八戒、竜が姿を変えた白馬、火焰山の牛魔王まで、原典の記述と作品の設定の違いを解説します。",
+  "lead": "銃を撃つ破戒僧と三人の妖怪がジープで西を目指す『最遊記』。その骨組みは、四百年以上前に書かれた『西遊記』の三蔵一行の旅にあります。原典では一行がどんな素性をもつのかを、作品と並べて読みます。",
+  "category": "character-origins",
+  "tags": [
+    "最遊記",
+    "西遊記",
+    "孫悟空",
+    "猪八戒",
+    "沙悟浄",
+    "三蔵法師",
+    "牛魔王"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "status": "published",
+  "featured": false,
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "最遊記とはどんな作品か",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "峰倉かずやの漫画『最遊記』は、明代の小説『西遊記』を大胆に翻案した作品です。舞台はかつて人間と妖怪が共存していた桃源郷。牛魔王を蘇生させる実験の影響で妖怪たちが暴走し、玄奘三蔵は孫悟空・沙悟浄・猪八戒を連れて西へ向かいます。作品のキャラクター別の元ネタは[最遊記の元ネタ一覧](/works/saiyuki/)にまとめています。",
+      "claimIds": ["sx-work"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "元ネタ『西遊記』のあらすじ",
+      "anchor": "journey"
+    },
+    {
+      "type": "paragraph",
+      "text": "『西遊記』は、唐の僧が経典を求めて天竺（インド）へ旅する物語を、孫悟空・猪八戒・沙悟浄という三人の弟子の活躍を中心に描いた全100回の長編小説です。物語の節目は、各回の題（回目）からたどることができます。",
+      "claimIds": ["sx-xy-chapters"]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**第1〜7回**：花果山の石から生まれた孫悟空が天界で大暴れし、如来によって五行山の下に押さえこまれる",
+        "**第14回**：五百年後、取経の旅に出た三蔵が両界山で悟空を救い出す",
+        "**第15回**：三蔵の馬を呑んだ玉龍が、白馬となって三蔵を乗せる",
+        "**第19回**：雲棧洞で悟空が八戒を弟子に加える",
+        "**第22回**：流沙河で沙悟浄が弟子に加わる",
+        "**第59〜61回**：火焰山で牛魔王の妻・羅刹女の芭蕉扇をめぐって戦う",
+        "**第100回**：経典を持ち帰り、一行は仏や菩薩などの位を授けられる"
+      ],
+      "claimIds": [
+        "sx-xy-chapters",
+        "sx-xy-stone",
+        "sx-xy-mountain",
+        "sx-xy-horse"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "三蔵一行の原典と作品の違い",
+      "anchor": "party"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "玄奘三蔵",
+      "anchor": "sanzo"
+    },
+    {
+      "type": "paragraph",
+      "text": "「三蔵」は、仏典の経・律・論の三つ（三蔵）に通じた高僧への称号です。『西遊記』の回目では、主人公の僧は「唐三藏」「玄奘」などと呼ばれています。",
+      "claimIds": ["sx-sanzo", "sx-xy-chapters"]
+    },
+    {
+      "type": "paragraph",
+      "text": "最終回の第100回で、三蔵は如来から旃檀功徳仏の位を授けられます。",
+      "claimIds": ["sx-xy-ending"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "孫悟空",
+      "anchor": "goku"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典の孫悟空は、花果山の頂の仙石が天地の精気を受けて裂け、石の卵から生まれた石猿です。天界で大暴れした末に如来に五行山の下に封じられ、五百年後に三蔵に救われます。『最遊記』の悟空も「大地の気から生まれた異端」で、五百年のあいだ岩牢に閉じこめられていた点に、原典の設定が生かされています。原典の悟空について詳しくは[孫悟空とは？](/articles/sun-wukong/)で解説しています。",
+      "claimIds": ["sx-xy-stone", "sx-xy-mountain", "sx-work-goku"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "沙悟浄",
+      "anchor": "gojyo"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典の沙悟浄は、もとは天界で玉帝の車駕に仕えた捲簾大将でした。蟠桃会で玻璃の杯を割ったために八百回打たれて下界に落とされ、流沙河に住んでいたところを、第22回で三蔵の弟子に加わります。",
+      "claimIds": ["sx-xy-sha"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "猪八戒",
+      "anchor": "hakkai"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典の猪八戒は、もとは天河の天蓬元帥で、酒に酔って月の女神・嫦娥に戯れたために下界に落とされ、豚の胎に宿った妖怪です。観音菩薩から猪悟能の名を与えられ、のちに三蔵から八戒の名をもらいます。『最遊記』の八戒も「猪悟能」という名をもちますが、もとは人間で、愛する女性を奪われた報復の末に妖怪となった人物として描かれます。",
+      "claimIds": ["sx-xy-hakkai", "sx-work-hakkai", "sx-cmp-hakkai"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "白馬とジープ",
+      "anchor": "jeep"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典で三蔵を乗せる白馬は、西海龍王の三太子である玉龍が姿を変えたものです。『最遊記』では白竜がジープに変身し、八戒が運転します。最終回、白馬は八部天龍となります。",
+      "claimIds": [
+        "sx-xy-horse",
+        "sx-work-hakkai",
+        "sx-xy-ending",
+        "sx-cmp-jeep"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "牛魔王と桃源郷",
+      "anchor": "gyumaoh"
+    },
+    {
+      "type": "paragraph",
+      "text": "『最遊記』の物語の発端となる牛魔王は、原典では火焰山の段（第59〜61回）に登場する大妖怪です。芭蕉扇をめぐる戦いの末、牛魔王は天界の神将たちに追いつめられて降参します。作品はこの戦いを、牛魔王が葬られた500年前の前史として取り込んでいます。詳しくは[牛魔王蘇生実験の元ネタ](/characters/saiyuki-gyumaoh-revival/)を参照してください。",
+      "claimIds": ["sx-xy-chapters", "sx-work"]
+    },
+    {
+      "type": "paragraph",
+      "text": "舞台の「桃源郷」の名は、陶淵明の『桃花源記』に描かれた隠れ里に由来します。[桃源郷（最遊記）の元ネタ](/characters/saiyuki-togenkyo/)で原典を紹介しています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "原典と作品の違い",
+      "anchor": "comparison"
+    },
+    {
+      "type": "paragraph",
+      "text": "『最遊記』は、一行の名前や牛魔王・観世音菩薩などの原典の人物を下敷きにしながら、経典を求める旅を、妖怪の暴走を止める旅へと置き換えています。",
+      "claimIds": ["sx-cmp-names"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "『最遊記』は明代の小説『西遊記』を翻案した漫画",
+        "原典の孫悟空は石から生まれ、五行山の下に五百年封じられた石猿",
+        "沙悟浄は天界の捲簾大将、猪八戒は天蓬元帥が下界に落とされた姿",
+        "三蔵を乗せる白馬は竜の玉龍で、作品ではジープに変身する白竜になっている",
+        "牛魔王は原典の火焰山の段（第59〜61回）に登場する"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "sx-work",
+      "text": "『最遊記』の舞台は、かつて人間と妖怪が共存していた桃源郷。牛魔王を蘇生させる実験の影響で妖怪たちが暴走し、観世音菩薩は三仏神を通じて、玄奘三蔵に孫悟空・沙悟浄・猪八戒を連れて西へ行くよう命じる。",
+      "classification": "creative",
+      "sourceIds": ["work-saiyuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "作品の基本設定（キャラクター「桃源郷」「牛魔王蘇生実験」のページで整理した設定）",
+      "note": "公式サイトでの再照合は未実施。設定の要約はタネトモの既存のキャラクター・設定ページの記述にもとづく。"
+    },
+    {
+      "id": "sx-work-goku",
+      "text": "『最遊記』の孫悟空は大地の気から生まれた異端の存在で、金色の瞳をもち、妖力を抑える金鈷をつけ、五百年のあいだ岩牢に閉じこめられていた。",
+      "classification": "creative",
+      "sourceIds": ["work-saiyuki"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "sx-work-hakkai",
+      "text": "『最遊記』の猪八戒はもとは猪悟能という人間で、愛する女性・花喃を奪われた報復に多くの妖怪を殺して妖怪となった。白竜がジープに変身し、八戒が運転する。",
+      "classification": "creative",
+      "sourceIds": ["work-saiyuki"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "sx-xy-chapters",
+      "text": "『西遊記』（全100回）の回目では、第7回「八卦爐中逃大聖　五行山下定心猿」、第19回「雲棧洞悟空收八戒　浮屠山玄奘受心經」、第22回「八戒大戰流沙河　木叉奉法收悟淨」、第59〜61回で孫行者が三たび芭蕉扇を「調」する（火焰山の段）、第100回「徑回東土　五聖成真」となっている。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第7・19・22・59〜61・100回の回目（Wikisource 所収の世德堂本系の本文）"
+    },
+    {
+      "id": "sx-xy-stone",
+      "text": "花果山の頂の仙石が天地の精気と日月の光を受けて裂け、石の卵から石猿（孫悟空）が生まれた。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第1回"
+    },
+    {
+      "id": "sx-xy-mountain",
+      "text": "如来は掌から出られなかった悟空を五行山の下に押さえこんだ。五百年後、取経の旅に出た三蔵が両界山で悟空を救い出した。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第7回・第14回"
+    },
+    {
+      "id": "sx-xy-horse",
+      "text": "観音菩薩は罪を得た玉龍（西海龍王敖閏の三太子）を鷹愁澗にとどめ、取経の人を待たせていた。玉龍は三蔵の馬を呑んだのち、白馬に姿を変えて三蔵を乗せる。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第15回"
+    },
+    {
+      "id": "sx-xy-sha",
+      "text": "沙悟浄はもとは霊霄殿で玉帝の車駕に仕えた捲簾大将で、蟠桃会で玻璃の杯を割ったため八百回打たれて下界に落とされ、流沙河に住んでいた。観音菩薩から沙悟浄の法名を与えられ、第22回で三蔵の弟子になる。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第8回・第22回"
+    },
+    {
+      "id": "sx-xy-hakkai",
+      "text": "猪八戒はもとは天河の天蓬元帥で、酒に酔って嫦娥に戯れたため下界に落とされ、豚の胎に宿った。観音菩薩から猪悟能の法名を与えられ、のちに三蔵から八戒の名をもらう。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第8回・第19回"
+    },
+    {
+      "id": "sx-xy-ending",
+      "text": "第100回で、如来は三蔵を旃檀功德仏、孫悟空を闘戦勝仏、猪八戒を浄壇使者、沙悟浄を金身羅漢とし、白馬は八部天龍となる。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第100回"
+    },
+    {
+      "id": "sx-sanzo",
+      "text": "「三蔵」は、仏典の経・律・論の三つ（三蔵）に通じた高僧への称号で、三蔵法師とも呼ばれる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-zh-sanzang"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「三藏」冒頭",
+      "note": "Wikipedia 中国語版「三藏」の記述で確認。仏教辞典での確認は未実施。"
+    },
+    {
+      "id": "sx-cmp-names",
+      "text": "『最遊記』は、玄奘三蔵・孫悟空・沙悟浄・猪八戒という一行の名前と、牛魔王・観世音菩薩などの原典の人物を下敷きにしながら、取経の旅を妖怪の暴走を止める旅へと置き換えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "sx-cmp-hakkai",
+      "text": "原典の猪八戒は天界から落とされた天蓬元帥で道化役の面が強いが、『最遊記』の八戒は人間だった過去をもつ人物として描かれる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "sx-cmp-jeep",
+      "text": "原典で三蔵を乗せる白馬（玉龍）が、作品では白竜が変身するジープになっている。どちらも竜が乗り物になる点で共通する。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "figureIds": ["sun-wukong", "zhu-bajie"],
+  "mythologyIds": ["chinese"],
+  "storyIds": [],
+  "workIds": ["saiyuki"],
+  "characterIds": [
+    "saiyuki-son-goku",
+    "saiyuki-cho-hakkai",
+    "saiyuki-gyumaoh-revival"
+  ],
+  "topicIds": [],
+  "sourceIds": ["work-saiyuki", "xiyouji", "wikipedia-zh-sanzang"],
+  "relatedArticleIds": [
+    "sun-wukong",
+    "chinese-mythology-overview",
+    "hoshin-engi"
+  ]
+}

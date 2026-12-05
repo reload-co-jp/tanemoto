@@ -36,8 +36,8 @@
       "text": "高巻杏（コードネーム：パンサー）は主人公のクラスメイト。怪盗の衣装は赤のボディスーツと猫の形をした赤い仮面。志帆の自殺未遂を切っ掛けにペルソナを覚醒させた。ペルソナはカルメン→ヘカーテ→セレスティーヌ。",
       "classification": "creative",
       "sourceIds": ["work-persona-5"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ5」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ5」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p5-ann-myth",

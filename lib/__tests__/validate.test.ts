@@ -498,6 +498,60 @@ describe("validateContent: headings, links and empty text", () => {
   })
 })
 
+describe("SEO の重複と孤立記事", () => {
+  const second = (overrides: Record<string, unknown> = {}) =>
+    baseArticle({
+      id: "medusa-myth",
+      slug: "medusa-myth",
+      claims: [
+        {
+          id: "claim-2",
+          text: "メデューサはゴルゴンの一人である。",
+          classification: "fact",
+          sourceIds: ["theogony"],
+          sourceLocation: "276-286",
+          verificationStatus: "verified",
+        },
+      ],
+      body: [
+        { type: "heading", level: 2, text: "見出し" },
+        { type: "paragraph", text: "本文", claimIds: ["claim-2"] },
+      ],
+      ...overrides,
+    })
+
+  it("公開記事の title・description の重複を警告する", () => {
+    const issues = validateContent(
+      data({ articles: [baseArticle(), second()] })
+    )
+    const messages = issues
+      .filter((i) => i.level === "warning")
+      .map((i) => i.message)
+    expect(messages.some((m) => m.startsWith("title が"))).toBe(true)
+    expect(messages.some((m) => m.startsWith("description が"))).toBe(true)
+  })
+
+  it("本文から内部リンクされていない公開記事を info で知らせる", () => {
+    const linked = second({
+      title: "別の記事",
+      description: "別の説明",
+      body: [
+        { type: "heading", level: 2, text: "見出し" },
+        {
+          type: "paragraph",
+          text: "[メデューサ](/articles/medusa-origin/)",
+          claimIds: ["claim-2"],
+        },
+      ],
+    })
+    const infos = validateContent(data({ articles: [baseArticle(), linked] }))
+      .filter((i) => i.level === "info")
+      .map((i) => `${i.file}:${i.message}`)
+    expect(infos.some((m) => m.includes("孤立記事"))).toBe(true)
+    expect(infos).toHaveLength(1)
+  })
+})
+
 describe("repository content", () => {
   it("the content directory passes validation", () => {
     const { data: content, issues } = readContent()

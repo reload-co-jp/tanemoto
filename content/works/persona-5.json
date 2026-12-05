@@ -11,8 +11,14 @@
   "world": "舞台は現代の東京。渋谷、四軒茶屋、新宿など、実在の街をモデルにした場所が登場します。この世界には、人の心の歪んだ欲望が生み出した異世界「パレス」と、大衆の心の奥底に広がる「メメントス」が存在します。\n\nパレスの最深部にある欲望の核「オタカラ」を盗み出すと、その持ち主は改心し、自らの罪を告白します。主人公たちは「心の怪盗団」を名乗り、法では裁けない大人たちに予告状を送りつけ、その心を盗んでいきます。",
   "synopsis": "主人公は、暴行事件の濡れ衣を着せられて保護観察処分を受け、東京の秀尽学園高校に転校してきた高校2年生。四軒茶屋の喫茶店「ルブラン」の屋根裏部屋で、店主の佐倉惣治郎の監視のもと暮らすことになります。\n\n登校初日、主人公はスマートフォンに勝手にインストールされた不思議なアプリによって、同級生の坂本竜司とともに、学校がお城に変わった異世界に迷い込みます。それは、生徒たちに暴力をふるう体育教師・鴨志田の歪んだ欲望が生んだパレスでした。危機に陥った主人公は、仮面を引きはがし、反逆の怪盗「アルセーヌ」をペルソナとして目覚めさせます。",
   "mythologyIds": ["arsene-lupin", "carmen", "zorro", "three-musketeers"],
-  "articleIds": [],
-  "sourceIds": ["work-persona-5"],
+  "articleIds": ["lupin-iii-arsene-lupin"],
+  "sourceIds": [
+    "work-persona-5",
+    "persona-5-official",
+    "leblanc-gentleman-burglar",
+    "mcculley-capistrano",
+    "dumas-three-musketeers"
+  ],
   "highlights": [
     {
       "title": "怪盗紳士アルセーヌ・ルパン",
@@ -27,5 +33,99 @@
       "text": "モルガナのペルソナ「ゾロ」は、ジョンストン・マッカレーが1919年に発表した小説『カピストラーノの疫病神』の主人公です。スペイン統治下のカリフォルニアで、ふだんは軟弱な貴族を装いながら、黒い仮面とマントの剣士として圧政者と戦います。正体を隠して悪を裁く姿は、怪盗団そのものです。"
     }
   ],
-  "imageIds": ["zorro-curse-of-capistrano"]
+  "imageIds": ["zorro-curse-of-capistrano"],
+  "claims": [
+    {
+      "id": "p5w-personas",
+      "text": "心の怪盗団の初期ペルソナは、主人公がアルセーヌ、坂本竜司がキャプテン・キッド、モルガナがゾロ、高巻杏がカルメン、喜多川祐介がゴエモン、新島真がヨハンナ、佐倉双葉がネクロノミコン、奥村春がミラディ、明智吾郎がロビンフッドである。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-5", "persona-5-official"],
+      "sourceLocation": "P5R 公式サイト：キャラクター",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "p5w-lupin",
+      "text": "ルパンが初めて登場した短編「アルセーヌ・ルパンの逮捕」では、客船に「ルパンが偽名で乗船している」という無線が届き、港で逮捕されたのは物語の語り手その人だった。",
+      "classification": "fact",
+      "sourceIds": ["leblanc-gentleman-burglar"],
+      "sourceLocation": "『怪盗紳士ルパン』所収「アルセーヌ・ルパンの逮捕」",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "p5w-zorro",
+      "text": "『カピストラーノの呪い』の最後に、ゾロは覆面を取り、その正体がドン・ディエゴであったことが明かされる。",
+      "classification": "fact",
+      "sourceIds": ["mcculley-capistrano"],
+      "sourceLocation": "『カピストラーノの呪い』最終章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "p5w-milady",
+      "text": "『三銃士』のミレディは肩に百合の花の烙印をもち、かつて銃士アトスの妻だったことが明かされる。",
+      "classification": "fact",
+      "sourceIds": ["dumas-three-musketeers"],
+      "sourceLocation": "『三銃士』第27章・第37章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "p5w-cmp",
+      "text": "初期ペルソナの多くは、文学作品の怪盗・義賊・悪女や、歴史上・伝説上の人物から取られている。どのような基準で選ばれたかを示す公式の説明は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "「反逆者」をテーマに選んだという趣旨の制作者発言は、今回の調査では一次資料で確認できなかった。"
+    }
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "心の怪盗団の初期ペルソナ一覧",
+      "anchor": "personas"
+    },
+    {
+      "type": "paragraph",
+      "text": "公式サイトのキャラクター紹介に掲載されている、怪盗団メンバーの最初のペルソナは次のとおりです。",
+      "claimIds": ["p5w-personas"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "主人公：**アルセーヌ**（[元ネタ解説](/characters/persona-5-joker/)）",
+        "坂本竜司：**キャプテン・キッド**",
+        "モルガナ：**ゾロ**（[元ネタ解説](/characters/persona-5-mona/)）",
+        "高巻杏：**カルメン**（[元ネタ解説](/characters/persona-5-panther/)）",
+        "喜多川祐介：**ゴエモン**",
+        "新島真：**ヨハンナ**",
+        "佐倉双葉：**ネクロノミコン**",
+        "奥村春：**ミラディ**（[元ネタ解説](/characters/persona-5-noir/)）",
+        "明智吾郎：**ロビンフッド**（[元ネタ解説](/characters/persona-5-crow/)）"
+      ],
+      "claimIds": ["p5w-personas"]
+    },
+    {
+      "type": "paragraph",
+      "text": "その多くは、文学作品の怪盗・義賊・悪女や、歴史上・伝説上の人物から取られています。ただし、どのような基準で選ばれたかを説明した公式の資料は確認できていません。",
+      "claimIds": ["p5w-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "文学作品から来たペルソナ",
+      "anchor": "literature"
+    },
+    {
+      "type": "paragraph",
+      "text": "主人公のアルセーヌは、モーリス・ルブランの怪盗紳士アルセーヌ・ルパンに由来します。ルパンは初登場作から、客船に乗った語り手その人が逮捕されるという大胆な仕掛けで読者を欺きました。ルパンと、ルパンを受け継ぐ作品については[ルパン三世とアルセーヌ・ルパン](/articles/lupin-iii-arsene-lupin/)で解説しています。",
+      "claimIds": ["p5w-lupin"]
+    },
+    {
+      "type": "paragraph",
+      "text": "モルガナのゾロは、ジョンストン・マッカレーの小説の覆面の剣士です。物語の最後に覆面を取ると、正体はふだん軟弱にふるまっていた貴族ドン・ディエゴでした。奥村春のミラディは、デュマ『三銃士』の女密偵で、肩に百合の花の烙印をもち、かつて銃士アトスの妻だったことが明かされます。",
+      "claimIds": ["p5w-zorro", "p5w-milady"]
+    }
+  ],
+  "seoTitle": "ペルソナ5の元ネタ一覧｜怪盗団のペルソナ（アルセーヌ・ゾロ・カルメン・ミラディ）と原作の物語",
+  "seoDescription": "『ペルソナ5』心の怪盗団の初期ペルソナ、アルセーヌ・キャプテン・キッド・ゾロ・カルメン・ゴエモン・ヨハンナ・ネクロノミコン・ミラディ・ロビンフッドの一覧と、アルセーヌ・ルパンやゾロ、『三銃士』のミラディなど原作の物語を、公式情報と原典から解説します。"
 }

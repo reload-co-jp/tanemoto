@@ -28,11 +28,17 @@ import {
   isFigureIndexable,
   getWorksForFigure,
   getCharactersForFigure,
+  getMainArticleForFigure,
 } from "@/lib/content/repository"
 import { figureTile } from "@/lib/figureTile"
 import { characterTile } from "@/lib/characterTile"
 import { JsonLd } from "@/components/seo/JsonLd"
-import { buildMetadata, figureJsonLd, metaDescription } from "@/lib/seo"
+import {
+  buildMetadata,
+  figureJsonLd,
+  figurePageTitle,
+  metaDescription,
+} from "@/lib/seo"
 import { kindsLabel } from "@/lib/entryKind"
 import { paths, site } from "@/lib/site"
 
@@ -47,7 +53,11 @@ export const generateMetadata = async ({ params }: Props) => {
   if (!figure) return {}
   const mythology = getMythologiesByIds(figure.mythologyIds)[0]
   return buildMetadata({
-    title: `${figure.name}（${mythology?.name ?? "神話"}）とは`,
+    title: figurePageTitle(
+      figure.name,
+      mythology?.name,
+      getMainArticleForFigure(figure) !== undefined
+    ),
     description: metaDescription(figure.description),
     path: paths.figure(figure.slug),
     image: getImage(figure.imageId),
@@ -66,6 +76,7 @@ const Page = async ({ params }: Props) => {
   const characters = getCharactersForFigure(figure)
   const sources = getSourcesByIds(figure.sourceIds)
   const image = getImage(figure.imageId)
+  const mainArticle = getMainArticleForFigure(figure)
 
   return (
     <>
@@ -85,6 +96,17 @@ const Page = async ({ params }: Props) => {
         <div style={{ maxWidth: 480, margin: "0 auto 32px" }}>
           <ImageFigure image={image} eager />
         </div>
+      )}
+      {mainArticle && (
+        <p
+          className="t-meta"
+          style={{ textAlign: "center", margin: "0 0 32px" }}
+        >
+          神話・原典での物語は解説記事で詳しく紹介しています：
+          <Link href={paths.article(mainArticle.slug)}>
+            {mainArticle.shortTitle ?? mainArticle.title}
+          </Link>
+        </p>
       )}
       <div className="t-two-col">
         <div>

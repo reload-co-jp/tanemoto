@@ -1,0 +1,265 @@
+{
+  "id": "lupin-iii-arsene-lupin",
+  "slug": "lupin-iii-arsene-lupin",
+  "title": "ルパン三世の元ネタは？祖父アルセーヌ・ルパンの原作と、ルパンをモチーフにした作品",
+  "shortTitle": "ルパン三世とアルセーヌ・ルパン",
+  "eyecatchText": "ルパン",
+  "description": "ルパン三世の元ネタは、モーリス・ルブランの怪盗紳士アルセーヌ・ルパン。初登場作「アルセーヌ・ルパンの逮捕」、ホームズとの対決、若き日の名ラウールまで原作から紹介し、怪盗キッドやペルソナ5などルパンを受け継ぐ作品も整理します。",
+  "lead": "「ルパン」の名を背負う大泥棒ルパン三世。その祖父とされるのが、20世紀初めのフランスで生まれた怪盗紳士アルセーヌ・ルパンです。原作のルパンはどんな怪盗だったのか、そしてどんな作品に受け継がれているのかをたどります。",
+  "category": "character-origins",
+  "tags": [
+    "ルパン三世",
+    "アルセーヌ・ルパン",
+    "モーリス・ルブラン",
+    "怪盗キッド",
+    "ペルソナ5"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "status": "published",
+  "featured": false,
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ルパン三世の元ネタはアルセーヌ・ルパン",
+      "anchor": "answer"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ルパン三世』の主人公は、フランスの作家モーリス・ルブランが生んだ怪盗アルセーヌ・ルパンの孫という設定の大泥棒です。原作者モンキー・パンチは1967年に連載を開始し、1971年にはテレビアニメ化されました。",
+      "claimIds": ["lp-work", "lp-work-start"]
+    },
+    {
+      "type": "paragraph",
+      "text": "連載誌は双葉社の『漫画アクション』で、1967年8月10日の創刊号から始まったとされます。",
+      "claimIds": ["lp-work-magazine"]
+    },
+    {
+      "type": "note",
+      "classification": "fact",
+      "title": "海外では「ルパン」の名が使えなかった",
+      "text": "モンキー・パンチはルパンの名の使用について許可を得ておらず、海外でのアニメのリリースでは「Rupan」「Wolf」などと名前を変えたことがありました。ルブランの作品は、作者の没後70年を経た2012年にフランスでパブリックドメインになっています。",
+      "claimIds": ["lp-work-overseas", "lp-pd"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "原作のアルセーヌ・ルパンとは",
+      "anchor": "arsene"
+    },
+    {
+      "type": "paragraph",
+      "text": "アルセーヌ・ルパンは、変装の名人として知られる「怪盗紳士」です。人物としての基本情報は[アルセーヌ・ルパン（人物ページ）](/figures/arsene-lupin/)にまとめています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "初登場「アルセーヌ・ルパンの逮捕」",
+      "anchor": "arrest"
+    },
+    {
+      "type": "paragraph",
+      "text": "ルパンが初めて登場する短編では、ニューヨーク行きの客船プロヴァンス号に「アルセーヌ・ルパンが偽名で乗船している」という無線が届き、乗客たちは誰がルパンかを探ります。ところが港でガニマール警部が逮捕したのは、物語の語り手その人でした。",
+      "claimIds": ["lp-arrest"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ホームズとの対決",
+      "anchor": "holmes"
+    },
+    {
+      "type": "paragraph",
+      "text": "短編集『怪盗紳士ルパン』の最後の話で、ルパンはイギリスの名探偵シャーロック・ホームズと出会います。ドイルの抗議を受け、のちの版でホームズの名は「エルロック・ショルメス」と改められました。",
+      "claimIds": ["lp-holmes"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "若き日のルパン「ラウール」",
+      "anchor": "raoul"
+    },
+    {
+      "type": "paragraph",
+      "text": "後年の長編『カリオストロ伯爵夫人』では、20歳のルパンが「ラウール・ダンドレジー」と名乗り、カリオストロ伯爵夫人をめぐる冒険に巻き込まれます。",
+      "claimIds": ["lp-cagliostro"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ルパン三世と祖父ルパンの違い",
+      "anchor": "comparison"
+    },
+    {
+      "type": "paragraph",
+      "text": "原作のルパンが紳士的な怪盗として描かれるのに対し、ルパン三世は祖父のイメージを、より軽妙な泥棒像へと変えています。キャラクターの比較は[ルパン三世の元ネタ](/characters/lupin-iii-lupin/)でも整理しています。",
+      "claimIds": ["lp-work", "lp-cmp-third"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ルパンをモチーフにした作品",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "アルセーヌ・ルパンは、ルパン三世以外にも多くの作品に受け継がれています。",
+      "claimIds": ["lp-cmp-lineage"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**『名探偵コナン』『まじっく快斗』の怪盗キッド**：「平成のアルセーヌ・ルパン」と呼ばれる怪盗（[元ネタ解説](/characters/detective-conan-kaito-kid/)）",
+        "**『ペルソナ5』の主人公（ジョーカー）**：初期ペルソナはアルセーヌで、のちにラウールへ変わる（[元ネタ解説](/characters/persona-5-joker/)）",
+        "**Netflix『Lupin／ルパン』のアサン・ディオプ**：父が贈ったルパンの本に触発され、ルパン流の手口で父の無実を晴らそうとする（[元ネタ解説](/characters/lupin-netflix-assane/)）"
+      ],
+      "claimIds": ["lp-kid", "lp-p5", "lp-netflix"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ルパン三世は、モーリス・ルブランの怪盗アルセーヌ・ルパンの孫という設定",
+        "原作者モンキー・パンチは1967年に連載を開始し、1971年にテレビアニメ化された",
+        "原作のルパンは、初登場作で読者をも欺き、ホームズとも対決した「怪盗紳士」",
+        "ルパンの名と要素は、怪盗キッドやペルソナ5など多くの作品に受け継がれている"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "lp-work",
+      "text": "ルパン三世はフランスの怪盗アルセーヌ・ルパンの孫とされる大泥棒で、変装を得意とする。",
+      "classification": "creative",
+      "sourceIds": ["work-lupin-iii", "wikipedia-en-lupin-the-third"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia 英語版：冒頭",
+      "note": "孫という設定は Wikipedia 日本語版・英語版の記述で確認。公式サイトのキャラクター紹介は JavaScript で描画されるため本文を取得できず、未照合。"
+    },
+    {
+      "id": "lp-work-start",
+      "text": "原作者モンキー・パンチは1967年に『ルパン三世』の連載を開始し、1971年にテレビアニメ化された。",
+      "classification": "fact",
+      "sourceIds": ["lupin-iii-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "公式サイト「ルパン三世の世界」：原作者紹介"
+    },
+    {
+      "id": "lp-work-magazine",
+      "text": "『ルパン三世』は双葉社の『漫画アクション』で1967年8月10日号（創刊号）から1969年5月22日号まで連載された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-lupin-the-third"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia 英語版：Manga 節",
+      "note": "Wikipedia 日本語版・英語版の記述で確認。掲載誌の原本・出版社資料での確認は未実施。"
+    },
+    {
+      "id": "lp-work-overseas",
+      "text": "モンキー・パンチはアルセーヌ・ルパンの名の使用について許可を得ておらず、海外でのアニメのリリースでは題名や名前が「Rupan」「Wolf」などに変えられたことがある。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-lupin-the-third"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia 英語版：Legal issues 関連の記述",
+      "note": "Wikipedia 英語版の記述で確認。権利をめぐる経緯の原資料（契約・報道）は未確認。"
+    },
+    {
+      "id": "lp-pd",
+      "text": "ルブランの作品は、作者の没年（1941年）から70年を経た2012年にフランスでパブリックドメインになった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-lupin-the-third"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia 英語版",
+      "note": "Wikipedia 英語版の記述で確認。"
+    },
+    {
+      "id": "lp-arrest",
+      "text": "ルパンが初めて登場した短編「アルセーヌ・ルパンの逮捕」では、客船プロヴァンス号に「アルセーヌ・ルパンが偽名で乗船している」という無線が届き、乗客たちは誰がルパンかを探る。到着した港でガニマール警部が逮捕したのは、物語の語り手その人だった。",
+      "classification": "fact",
+      "sourceIds": ["leblanc-gentleman-burglar"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『怪盗紳士ルパン』所収「アルセーヌ・ルパンの逮捕」"
+    },
+    {
+      "id": "lp-holmes",
+      "text": "『怪盗紳士ルパン』の最後の短編で、ルパンはシャーロック・ホームズと出会う。ドイルの抗議により、のちの版ではエルロック・ショルメスと改名された。",
+      "classification": "fact",
+      "sourceIds": ["leblanc-gentleman-burglar"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『怪盗紳士ルパン』所収「遅かりしシャーロック・ホームズ」"
+    },
+    {
+      "id": "lp-cagliostro",
+      "text": "『カリオストロ伯爵夫人』では、20歳のルパンが「ラウール・ダンドレジー」と名乗り、カリオストロ伯爵夫人をめぐる冒険に巻き込まれる。",
+      "classification": "fact",
+      "sourceIds": ["leblanc-cagliostro"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『カリオストロ伯爵夫人』"
+    },
+    {
+      "id": "lp-kid",
+      "text": "『名探偵コナン』『まじっく快斗』の怪盗キッドは「平成のアルセーヌ・ルパン」と呼ばれる怪盗で、正体は黒羽快斗。",
+      "classification": "creative",
+      "sourceIds": ["work-detective-conan"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lp-p5",
+      "text": "『ペルソナ5』の主人公（コードネーム：ジョーカー）の初期ペルソナはアルセーヌで、のちにラウールへと変わる。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-5", "persona-5-official"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "P5R 公式サイト：キャラクター（初期ペルソナ）",
+      "note": "初期ペルソナ「アルセーヌ」は P5R 公式サイトで確認。ラウールへの変化は Wikipedia 日本語版「ペルソナ5」の記述による。"
+    },
+    {
+      "id": "lp-netflix",
+      "text": "Netflix のドラマ『Lupin／ルパン』の主人公アサン・ディオプは、父が贈ってくれた紳士怪盗アルセーヌ・ルパンの本に触発され、ルパン流の手口で父の無実を晴らそうとする。",
+      "classification": "creative",
+      "sourceIds": ["work-lupin-netflix"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia英語版「Lupin (French TV series)」の記述で確認。"
+    },
+    {
+      "id": "lp-cmp-third",
+      "text": "ルパン三世は、祖父の紳士怪盗のイメージを軽妙な泥棒像へと変えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lp-cmp-lineage",
+      "text": "後世の作品は、ルパンの名・変装・予告状・名探偵との対決といった要素を、子孫・後継者・ペルソナなどさまざまな形で受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "figureIds": ["arsene-lupin"],
+  "mythologyIds": ["arsene-lupin"],
+  "storyIds": [],
+  "workIds": ["lupin-iii", "detective-conan", "persona-5", "lupin-netflix"],
+  "characterIds": ["lupin-iii-lupin"],
+  "topicIds": [],
+  "sourceIds": [
+    "work-lupin-iii",
+    "lupin-iii-official",
+    "wikipedia-en-lupin-the-third",
+    "leblanc-gentleman-burglar",
+    "leblanc-cagliostro",
+    "work-detective-conan",
+    "work-persona-5",
+    "persona-5-official",
+    "work-lupin-netflix"
+  ],
+  "relatedArticleIds": []
+}

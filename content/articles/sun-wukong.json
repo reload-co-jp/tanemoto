@@ -117,6 +117,11 @@
       "claimIds": ["sw-birth", "sw-work", "sw-cmp-monkey"]
     },
     {
+      "type": "paragraph",
+      "text": "『西遊記』の三蔵一行を大胆に翻案した漫画『最遊記』と原典の違いは[最遊記の元ネタ『西遊記』とは？](/articles/saiyuki-journey-to-the-west/)で解説しています。",
+      "claimIds": []
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "まとめ",

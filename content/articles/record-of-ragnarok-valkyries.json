@@ -1,0 +1,288 @@
+{
+  "id": "record-of-ragnarok-valkyries",
+  "slug": "record-of-ragnarok-valkyries",
+  "title": "終末のワルキューレの元ネタ｜戦乙女13姉妹の名前と神器錬成を北欧神話のエッダから解説",
+  "shortTitle": "終末のワルキューレ 13姉妹の元ネタ",
+  "eyecatchText": "ワルキューレ",
+  "description": "『終末のワルキューレ』の戦乙女13姉妹は北欧神話のどこから来たのか。フリスト・スルーズ・ランドグリーズ・レギンレイヴなど公式サイトで確認できる姉妹と神器錬成の相手を整理し、『古エッダ』のワルキューレの名の一覧と照らし合わせます。",
+  "lead": "神と人類の一対一の闘いを提案した長姉ブリュンヒルデと、自らの身を武器に変えて人類を支える戦乙女の姉妹たち。その名前の多くは、千年近く前の北欧の詩に記されたワルキューレの名にさかのぼります。",
+  "category": "character-origins",
+  "tags": [
+    "終末のワルキューレ",
+    "ワルキューレ",
+    "戦乙女",
+    "北欧神話",
+    "エッダ",
+    "ブリュンヒルデ"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "status": "published",
+  "featured": false,
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "終末のワルキューレの「戦乙女13姉妹」とは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "『終末のワルキューレ』の物語は、神々が下した人類滅亡の審判に、戦乙女（ワルキューレ）13姉妹の長姉ブリュンヒルデが異を唱え、神と人類の代表による一対一の闘い「ラグナロク」を提案するところから始まります。末妹のゲルは彼女を「ヒルデ姉さま」と慕っています。",
+      "claimIds": ["rv-work"]
+    },
+    {
+      "type": "paragraph",
+      "text": "作品では、戦乙女が自らの身を捧げて人類側の闘士の武器となる「神器錬成（ヴェルンド）」が闘いの鍵になります。人類側の闘士ごとに、どの姉妹が武器となったかが決まっています。作品全体の元ネタは[終末のワルキューレの元ネタ一覧](/works/record-of-ragnarok/)、長姉については[ブリュンヒルデ（終末のワルキューレ）の元ネタ](/characters/record-of-ragnarok-brunhilde/)で解説しています。",
+      "claimIds": ["rv-work-volundr"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "公式サイトで確認できる戦乙女と神器錬成",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "アニメ公式サイト（第1期〜第3期）のキャラクター紹介に掲載されている戦乙女は次のとおりです。名前の意味は公式サイトの説明によります。",
+      "claimIds": ["rv-work-list"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**長姉 ブリュンヒルデ**：ラグナロクの提案者",
+        "**次女 フリスト**：「震える者」と「轟かす者」の名が同居する。佐々木小次郎の「備前長光三尺余寸」",
+        "**三女 スルーズ**：名は「強き者」。雷電為右衛門の「超筋外骨締廻」",
+        "**四女 ランドグリーズ**：名は「盾を壊すもの」。呂布奉先の「方天戟」",
+        "**五女 ゲイレルル**：名は「槍を持ちて進む者」。レオニダス王の「盾」",
+        "**七女 レギンレイヴ**：名は「神々の残された者」。アダムの「メリケンサック」",
+        "**九女 ゲンドゥル**：名は「魔力を持つもの」。ニコラ・テスラの「-超人-自動機械β」",
+        "**十女 アルヴィト**：名は「軍勢の守り手」。始皇帝の「神羅鎧袖」",
+        "**十一女 フレック**：名は「武器をガチャつかせる者」。ジャック・ザ・リッパーに無理矢理「神器強制」させられた",
+        "**末妹（十三女） ゲル**：ブリュンヒルデを「ヒルデ姉さま」と慕う"
+      ],
+      "claimIds": ["rv-work", "rv-work-list"]
+    },
+    {
+      "type": "paragraph",
+      "text": "六女・八女・十二女は、アニメ公式サイトのキャラクター紹介には掲載されていません（2026年12月5日時点）。",
+      "claimIds": ["rv-work-missing"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "元ネタ：北欧神話のワルキューレ",
+      "anchor": "valkyrie"
+    },
+    {
+      "type": "paragraph",
+      "text": "ワルキューレは北欧神話の戦の乙女です。13世紀アイスランドの『散文エッダ』は、ワルキューレをオーディンがあらゆる戦いに送り出す者たちとし、彼女たちが人の死の運命を定め、勝利を授けると説明しています。",
+      "claimIds": ["rv-gylfaginning"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「グリームニルの歌」のワルキューレの名",
+      "anchor": "grimnismal"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品の姉妹の名前の多くは、『古エッダ』の「グリームニルの歌」36節に見えます。この節でオーディンは、戦士たちに酒を運ぶワルキューレとして13の名を挙げています。",
+      "claimIds": ["rv-grimnismal"]
+    },
+    {
+      "type": "quote",
+      "text": "フリストとミストは、わが望むままに角杯を運ぶ。スケッギョルドとスコグル、ヒルドとスルーズ、フレックとヘルフィヨトル、ゲルとゲイルロル、ランドグリーズとラーズグリーズとレギンレイヴは、戦士たちに麦酒を運ぶ。",
+      "sourceId": "poetic-edda",
+      "location": "「グリームニルの歌」36節",
+      "claimIds": ["rv-grimnismal"],
+      "translationNote": "Bellows の英訳をもとにした編集部訳"
+    },
+    {
+      "type": "paragraph",
+      "text": "この一覧には、作品のフリスト、スルーズ、フレック、ゲル、ゲイレルル（ゲイルロル）、ランドグリーズ、レギンレイヴの名が含まれています。Bellows はフリストの名を「Shaker（揺さぶる者）」と訳しており、作品の「震える者」という説明と近い意味です。",
+      "claimIds": ["rv-grimnismal", "rv-hrist-gloss", "rv-cmp-pairs"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「巫女の予言」のワルキューレの名",
+      "anchor": "voluspa"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古エッダ』の冒頭の詩「巫女の予言」にも、別のワルキューレの一覧があります。スクルド、スコグル、グズ、ヒルド、ゲンドゥル、ゲイルスコグルの6人で、作品のゲンドゥルの名はここに見えます。Bellows はこの一覧について、後世の挿入の可能性があり、「グリームニルの歌」とはまったく異なる一覧だと注記しています。",
+      "claimIds": ["rv-voluspa"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ブリュンヒルデ——オーディンに背いた戦乙女",
+      "anchor": "brynhildr"
+    },
+    {
+      "type": "paragraph",
+      "text": "長姉ブリュンヒルデの元ネタは、英雄シグルズの物語に登場する戦乙女ブリュンヒルドです。『古エッダ』の「ブリュンヒルドの冥府への旅」では、彼女はオーディンの意に背いて別の王に勝利を与えたため怒りを買い、恐れを知らぬ者にしか目覚めさせられない眠りにつかされたと語られます。詳しくは[ブリュンヒルドの解説記事](/articles/brynhildr/)を参照してください。",
+      "claimIds": ["rv-brynhildr"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "text": "神々の決議に異を唱える作品のブリュンヒルデは、オーディンに背いた原典の戦乙女と重ねて読むことができます。ただし作者の意図は確認できていません。",
+      "claimIds": ["rv-cmp-defy"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "原典と作品の違い",
+      "anchor": "comparison"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品の戦乙女の名は、エッダに見えるワルキューレの名から取られています。一方、原典のワルキューレが13人の姉妹とされたり、人間の武器に変身したりする記述はありません。13姉妹という構成と神器錬成は、作品独自の設定です。",
+      "claimIds": ["rv-cmp-pairs"]
+    },
+    {
+      "type": "paragraph",
+      "text": "また、作品が示す「盾を壊すもの」などの名前の意味は作品側の説明です。古ノルド語の名前の解釈には研究者によって幅があり、この記事では作品の説明として紹介しています。",
+      "claimIds": ["rv-cmp-meaning", "rv-hrist-gloss"]
+    },
+    {
+      "type": "paragraph",
+      "text": "人類と神々の最終戦争という作品の題材そのものは、北欧神話の終末「ラグナロク」から取られています。原典のラグナロクについては[ラグナロクとは？](/articles/ragnarok/)で解説しています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "作品の戦乙女13姉妹は、神器錬成で人類側の闘士の武器になる",
+        "フリスト・スルーズ・ランドグリーズ・ゲイレルル・レギンレイヴ・フレック・ゲルの名は『古エッダ』「グリームニルの歌」36節の一覧に見える",
+        "ゲンドゥルの名は「巫女の予言」の一覧に見える",
+        "長姉ブリュンヒルデの元ネタは、オーディンに背いた戦乙女ブリュンヒルド",
+        "13姉妹という構成や武器への変身は原典になく、作品独自の設定"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "rv-work",
+      "text": "戦乙女（ワルキューレ）13姉妹の長姉ブリュンヒルデは、神々の下した人類滅亡の審判に異を唱え、神VS人類最終闘争（ラグナロク）を提案する。末妹ゲルは彼女を「ヒルデ姉さま」と呼ぶ。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "公式サイト第3期：ブリュンヒルデ・ゲル"
+    },
+    {
+      "id": "rv-work-list",
+      "text": "公式サイトのキャラクター紹介によると、次女フリスト（「震える者」と「轟かす者」の名が同居）は佐々木小次郎の「備前長光三尺余寸」、三女スルーズ（名は「強き者」の意）は雷電為右衛門の「超筋外骨締廻」、四女ランドグリーズ（「盾を壊すもの」）は呂布奉先の「方天戟」、五女ゲイレルル（「槍を持ちて進む者」）はレオニダス王の「盾」、七女レギンレイヴ（「神々の残された者」）はアダムの「メリケンサック」、九女ゲンドゥル（「魔力を持つもの」）はニコラ・テスラの「-超人-自動機械β」、十女アルヴィト（「軍勢の守り手」）は始皇帝の「神羅鎧袖」となった。十一女フレック（「武器をガチャつかせる者」）は、ジャック・ザ・リッパーにより無理矢理「神器強制」させられた。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "公式サイト第1期：キャラクター（ランドグリーズ・レギンレイヴ・フリスト）／第2期：登場人物（フレック・スルーズ）／第3期：CHARACTER（ゲンドゥル・アルヴィト・ゲイレルル）"
+    },
+    {
+      "id": "rv-work-volundr",
+      "text": "作品では、戦乙女が自らの身を捧げて人類側の闘士の武器と化すことを「神器錬成（ヴェルンド）」と呼ぶ。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "公式サイト第1期：キャラクター（ランドグリーズほか）／第3期：フリスト（英語表記 Völundr）"
+    },
+    {
+      "id": "rv-work-missing",
+      "text": "六女・八女・十二女は、アニメ公式サイトのキャラクター紹介には掲載されていない。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "公式サイト第1期〜第3期のキャラクター一覧",
+      "note": "2026年12月5日時点。原作漫画での名前・設定はこの記事では扱わない。"
+    },
+    {
+      "id": "rv-grimnismal",
+      "text": "『古エッダ』の「グリームニルの歌」36節では、オーディンが、フリスト、ミスト、スケッギョルド、スコグル、ヒルド、スルーズ、フレック、ヘルフィヨトル、ゲル、ゲイルロル、ランドグリーズ、ラーズグリーズ、レギンレイヴの名を挙げ、彼女たちが戦士たちに酒を運ぶと語る。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「グリームニルの歌」36節（Bellows 英訳）",
+      "note": "Bellows 英訳の綴りは Hrist, Mist, Skeggjold, Skogul, Hild, Thruth, Hlok, Herfjotur, Gol, Geironul, Randgrith, Rathgrith, Reginleif。カタカナ表記は一般的な日本語表記と作品の表記に合わせた。"
+    },
+    {
+      "id": "rv-voluspa",
+      "text": "『古エッダ』「巫女の予言」31節（Bellows 英訳の番号）では、スクルド、スコグル、グズ、ヒルド、ゲンドゥル、ゲイルスコグルの名が挙がる。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「巫女の予言」31節（Bellows 英訳）",
+      "note": "Bellows はこの一覧について、後世の挿入の可能性があり、「グリームニルの歌」36節とはまったく異なる一覧である旨を注記している。"
+    },
+    {
+      "id": "rv-gylfaginning",
+      "text": "『散文エッダ』では、ワルキューレはオーディンがあらゆる戦いに送り出す者たちで、人の死の運命を定め、勝利を授けるとされる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 36章"
+    },
+    {
+      "id": "rv-hrist-gloss",
+      "text": "Bellows は「グリームニルの歌」の注で、Hrist（フリスト）の名を「Shaker（揺さぶる者）」と訳している。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「グリームニルの歌」注（36節の名前の注釈、Bellows 英訳）",
+      "note": "他の名前の意味の注釈は今回の確認で本文を通読できなかったため、作品側の説明（公式サイト）のみを示す。名前の解釈は研究者によって異なる。"
+    },
+    {
+      "id": "rv-brynhildr",
+      "text": "ブリュンヒルドは、オーディンの意に背いて別の王に勝利を与えたため怒りを買い、恐れを知らぬ者にしか目覚めさせられない眠りにつかされた戦乙女である。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「ブリュンヒルドの冥府への旅」8–9節"
+    },
+    {
+      "id": "rv-cmp-pairs",
+      "text": "作品の戦乙女の名は、「グリームニルの歌」36節の一覧（フリスト・スルーズ・ランドグリーズ・ゲイレルル・レギンレイヴ・フレック・ゲル）や「巫女の予言」の一覧（ゲンドゥル）など、エッダに見えるワルキューレの名から取られている。一方、原典のワルキューレが13人の姉妹とされたり、武器に変身したりする記述はなく、13姉妹という構成と神器錬成は作品の設定である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "名前の対応は原典の一覧との照合による。原典に「13姉妹」の記述がないことは、上記の一覧と『散文エッダ』の記述の範囲で確認した。"
+    },
+    {
+      "id": "rv-cmp-meaning",
+      "text": "作品が示す名前の意味（「盾を壊すもの」など）は、作品側の説明として紹介した。古ノルド語の名前の解釈には研究者によって幅がある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rv-cmp-defy",
+      "text": "神々の決議に異を唱える作品のブリュンヒルデは、オーディンに背いた原典の戦乙女と重ねて読める。作者の意図は確認できない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "figureIds": ["brynhildr", "odin"],
+  "mythologyIds": ["norse"],
+  "storyIds": [],
+  "workIds": ["record-of-ragnarok"],
+  "characterIds": ["record-of-ragnarok-brunhilde"],
+  "topicIds": [],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "record-of-ragnarok-official",
+    "poetic-edda",
+    "snorri-edda"
+  ],
+  "relatedArticleIds": ["brynhildr", "ragnarok", "odin"]
+}

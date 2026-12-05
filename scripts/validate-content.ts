@@ -19,6 +19,7 @@ const all = [
 ]
 const errors = all.filter((i) => i.level === "error")
 const warnings = all.filter((i) => i.level === "warning")
+const infos = all.filter((i) => i.level === "info")
 
 const published = data.articles.filter((a) => a.status === "published").length
 const drafts = data.articles.length - published
@@ -36,6 +37,11 @@ const print = (label: string, list: typeof all) => {
   console.log(`\n${label} (${list.length})`)
   for (const issue of list) console.log(`  ${issue.file}: ${issue.message}`)
 }
+if (process.argv.includes("--info")) print("ℹ 改善候補", infos)
+else if (infos.length > 0)
+  console.log(
+    `\nℹ 改善候補 ${infos.length}件（一覧は pnpm validate --info で表示）`
+  )
 print("⚠ 警告", warnings)
 print("✖ エラー", errors)
 

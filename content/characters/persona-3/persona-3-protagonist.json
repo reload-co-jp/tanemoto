@@ -36,24 +36,24 @@
       "text": "主人公の名前は自由に付けられ、劇場版では結城理。アルカナは愚者（ワイルド）で、ペルソナは付け替えが可能。",
       "classification": "creative",
       "sourceIds": ["work-persona-3"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p3-hero-work-orpheus",
       "text": "主人公の最初のペルソナはオルフェウスで、のちにタナトス、メサイア、オルフェウス・改などに変化する。",
       "classification": "creative",
       "sourceIds": ["work-persona-3"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p3-hero-work-seal",
       "text": "主人公は宇宙のアルカナ「ユニバース」を用いた「大いなる封印」で、自らの命を封印としてニュクスを封じた。",
       "classification": "creative",
       "sourceIds": ["work-persona-3"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p3-hero-myth-descent",

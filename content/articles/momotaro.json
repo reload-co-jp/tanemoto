@@ -1,0 +1,293 @@
+{
+  "id": "momotaro",
+  "slug": "momotaro",
+  "title": "桃太郎の由来・元ネタとは？昔話の成立と「桃から生まれる」理由、鬼の伝承を解説",
+  "shortTitle": "桃太郎の由来",
+  "eyecatchText": "桃太郎",
+  "description": "昔話「桃太郎」はいつ生まれ、どう変わってきたのか。最古の桃太郎本、桃を食べて若返る「回春型」と桃から生まれる「果生型」、古事記の桃の実、鬼の語源、芥川龍之介の「桃太郎」まで、研究資料と原典から解説します。",
+  "lead": "桃から生まれ、犬・猿・雉を連れて鬼ヶ島へ向かう桃太郎。誰もが知るこの話は、江戸時代の本では誕生のしかたさえ違っていました。昔話の成立と変化、桃と鬼の伝承、鬼の側から描き直した近代の作品までをたどります。",
+  "category": "myths",
+  "tags": ["桃太郎", "鬼", "昔話", "古事記", "芥川龍之介", "桃源暗鬼"],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "status": "published",
+  "featured": false,
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "桃太郎のあらすじ",
+      "anchor": "story"
+    },
+    {
+      "type": "paragraph",
+      "text": "現在よく知られる桃太郎の話は、明治時代の児童文学者・巖谷小波が再話した『日本昔噺』第1編（1894年）の形に近いものです。川を流れてきた桃から生まれた桃太郎が、おじいさんとおばあさんに育てられ、黍団子を持って鬼ヶ島へ鬼退治に出かけます。途中で団子を分け与えた犬・猿・雉を家来にし、鬼を降参させて宝物を持ち帰りました。",
+      "claimIds": ["mt-iwaya"]
+    },
+    {
+      "type": "paragraph",
+      "text": "人物としての桃太郎の基本情報は[桃太郎（人物ページ）](/figures/momotaro/)にまとめています。この記事では、この話がどのように成立し、変わってきたのかをたどります。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "桃太郎の由来——江戸の桃太郎本",
+      "anchor": "origin"
+    },
+    {
+      "type": "paragraph",
+      "text": "年代のわかる最古の桃太郎本は、享保8年（1723年）刊の『もゝ太郎』です。江戸時代の絵入りの本（赤本など）に描かれた桃太郎は、現在の話とは誕生のしかたが違っていました。",
+      "claimIds": ["mt-origin"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "回春型と果生型",
+      "anchor": "types"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**回春型**：川から流れてきた桃を食べたおじいさんとおばあさんが若返り、その夫婦から桃太郎が生まれる。江戸期の桃太郎本はほとんどがこの型",
+        "**果生型**：桃の実そのものから桃太郎が生まれる。遅くとも文化年間（1804〜1818年）には見られ、明治以降はこちらが主流になった"
+      ],
+      "claimIds": ["mt-origin"]
+    },
+    {
+      "type": "paragraph",
+      "text": "「桃から生まれた桃太郎」は、昔から変わらない設定だったわけではありません。江戸末期を過渡期として、明治以降に果生型が定着していきました。",
+      "claimIds": ["mt-origin"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "明治の教科書と「標準形」",
+      "anchor": "meiji"
+    },
+    {
+      "type": "paragraph",
+      "text": "明治時代には、巖谷小波の『日本昔噺』が刊行されたほか、1887年（明治20年）に桃太郎が小学校の教科書に採用され、全国に画一化された桃太郎が広まったとされます。",
+      "claimIds": ["mt-iwaya", "mt-meiji"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "なぜ「桃」なのか——『古事記』の桃の実",
+      "anchor": "peach"
+    },
+    {
+      "type": "paragraph",
+      "text": "日本の古典で桃が特別な力をもつものとして登場する早い例が、『古事記』の黄泉国の場面です。亡き妻イザナミを追って黄泉国へ行ったイザナギは、追っ手から逃げる途中、黄泉比良坂のふもとにあった桃の実を三つ投げつけ、追っ手を退けました。",
+      "claimIds": ["mt-kojiki-peach"]
+    },
+    {
+      "type": "quote",
+      "text": "汝、吾を助けしが如く、葦原中国にあらゆる現しき青人草の、苦しき瀬に落ちて患ひ惚む時に助くべし。",
+      "sourceId": "kojiki",
+      "location": "上巻（黄泉国）",
+      "claimIds": ["mt-kojiki-peach"],
+      "translationNote": "原文は漢文。一般的な訓読による"
+    },
+    {
+      "type": "paragraph",
+      "text": "イザナギはこう告げて、桃の実に「意富加牟豆美命（おおかむづみのみこと）」という名を与えます。黄泉国の場面は[『ペルソナ4』の元ネタ解説](/articles/persona-4-japanese-mythology/)や[イザナギとオルフェウス](/articles/izanagi-and-orpheus/)でも詳しく紹介しています。",
+      "claimIds": ["mt-kojiki-peach"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "桃太郎と古事記の桃",
+      "text": "黄泉の追っ手を退けた桃と、桃から生まれて鬼を退治する桃太郎は、しばしば結びつけて語られます。ただし、桃太郎の昔話が『古事記』の場面から生まれたことを示す資料はなく、両者の直接の影響関係は確認できません。",
+      "claimIds": ["mt-cmp-peach"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "桃太郎の鬼——「おに」とは何か",
+      "anchor": "oni"
+    },
+    {
+      "type": "paragraph",
+      "text": "桃太郎が退治する鬼について、「おに」という言葉の語源には諸説あります。「隠（おぬ）」が転じたもので、もとは姿の見えない、この世ならざるものを意味したという説が知られる一方、中国から伝わった疫病の神「瘟（おん）」の字音に由来するという説も論じられています。どちらかに確定しているわけではありません。",
+      "claimIds": ["mt-oni-name"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "鬼の側から見た桃太郎——芥川龍之介の「桃太郎」",
+      "anchor": "akutagawa"
+    },
+    {
+      "type": "paragraph",
+      "text": "昔話の桃太郎を鬼の側から描き直した近代の作品に、芥川龍之介の短編「桃太郎」（1924年）があります。芥川は冒頭で、桃太郎を孕んだ桃を、イザナギが黄泉比良坂で投げた「神代の桃の実」と同じ木になるものとして語りはじめます。",
+      "claimIds": ["mt-akutagawa-peach"]
+    },
+    {
+      "type": "paragraph",
+      "text": "芥川の桃太郎は、働くのがいやで鬼が島征伐を思い立ち、犬・猿・雉を黍団子の「半分」で家来にします。鬼が島は椰子がそびえ極楽鳥がさえずる楽土で、そこで平和に暮らしていた鬼たちを、桃太郎は一方的に襲います。降参した酋長に理由を問われても、まともに答えません。",
+      "claimIds": ["mt-akutagawa"]
+    },
+    {
+      "type": "paragraph",
+      "text": "物語は凱旋で終わりません。人質の鬼の子は雉を噛み殺して逃げ、生き残った鬼たちはたびたび海を渡って桃太郎を襲い、鬼が島では若い鬼たちが独立を計画しています。",
+      "claimIds": ["mt-akutagawa-revenge"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "桃太郎をモチーフにした作品",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "漫画『桃源暗鬼』は、桃太郎を題材に、現代を舞台として鬼の子孫と桃太郎の子孫の戦いを鬼の側から描く作品です。作品の設定と伝承の対応は[桃源暗鬼の元ネタ解説](/works/tougen-anki/)で整理しています。",
+      "claimIds": ["mt-tougen"]
+    },
+    {
+      "type": "paragraph",
+      "text": "昔話では一度きりで終わる鬼退治を、その後も続く対立として描く発想は、芥川の「桃太郎」の結末にも見られます。ただし、『桃源暗鬼』が芥川作品を参考にしたという作者の発言は確認できていません。",
+      "claimIds": ["mt-cmp-tougen", "mt-akutagawa-revenge"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "現在よく知られる桃太郎の話は、明治の巖谷小波『日本昔噺』（1894年）の形に近い",
+        "年代のわかる最古の桃太郎本は享保8年（1723年）の『もゝ太郎』",
+        "江戸期は桃を食べた老夫婦が若返る「回春型」が主流で、桃から生まれる「果生型」が主流になったのは明治以降",
+        "『古事記』ではイザナギが桃の実で黄泉の追っ手を退けるが、桃太郎との直接の影響関係は確認できない",
+        "芥川龍之介の「桃太郎」（1924年）は、鬼の側から桃太郎を描き直した"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "mt-iwaya",
+      "text": "巖谷小波の『日本昔噺』では、桃から生まれた桃太郎がおじいさんとおばあさんに育てられ、黍団子を持って鬼ヶ島へ鬼退治に出かける。途中で団子を分け与えた犬・猿・雉を家来にし、鬼を降参させて宝物を持ち帰る。",
+      "classification": "fact",
+      "sourceIds": ["iwaya-nihon-mukashibanashi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "巖谷小波『日本昔噺』第1編「桃太郎」",
+      "note": "巖谷小波『日本昔噺』第1編の本文は未照合。あらすじは、現在の標準的な桃太郎の筋として研究資料が要約するものと一致する。"
+    },
+    {
+      "id": "mt-origin",
+      "text": "年代のわかる最古の桃太郎本は享保8年（1723年）刊の『もゝ太郎』である。江戸の赤本の桃太郎は、桃を食べて若返った夫婦が子をなす「回春型」で、江戸期の桃太郎本はほとんどが回春型だった。桃から生まれる「果生型」は遅くとも文化年間（1804〜1818年）には見られ、明治以降は果生型が主流になった。",
+      "classification": "scholarship",
+      "sourceIds": [
+        "artwiki-mukashibanashi-momotaro",
+        "sano-kamigata-momotaro"
+      ],
+      "verificationStatus": "verified",
+      "sourceLocation": "ArtWiki「昔話桃太郎」：桃太郎作品一覧・誕生の型／佐野論文：Ⅰ「はじめに」",
+      "note": "2026年12月4日に確認した内容（作品ページ『桃源暗鬼』の調査時）。物語の原型（口承）が室町時代末期〜江戸時代初期に生まれたとする説明も広く見られるが、研究書の原本で確認していないため扱わない。"
+    },
+    {
+      "id": "mt-meiji",
+      "text": "桃太郎は1887年（明治20年）に小学校の教科書に採用され、全国に画一化された桃太郎が広まった。",
+      "classification": "scholarship",
+      "sourceIds": ["nagamine-momotaro-2022", "wikipedia-ja-momotaro"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "永峰論文：第3節「教科書桃太郎の拡散」（滑川道夫『桃太郎像の変容』1981年を引用）／Wikipedia「桃太郎」：「教科書」節",
+      "note": "学部ゼミ論文と Wikipedia で確認。両者が依拠する滑川道夫『桃太郎像の変容』（東京書籍、1981年）の原本は未確認。"
+    },
+    {
+      "id": "mt-kojiki-peach",
+      "text": "黄泉国から逃げる伊耶那岐命は、黄泉比良坂の坂本にあった桃の実三つを取って追っ手に投げつけ、追っ手はみな逃げ帰った。伊耶那岐命は桃の実に、自分を助けたように葦原中国の人々が苦しむときにも助けよと告げ、「意富加牟豆美命」の名を与えた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（黄泉国）",
+      "note": "原文「取在其坂本桃子三箇、待撃者、悉逃返也。尒伊耶那岐命告其桃子……賜名號意富加牟豆美命」（Wikisource 所収本文で照合）。"
+    },
+    {
+      "id": "mt-cmp-peach",
+      "text": "『古事記』で桃が黄泉の追っ手を退ける力をもつものとして語られることは、桃から生まれた子が鬼を退治する昔話と結びつけて語られることがある。ただし両者の直接の影響関係を示す資料はない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "桃太郎の成立と古事記の桃の場面を直接結ぶ研究資料は、タネトモでは確認していない。"
+    },
+    {
+      "id": "mt-akutagawa-peach",
+      "text": "芥川龍之介「桃太郎」は、桃太郎を孕んだ桃の木の実を、伊弉諾尊が黄泉比良坂で八つの雷を退けるために投げた「神代の桃の実」と同じ木になるものとして語りはじめる。",
+      "classification": "fact",
+      "sourceIds": ["akutagawa-momotaro"],
+      "verificationStatus": "verified",
+      "sourceLocation": "芥川龍之介「桃太郎」一（青空文庫）"
+    },
+    {
+      "id": "mt-akutagawa",
+      "text": "芥川の「桃太郎」では、桃太郎は働くのがいやで鬼が島征伐を思い立ち、犬・猿・雉を黍団子の「半分」で家来にする。鬼が島は椰子がそびえ極楽鳥がさえずる「天然の楽土」で、平和に暮らしていた鬼たちを桃太郎は襲い、降参した酋長にも征伐の理由をまともに答えない。",
+      "classification": "fact",
+      "sourceIds": ["akutagawa-momotaro"],
+      "verificationStatus": "verified",
+      "sourceLocation": "芥川龍之介「桃太郎」二〜四（青空文庫、底本：ちくま文庫『芥川龍之介全集5』）"
+    },
+    {
+      "id": "mt-akutagawa-revenge",
+      "text": "芥川の「桃太郎」では、凱旋後も桃太郎は幸福ではなく、人質の鬼の子は番人の雉を噛み殺して逃げ、生き残った鬼はたびたび海を渡って桃太郎の屋形に火をつけ、寝首をかこうとする。鬼が島では若い鬼たちが独立を計画している。",
+      "classification": "fact",
+      "sourceIds": ["akutagawa-momotaro"],
+      "verificationStatus": "verified",
+      "sourceLocation": "芥川龍之介「桃太郎」五（青空文庫）"
+    },
+    {
+      "id": "mt-oni-name",
+      "text": "「おに」の語源には諸説ある。「隠（おぬ）」が転じたもので、もとは姿の見えないもの、この世ならざるものを意味するという説は、平安時代の辞書『和名類聚抄』に見えるとされる。一方、山口建治は、8世紀ごろ中国から伝わった五瘟神信仰の「瘟」の字音が「おに」に変化したと論じている。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-oni", "yamaguchi-oni-2013"],
+      "verificationStatus": "disputed",
+      "sourceLocation": "Wikipedia「鬼」：「語源」節／山口論文：英文要旨",
+      "note": "「隠」説の典拠とされる『和名類聚抄』の本文は原本・翻刻で確認していない。山口論文の論旨は英文要旨で確認した。どちらの説も確定していない。"
+    },
+    {
+      "id": "mt-tougen",
+      "text": "『桃源暗鬼』は桃太郎を題材とし、現代を舞台に、鬼の子孫と桃太郎の子孫の戦いを鬼の側の視点で描く。",
+      "classification": "creative",
+      "sourceIds": ["work-tougen-anki", "tougen-anki-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アニメ公式サイト：INTRODUCTION・STORY"
+    },
+    {
+      "id": "mt-cmp-tougen",
+      "text": "昔話では一度きりで終わる鬼退治を、その後も続く対立として描く発想は、芥川の「桃太郎」の結末にも見られる。ただし『桃源暗鬼』が芥川作品を参考にしたという作者の発言は確認できない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "figureIds": ["momotaro", "izanagi"],
+  "mythologyIds": ["japanese-legends", "japanese"],
+  "storyIds": [],
+  "workIds": ["tougen-anki"],
+  "characterIds": ["tougen-anki-momotaro-kikan"],
+  "topicIds": ["monsters"],
+  "sourceIds": [
+    "iwaya-nihon-mukashibanashi",
+    "artwiki-mukashibanashi-momotaro",
+    "sano-kamigata-momotaro",
+    "nagamine-momotaro-2022",
+    "wikipedia-ja-momotaro",
+    "kojiki",
+    "akutagawa-momotaro",
+    "wikipedia-ja-oni",
+    "yamaguchi-oni-2013",
+    "work-tougen-anki",
+    "tougen-anki-official"
+  ],
+  "relatedArticleIds": [
+    "japanese-legends-overview",
+    "izanagi-and-orpheus",
+    "yamata-no-orochi"
+  ]
+}

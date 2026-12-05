@@ -108,6 +108,11 @@
       "claimIds": ["va-cmp-mika"]
     },
     {
+      "type": "paragraph",
+      "text": "『カレワラ』のもう一人の主要な人物で、悲劇の若者として知られるのが[クッレルヴォ](/articles/kullervo/)です。",
+      "claimIds": []
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "まとめ",

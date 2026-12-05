@@ -36,6 +36,17 @@
     "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「終末のワルキューレ」の記述でも確認している。"
   },
   {
+    "id": "record-of-ragnarok-official",
+    "title": "アニメ『終末のワルキューレ』公式サイト（第1期・第2期・第3期）",
+    "author": "終末のワルキューレ製作委員会",
+    "type": "web",
+    "reliability": "primary",
+    "publishedPeriod": "2026年12月5日閲覧",
+    "url": "https://ragnarok-official.com/",
+    "urlLabel": "アニメ『終末のワルキューレ』公式サイト",
+    "notes": "アニメの公式サイト。第1期（/1st/character/）・第2期（/2nd/character/）・第3期（/chara/）のキャラクター紹介で、戦乙女13姉妹の何番目の姉妹か、名前の意味、神器錬成で誰の武器になったかを確認した。"
+  },
+  {
     "id": "work-danmachi",
     "title": "ダンジョンに出会いを求めるのは間違っているだろうか",
     "author": "大森藤ノ（著）・ヤスダスズヒト（イラスト）",
@@ -334,6 +345,17 @@
     "publishedPeriod": "2016年",
     "publisher": "アトラス",
     "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「ペルソナ5」の記述でも確認している。"
+  },
+  {
+    "id": "persona-5-official",
+    "title": "『ペルソナ５ ザ・ロイヤル』公式サイト",
+    "author": "アトラス",
+    "type": "web",
+    "reliability": "primary",
+    "publishedPeriod": "2026年12月5日閲覧",
+    "url": "https://p-ch.jp/remaster/p5r/",
+    "urlLabel": "P5R 公式サイト",
+    "notes": "キャラクター紹介で、心の怪盗団の各メンバーの「初期ペルソナ」（アルセーヌ、キャプテン・キッド、ゾロ、カルメン、ゴエモン、ヨハンナ、ネクロノミコン、ミラディ、ロビンフッド）を確認した。"
   },
   {
     "id": "work-detective-conan",
@@ -1045,5 +1067,27 @@
     "url": "https://tougenanki-anime.com/",
     "urlLabel": "TVアニメ『桃源暗鬼』公式サイト",
     "notes": "作品の公式サイト。INTRODUCTION と STORY で作品の基本設定（桃太郎の血を引く者と鬼の血を引く者の争い、主人公・一ノ瀬四季が襲撃をきっかけに自分の鬼の血を知ること）を確認できる。"
+  },
+  {
+    "id": "lupin-iii-official",
+    "title": "ルパン三世 公式サイト「ルパン三世の世界」",
+    "author": "トムス・エンタテインメント",
+    "type": "web",
+    "reliability": "primary",
+    "publishedPeriod": "2026年12月5日閲覧",
+    "url": "https://lupin-3rd.net/lupin_world/",
+    "urlLabel": "ルパン三世 公式サイト",
+    "notes": "原作者モンキー・パンチの紹介で、1967年に『ルパン三世』の連載を開始し、1971年にテレビアニメ化されたことを確認した。"
+  },
+  {
+    "id": "wikipedia-en-lupin-the-third",
+    "title": "Lupin the Third（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月5日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Lupin_the_Third",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "連載誌・連載期間、海外での題名の変更、ルブラン作品のフランスでのパブリックドメイン化についての記述の確認に使用。いずれも原資料での確認は未実施。"
   }
 ]
