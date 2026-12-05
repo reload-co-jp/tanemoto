@@ -36,8 +36,8 @@
       "text": "奥村春（コードネーム：ノワール）は大企業オクムラフーズの社長令嬢。怪盗となった際の衣装はフランスの銃士のような服に羽根つき帽子。ペルソナはミラディ（ミレディ）→アスタルテ→ルーシー。",
       "classification": "creative",
       "sourceIds": ["work-persona-5"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ5」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ5」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p5-haru-myth",

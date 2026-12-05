@@ -53,8 +53,8 @@
       "text": "主人公（コードネーム：ジョーカー）は『心の怪盗団』のリーダー。ペルソナはアルセーヌ（付け替え可）からサタナエル、ラウールへと変わる。怪盗団は、歪んだ人の欲望が生み出した異世界『パレス』に潜入し、悪人を改心させる。",
       "classification": "creative",
       "sourceIds": ["work-persona-5"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ5」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ5」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p5-joker-myth-arrest",

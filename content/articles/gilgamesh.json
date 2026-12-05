@@ -1,29 +1,30 @@
 {
   "id": "gilgamesh",
   "slug": "gilgamesh",
-  "title": "ギルガメシュとは？『Fate』英雄王ギルガメッシュの元ネタ、エンキドゥとの友情と不死の探求を解説",
-  "shortTitle": "ギルガメシュの元ネタ",
+  "title": "ギルガメシュ叙事詩とは？エンキドゥとの友情と不死を求めた旅を粘土板から解説",
+  "shortTitle": "ギルガメシュ叙事詩とは",
   "eyecatchText": "ギルガメシュ",
-  "description": "『Fate/stay night』の英雄王ギルガメッシュの元ネタ、『ギルガメシュ叙事詩』のウルク王。粘土から生まれた友エンキドゥ、天の牡牛、友の死と若返りの草を奪った蛇まで、Thompson英訳の粘土板に沿って解説します。",
-  "lead": "『Fate』シリーズで「人類最古の英雄王」として君臨するギルガメッシュ。元となったのは、四千年以上前のウルクの王を主人公とする『ギルガメシュ叙事詩』です。宝具の名にもなった友エンキドゥとの物語を、粘土板の記述からたどります。",
+  "description": "古代メソポタミアの『ギルガメシュ叙事詩』を粘土板の順に解説。ウルク王ギルガメシュと友エンキドゥの出会い、フンババ退治、友の死、不死を求める旅、ウトナピシュティムが語る大洪水と眠りの試練まで。Fateのギルガメッシュとの関係も紹介します。",
+  "lead": "「三分の二は神、三分の一は人」とされるウルクの王ギルガメシュ。友エンキドゥを失った王は、死を免れる方法を求めて世界の果てまで旅をします。四千年前にさかのぼる伝承をもつ『ギルガメシュ叙事詩』の物語を、粘土板の順にたどります。",
   "category": "character-origins",
   "tags": [
     "ギルガメシュ",
-    "ギルガメッシュ",
-    "Fate/stay night",
-    "エンキドゥ",
     "ギルガメシュ叙事詩",
-    "メソポタミア神話"
+    "エンキドゥ",
+    "ウトナピシュティム",
+    "メソポタミア神話",
+    "ギルガメッシュ",
+    "Fate/stay night"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-05",
   "status": "published",
   "featured": false,
   "figureIds": ["gilgamesh", "enkidu", "ishtar", "humbaba", "utnapishtim"],
   "mythologyIds": ["mesopotamian"],
   "storyIds": ["creation-of-enkidu", "bull-of-heaven", "plant-of-youth"],
   "workIds": ["fate-stay-night"],
-  "characterIds": ["fate-stay-night-gilgamesh"],
+  "characterIds": ["fate-stay-night-gilgamesh", "fate-strange-fake-gilgamesh"],
   "topicIds": ["heroic-quest", "taboo"],
   "sourceIds": ["work-fate-stay-night", "gilgamesh-epic"],
   "relatedArticleIds": [
@@ -35,19 +36,13 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "『Fate/stay night』のギルガメッシュ",
-      "anchor": "character"
+      "text": "ギルガメシュとは",
+      "anchor": "about"
     },
     {
       "type": "paragraph",
-      "text": "『Fate/stay night』のギルガメッシュは、存在するはずのない8人目のサーヴァントです。「王」を自称し、この世のすべては自分のものだと言ってはばかりません。作中では、古代メソポタミアのギルガメシュ叙事詩などに「人類最古の英雄王」として収められているとされます。",
-      "claimIds": ["gl-work"]
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "三分の二は神",
-      "anchor": "king"
+      "text": "ギルガメシュは、メソポタミアの都市ウルク（英訳ではエレク）の王で、古代メソポタミアの『ギルガメシュ叙事詩』の主人公です。叙事詩では「三分の二は神、三分の一は人」と紹介され、高い城壁に囲まれたウルクを治めています。その名はウルクの歴代の支配者を記した粘土板にも見え、母は女神ニンスンとされます。",
+      "claimIds": ["gl-twothirds", "gl-historical"]
     },
     {
       "type": "quote",
@@ -59,67 +54,154 @@
     },
     {
       "type": "paragraph",
-      "text": "叙事詩の冒頭で、ギルガメシュは高い城壁に囲まれたウルク（英訳ではエレク）の王として紹介されます。しかしその横暴に苦しんだ民は神々に訴え、天神アヌは女神アルルに、ギルガメシュと張り合う者を造るよう命じました。",
-      "claimIds": ["gl-twothirds", "gl-aruru"]
+      "text": "この記事では叙事詩の物語の流れを、粘土板の順に追います。ギルガメシュの基本情報は人物ページ[ギルガメシュ](/figures/gilgamesh/)にまとめています。",
+      "claimIds": []
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "粘土から生まれた友エンキドゥ",
+      "text": "ギルガメシュ叙事詩の概要",
+      "anchor": "epic"
+    },
+    {
+      "type": "paragraph",
+      "text": "叙事詩はシュメール語の伝承に起源をもつとみられ、紀元前2000年頃のアッカド語の粘土板（古バビロニア版）、ヒッタイトの都ボアズキョイから出土した版などを経て伝えられました。現在の主な底本は、紀元前7世紀にアッシリアの都ニネヴェの王室図書館のために編まれた版で、12枚の粘土板からなります。編者の一人としてシン・レーキ・ウンニンニの名が伝わっています。",
+      "claimIds": ["gl-versions"]
+    },
+    {
+      "type": "paragraph",
+      "text": "近代になってこの叙事詩を最初に配列・翻訳したのは、イギリスのジョージ・スミスです。大英博物館の収蔵品から洪水を語る粘土板を見いだしたことが大きな反響を呼び、新聞社の出資でニネヴェの発掘が再開されました。スミスはその調査の途中、1876年に亡くなっています。",
+      "claimIds": ["gl-smith"]
+    },
+    {
+      "type": "note",
+      "classification": "scholarship",
+      "title": "粘土板は欠けている",
+      "text": "粘土板には破損している箇所が多く、複数の版の断片をつなぎ合わせて読まれています。この記事の粘土板番号は、ニネヴェの標準版にもとづく R. C. Thompson の英訳（1928年）に従っています。",
+      "claimIds": ["gl-versions"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "エンキドゥとの出会い",
       "anchor": "enkidu"
     },
     {
       "type": "paragraph",
-      "text": "アルルは手を洗って粘土をつまみ、荒野にエンキドゥを造りました。全身を毛におおわれたエンキドゥは獣とともに草を食み、水場で水を飲んで暮らしていました。狩人が連れてきた娼婦と六日七晩を過ごしたのち、エンキドゥは獣たちに去られ、彼女に導かれてウルクへ向かいます。",
-      "claimIds": ["gl-aruru", "gl-courtesan"]
+      "text": "物語は、ギルガメシュの横暴に苦しんだウルクの民が神々に訴えるところから始まります。天神アヌは女神アルルに、ギルガメシュと張り合う者を造るよう命じました。アルルは手を洗って粘土をつまみ、荒野に[エンキドゥ](/figures/enkidu/)を造ります。",
+      "claimIds": ["gl-aruru"]
     },
     {
       "type": "paragraph",
-      "text": "ウルクに着いたエンキドゥはギルガメシュと激しく戦い、やがて二人は互いの力を認め合って無二の友となりました。",
-      "claimIds": ["gl-friends"]
+      "text": "全身を毛におおわれたエンキドゥは獣とともに暮らしていましたが、狩人が連れてきた娼婦と六日七晩を過ごしたのち、獣たちに去られ、彼女に導かれてウルクへ向かいます。ウルクでギルガメシュと激しく戦った二人は、やがて互いの力を認め合って無二の友となりました。",
+      "claimIds": ["gl-courtesan", "gl-friends"]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "フンババ退治と天の牡牛",
-      "anchor": "bull"
+      "text": "フンババとの戦い",
+      "anchor": "humbaba"
     },
     {
       "type": "paragraph",
-      "text": "二人は神エンリルが番人に任じた怪物フンババの守る杉の森へ遠征し、太陽神シャマシュの送る風の助けを得て、フンババの首を切りました。",
+      "text": "二人は神エンリルが番人に任じた怪物[フンババ](/figures/humbaba/)の守る杉の森へ遠征し、太陽神シャマシュの送る風の助けを得て、フンババの首を切りました。",
       "claimIds": ["gl-humbaba"]
     },
     {
       "type": "paragraph",
-      "text": "凱旋したギルガメシュの美しさに目をとめた女神イシュタルは、黄金の戦車を与えようと求婚します。しかしギルガメシュは、イシュタルに愛された者たち——羊飼い、鳥、獅子、馬——がみな不幸な末路をたどったことを挙げて拒みました。怒ったイシュタルは父アヌに天の牡牛を造らせますが、ギルガメシュとエンキドゥはこれを殺し、その心臓を太陽神に捧げます。",
+      "text": "凱旋したギルガメシュに女神イシュタルが求婚しますが、ギルガメシュは彼女に愛された者たちの不幸な末路を挙げて拒みます。怒ったイシュタルは父アヌに天の牡牛を造らせますが、二人はこれを殺し、その心臓を太陽神に捧げました。",
       "claimIds": ["gl-ishtar", "gl-bull"]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "友の死",
+      "text": "エンキドゥの死",
       "anchor": "death"
     },
     {
       "type": "paragraph",
-      "text": "天の牡牛を殺した罪で、神々はエンキドゥが死なねばならないと定めました。病に倒れたエンキドゥが息を引き取ると、ギルガメシュは友の顔を花嫁のようにヴェールでおおい、雌獅子のように吠えて嘆きました。",
+      "text": "天の牡牛を殺した罪で、神々はエンキドゥが死なねばならないと定めました。病に倒れたエンキドゥが息を引き取ると、ギルガメシュは友の顔を花嫁のようにヴェールでおおい、子を奪われた雌獅子のように吠えて嘆きました。",
+      "claimIds": ["gl-enkidu-death"]
+    },
+    {
+      "type": "paragraph",
+      "text": "この友の死が、叙事詩の後半の転換点になります。ギルガメシュは自分もいつか同じように死ぬことを恐れ、死を免れる方法を求めて旅に出ます。",
       "claimIds": ["gl-enkidu-death"]
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "不死の探求と蛇",
-      "anchor": "immortality"
+      "text": "不死を求める旅",
+      "anchor": "journey"
     },
     {
       "type": "paragraph",
-      "text": "友の死に死の恐怖を知ったギルガメシュは、大洪水を生き延びて神々から永遠の命を得たウトナピシュティムを訪ねます。帰り際に教えられたのは、海の底に生える若返りの草でした。ギルガメシュは足に重い石を結んで潜り、草を手に入れます。",
-      "claimIds": ["gl-plant"]
+      "text": "ギルガメシュは太陽の昇り沈みを見張るマーシュの山にたどり着き、門を守る蠍人間に出会います。その先の暗闇の道を抜けたギルガメシュは、海辺で酒造りの女シドゥリに会いました。",
+      "claimIds": ["gl-scorpion"]
+    },
+    {
+      "type": "quote",
+      "text": "神々は人を造りしとき、死を人に割り当て、命はおのが手にとどめたり。ギルガメシュよ、腹を満たし、日夜楽しめ。",
+      "sourceId": "gilgamesh-epic",
+      "location": "第10粘土板 第3欄（古バビロニア版）",
+      "claimIds": ["gl-siduri"],
+      "translationNote": "Thompson の英訳をもとにした編集部訳（抄訳）"
     },
     {
       "type": "paragraph",
-      "text": "ところが帰り道、泉で水浴びをしているあいだに、草の香りをかぎつけた蛇がこれを奪い去ってしまいます。ギルガメシュは座り込み、涙を流しました。",
-      "claimIds": ["gl-serpent"]
+      "text": "シドゥリは、探している命は見つからないのだから、日々を楽しみ、手を取る子をいつくしみ、妻を喜ばせよと説きます。ただしこの助言は古バビロニア版で伝わる部分で、ニネヴェの標準版では欠けています。ギルガメシュはそれでも納得せず、舟人ウルシャナビの舟で「死の水」を渡り、大洪水を生き延びた[ウトナピシュティム](/figures/utnapishtim/)のもとへ向かいました。",
+      "claimIds": ["gl-siduri", "gl-urshanabi"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ウトナピシュティムとの対話",
+      "anchor": "utnapishtim"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ウトナピシュティムが語る大洪水",
+      "anchor": "flood"
+    },
+    {
+      "type": "paragraph",
+      "text": "ウトナピシュティムはシュルッパクの人で、神々が洪水を起こすと決めたとき、神エアが葦の小屋に語りかける形で計画を知らせてくれたと語ります。彼は舟を造って生き延び、舟はニシルの山にとどまりました。七日目に鳩、燕、烏を順に放ち、烏が戻らなかったことで水が引いたことを知ります。",
+      "claimIds": ["gl-flood"]
+    },
+    {
+      "type": "paragraph",
+      "text": "洪水ののち、神エンリルはウトナピシュティムとその妻を神々のようにし、遠く「河口」に住まわせました。彼が不死を得たのは、二度とは起こらない神々の決定によるものだったのです。",
+      "claimIds": ["gl-immortal"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "旧約聖書のノアの物語との類似",
+      "text": "舟で洪水を生き延び、鳥を放って水が引いたことを確かめる筋は、旧約聖書のノアの方舟の物語とよく似ています。洪水の粘土板の発見が19世紀に大きな反響を呼んだのはこのためでした。",
+      "claimIds": ["gl-flood", "gl-smith"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "眠りの試練",
+      "anchor": "sleep"
+    },
+    {
+      "type": "paragraph",
+      "text": "ウトナピシュティムは、神々を集めて命を与えてもらいたいなら、まず六日七晩眠らずにいてみよと求めます。ところがギルガメシュはすぐに眠り込んでしまいました。ウトナピシュティムの妻は毎日パンを焼いて枕元に置き、眠った日数を壁に記します。目を覚ましたギルガメシュは、自分が眠っていたことを否定できませんでした。",
+      "claimIds": ["gl-sleep"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "若返りの草と蛇",
+      "anchor": "plant"
+    },
+    {
+      "type": "paragraph",
+      "text": "帰り際、ウトナピシュティムは海の底に生える若返りの草のありかを教えます。ギルガメシュは足に重い石を結んで潜り、草を手に入れました。ところが帰り道、泉で水浴びをしているあいだに、草の香りをかぎつけた蛇がこれを奪い去ってしまいます。ギルガメシュは座り込み、涙を流しました。",
+      "claimIds": ["gl-plant", "gl-serpent"]
     },
     {
       "type": "note",
@@ -131,12 +213,38 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "作品との共通点",
-      "anchor": "comparison"
+      "text": "ギルガメシュが得たもの",
+      "anchor": "ending"
     },
     {
       "type": "paragraph",
-      "text": "作品のギルガメッシュが好んで使う「天の鎖（エルキドゥ）」は、神を律する鎖とされ、相手の神性が高いほど拘束力が高まります。叙事詩のエンキドゥは、神々に逆らって天の牡牛を倒し、そのために死を定められた友でした。宝具の名に友の名が冠されていることは、二人の物語を知るとより印象深く感じられます。",
+      "text": "ウルクに帰り着いたギルガメシュは、舟人ウルシャナビに「城壁に登って、煉瓦や基礎を見よ」と語ります。叙事詩の冒頭も、ギルガメシュがウルクの城壁を築いたことを語っていました。物語は城壁に始まり、城壁に戻ってくる構成になっています。",
+      "claimIds": ["gl-walls"]
+    },
+    {
+      "type": "paragraph",
+      "text": "不死を得られなかった王が最後に自分の築いた城壁を示す結末は、人は死を免れないが、残した仕事は残る、という意味に読まれることがあります。",
+      "claimIds": ["gl-cmp-gained"]
+    },
+    {
+      "type": "paragraph",
+      "text": "なお、ニネヴェの版の最後の第12粘土板では、エアとネルガルが地に穴を開け、エンキドゥの霊が風のように現れて、ギルガメシュに冥界のありさまを語ります。第11粘土板までの筋とはつながりにくい内容です。",
+      "claimIds": ["gl-tablet12"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "現代作品におけるギルガメシュ",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "『Fate/stay night』のギルガメッシュは、存在するはずのない8人目のサーヴァントです。「王」を自称し、この世のすべては自分のものだと言ってはばかりません。作中では、古代メソポタミアのギルガメシュ叙事詩などに「人類最古の英雄王」として収められているとされます。キャラクターの設定と元ネタは[Fate/stay nightのギルガメッシュ](/characters/fate-stay-night-gilgamesh/)で整理しています。",
+      "claimIds": ["gl-work"]
+    },
+    {
+      "type": "paragraph",
+      "text": "作品のギルガメッシュが使う「天の鎖（エルキドゥ）」は、神を律する鎖とされ、相手の神性が高いほど拘束力が高まります。叙事詩のエンキドゥは、神々に逆らって天の牡牛を倒し、そのために死を定められた友でした。宝具の名に友の名が冠されていることは、二人の物語を知るとより印象深く感じられます。",
       "claimIds": ["gl-work-chain", "gl-bull", "gl-cmp-chain"]
     },
     {
@@ -154,10 +262,11 @@
       "type": "list",
       "ordered": false,
       "items": [
-        "ギルガメシュはウルクの王で、三分の二が神、三分の一が人間",
+        "ギルガメシュはウルクの王で、叙事詩では三分の二が神、三分の一が人間とされる",
+        "現在の主な底本は、紀元前7世紀にニネヴェの王室図書館のために編まれた12枚の粘土板の版",
         "エンキドゥは女神アルルが粘土から造った友で、天の牡牛を殺した罪で死を定められた",
-        "ギルガメシュは若返りの草を手に入れたが、蛇に奪われた",
-        "宝具「天の鎖」の名は、この友エンキドゥに由来する"
+        "友の死を機に不死を求めたギルガメシュは、ウトナピシュティムから洪水の物語を聞くが、眠りの試練に敗れ、若返りの草も蛇に奪われた",
+        "物語はウルクの城壁に始まり、城壁に戻って終わる"
       ],
       "claimIds": []
     }
@@ -168,24 +277,24 @@
       "text": "ギルガメッシュは存在するはずのない8人目のサーヴァントで、「王」を自称し、この世の全ては自分の所有物だと言う。古代メソポタミアのギルガメシュ叙事詩など多くの神話で人類最古の英雄王として収められているとされる。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "gl-work-chain",
       "text": "対神兵装「天の鎖（エルキドゥ）」は神を律する鎖で、相手の神性が高いほど拘束力が高まる。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "gl-work-ea",
       "text": "乖離剣・エアによる一撃「天地乖離す開闢の星（エヌマ・エリシュ）」は空間を切断する。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "gl-twothirds",
@@ -281,6 +390,106 @@
       "sourceIds": [],
       "verificationStatus": "verified",
       "note": "作者の意図は確認できないため、筆者の読みとして示す。"
+    },
+    {
+      "id": "gl-versions",
+      "text": "叙事詩はシュメール語の伝承に起源をもつとみられ、紀元前2000年頃のアッカド語（古バビロニア）の粘土板、ボアズキョイ（ヒッタイトの都）出土の版などを経て、紀元前7世紀にニネヴェの王室図書館のために編まれた版が現在の主な底本となっている。この版は12枚の粘土板からなり、編者の一人にシン・レーキ・ウンニンニの名が伝わる。",
+      "classification": "scholarship",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "R. C. Thompson『The Epic of Gilgamish』（1928年）序文",
+      "note": "年代は1928年時点の Thompson の整理。標準バビロニア版の成立年代など細部はその後の研究で議論が続いている。"
+    },
+    {
+      "id": "gl-smith",
+      "text": "叙事詩を最初に配列・翻訳したのはジョージ・スミスで、大英博物館の収蔵品から洪水の粘土板を見いだしたことがきっかけとなり、デイリー・テレグラフ紙の出資でクユンジク（ニネヴェ）の発掘が再開された。スミスはその調査中の1876年に没した。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "R. C. Thompson『The Epic of Gilgamish』（1928年）序文"
+    },
+    {
+      "id": "gl-historical",
+      "text": "ギルガメシュの名はエレク（ウルク）の歴代の支配者を記した粘土板に見え、母は女神ニンスンとされる。",
+      "classification": "scholarship",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "R. C. Thompson『The Epic of Gilgamish』（1928年）序文",
+      "note": "実在の王がモデルとされるが、叙事詩の内容がそのまま史実を伝えるわけではない。"
+    },
+    {
+      "id": "gl-scorpion",
+      "text": "ギルガメシュは太陽の昇り沈みを見張るマーシュの山に着き、門を守る蠍人間に出会った。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第9粘土板 第2欄"
+    },
+    {
+      "id": "gl-siduri",
+      "text": "酒造りの女シドゥリはギルガメシュに、神々は人間を造ったとき死を人間に割り当て、命は自分たちの手にとどめたと語り、腹を満たし、日夜楽しみ、手を取る子をいつくしみ、妻を喜ばせよと説いた。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第10粘土板 第3欄（Thompson が挿入した古バビロニア版・ベルリン粘土板の本文）",
+      "note": "この助言の部分は古バビロニア版で伝わり、ニネヴェの標準版では欠けている。Thompson は古バビロニア版を第10粘土板の位置に挿入して訳している。"
+    },
+    {
+      "id": "gl-urshanabi",
+      "text": "ギルガメシュはウトナピシュティムの舟人ウルシャナビの舟で「死の水」を渡った。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第10粘土板"
+    },
+    {
+      "id": "gl-flood",
+      "text": "ウトナピシュティムはシュルッパクの人で、神エアは葦の小屋に語りかける形で洪水の計画を彼に知らせた。舟はニシルの山にとどまり、七日目に彼は鳩、燕、烏を順に放った。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第11粘土板"
+    },
+    {
+      "id": "gl-immortal",
+      "text": "洪水ののち、エンリルはウトナピシュティムとその妻を神々のようにし、遠く「河口」に住まわせた。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第11粘土板"
+    },
+    {
+      "id": "gl-sleep",
+      "text": "ウトナピシュティムはギルガメシュに六日七晩眠らずにいるよう求めたが、ギルガメシュはすぐに眠り込んだ。ウトナピシュティムの妻は毎日パンを焼いて枕元に置き、眠った日数を壁に記した。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第11粘土板",
+      "note": "Thompson はこの場面を、永遠の命を求める「強い男」が眠気にさえ勝てないことへの皮肉と注釈している（解釈には幅がある）。"
+    },
+    {
+      "id": "gl-walls",
+      "text": "ギルガメシュはウルクに帰り着くと、舟人ウルシャナビに城壁に登って煉瓦や基礎を見よと語った。叙事詩の冒頭（第1粘土板）も、ギルガメシュがウルクの城壁を築いたことを語っている。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第11粘土板末尾、第1粘土板 第1欄"
+    },
+    {
+      "id": "gl-tablet12",
+      "text": "第12粘土板では、エアとネルガルが地に穴を開け、エンキドゥの霊が風のように現れて、ギルガメシュに冥界のありさまを語る。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第12粘土板"
+    },
+    {
+      "id": "gl-cmp-gained",
+      "text": "不死を得られなかったギルガメシュが最後に自ら築いた城壁を示す結末は、人は死を免れないが、残した仕事は残るという意味に読まれることがある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作品全体の解釈であり、叙事詩自体がそう明言しているわけではない。"
     }
   ]
 }

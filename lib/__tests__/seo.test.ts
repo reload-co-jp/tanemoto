@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest"
-import { buildMetadata, licenseUrl, metaDescription } from "../seo"
+import {
+  buildMetadata,
+  figurePageTitle,
+  licenseUrl,
+  metaDescription,
+} from "../seo"
 
 describe("metaDescription", () => {
   it("上限以内ならそのまま返す", () => {
@@ -77,5 +82,21 @@ describe("buildMetadata", () => {
         height: 630,
       },
     ])
+  })
+})
+
+describe("figurePageTitle", () => {
+  it("解説記事がなければ「〇〇とは」", () => {
+    expect(figurePageTitle("ヘルメス", "ギリシャ神話", false)).toBe(
+      "ヘルメス（ギリシャ神話）とは"
+    )
+  })
+  it("解説記事があればプロフィールと登場作品のページにする", () => {
+    expect(figurePageTitle("メデューサ", "ギリシャ神話", true)).toBe(
+      "メデューサ（ギリシャ神話）のプロフィール・登場作品"
+    )
+  })
+  it("神話体系が不明なら「神話」とする", () => {
+    expect(figurePageTitle("X", undefined, false)).toBe("X（神話）とは")
   })
 })

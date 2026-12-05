@@ -36,16 +36,16 @@
       "text": "主人公は八十神高校に転入してきた高校2年生。名前は自由に付けられ、アニメ版では鳴上悠。アルカナを問わず様々なペルソナを付け替えられるワイルドのペルソナ使い。",
       "classification": "creative",
       "sourceIds": ["work-persona-4"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。ゲーム本編・公式資料での照合は未了。"
     },
     {
       "id": "p4-hero-work-izanagi",
       "text": "主人公が最初に覚醒したペルソナはイザナギで、最終決戦の地・黄泉比良坂でイザナギを伊邪那岐大神へと転生させ、伊耶那美大神を撃破した。",
       "classification": "creative",
       "sourceIds": ["work-persona-4"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。ゲーム本編・公式資料での照合は未了。"
     },
     {
       "id": "p4-hero-myth-izanagi",
@@ -69,10 +69,88 @@
       "classification": "editorial",
       "sourceIds": [],
       "verificationStatus": "verified"
+    },
+    {
+      "id": "p4-hero-myth-birth",
+      "text": "伊耶那岐命と伊耶那美命は天の沼矛で淤能碁呂島を作り、そこに降りて国土と多くの神々を生んだ。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（国生み・神生み）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "p4-hero-myth-misogi",
+      "text": "黄泉国から戻った伊耶那岐命が禊をしたとき、左の目から天照大御神、右の目から月読命、鼻から建速須佐之男命が生まれた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "p4-hero-cmp-name",
+      "text": "アニメ版の名「鳴上悠」の由来について、公式に説明された資料は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "名前の由来を推測で書かないための注記。"
     }
   ],
   "sourceIds": ["work-persona-4", "kojiki"],
-  "articleIds": [],
-  "seoTitle": "ペルソナ4の主人公（鳴上悠）の元ネタは？ペルソナ「イザナギ」と日本神話",
-  "seoDescription": "『ペルソナ4』の主人公（アニメ版の名は鳴上悠）が最初に目覚めるペルソナ「イザナギ」の元ネタは、『古事記』で国を生み、黄泉国から逃げ帰った男神イザナギ。原典の黄泉比良坂の場面と作品の設定を分けて解説します。"
+  "articleIds": ["persona-4-japanese-mythology", "izanagi-and-orpheus"],
+  "seoTitle": "ペルソナ4の主人公・鳴上悠とは？ペルソナ「イザナギ」の元ネタと日本神話との関係",
+  "seoDescription": "『ペルソナ4』の主人公（アニメ版の名は鳴上悠）は「ワイルド」の力をもつ転校生。最初に目覚めるペルソナ「イザナギ」の元ネタは『古事記』の国生みの男神です。黄泉比良坂の決戦、仲間のアマテラス・スサノオとの系譜上の関係まで、原典と作品の設定を分けて解説します。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「ペルソナ4 主人公」とはどんなキャラクターか",
+      "anchor": "profile"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ペルソナ4』の主人公は、八十神高校に転入してきた高校2年生です。ゲームではプレイヤーが名前を付け、アニメ版では鳴上悠という名前が設定されています。複数のペルソナを付け替えられる「ワイルド」の力をもち、仲間とともにテレビの中の世界で起きる事件に挑みます。",
+      "claimIds": ["p4-hero-work"]
+    },
+    {
+      "type": "paragraph",
+      "text": "「鳴上悠」という名前の由来について、公式に説明した資料は確認できていません。このページでは名前の意味を推測で扱わず、ペルソナ「イザナギ」の元ネタを中心に解説します。",
+      "claimIds": ["p4-hero-cmp-name"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ペルソナ「イザナギ」の元ネタ",
+      "anchor": "izanagi"
+    },
+    {
+      "type": "paragraph",
+      "text": "イザナギは『古事記』で、妻イザナミとともに淤能碁呂島に降り、国土と多くの神々を生んだ男神です。イザナミが火の神を生んで亡くなると、イザナギは黄泉国まで妻を追っていきますが、変わり果てた姿を見て逃げ帰り、黄泉比良坂を千引の石でふさいで決別しました。",
+      "claimIds": [
+        "p4-hero-myth-birth",
+        "p4-hero-myth-izanagi",
+        "p4-hero-myth-yomi"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "作品では主人公が最初に覚醒するペルソナがイザナギで、最後には伊邪那岐大神へと転生し、黄泉比良坂で黒幕の伊耶那美大神と対峙します。黄泉比良坂の場面を原典と並べて読む解説は[『ペルソナ4』の元ネタ・日本神話](/articles/persona-4-japanese-mythology/)にまとめています。",
+      "claimIds": ["p4-hero-work-izanagi"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "仲間のペルソナとの関係",
+      "anchor": "mihashira"
+    },
+    {
+      "type": "paragraph",
+      "text": "黄泉国から戻ったイザナギが禊をしたとき、天照大御神、月読命、建速須佐之男命が生まれました。作品で天城雪子のペルソナはアマテラスへ、[花村陽介](/characters/persona-4-yosuke-hanamura/)のペルソナはスサノオへと変化するため、神話の系譜の上では主人公のペルソナが仲間のペルソナの「父」にあたります。これは系譜上の対応を示したもので、制作側の意図を示す資料は確認できていません。",
+      "claimIds": ["p4-hero-myth-misogi", "p4-hero-cmp"]
+    },
+    {
+      "type": "paragraph",
+      "text": "イザナギの黄泉国訪問は、ギリシア神話のオルフェウスの冥界下りとよく比べられます。両者の違いは[イザナギとオルフェウス](/articles/izanagi-and-orpheus/)で解説しています。",
+      "claimIds": ["p4-hero-myth-yomi"]
+    }
+  ]
 }

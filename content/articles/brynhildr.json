@@ -119,6 +119,11 @@
       "claimIds": ["brynhildr-defy", "brynhildr-work", "brynhildr-cmp"]
     },
     {
+      "type": "paragraph",
+      "text": "『終末のワルキューレ』の戦乙女13姉妹の名前が、エッダのどのワルキューレの一覧に由来するのかは[終末のワルキューレの元ネタ｜戦乙女13姉妹](/articles/record-of-ragnarok-valkyries/)で整理しています。",
+      "claimIds": []
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "まとめ",

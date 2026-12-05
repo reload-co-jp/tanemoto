@@ -40,8 +40,14 @@ export type ContentData = {
   home: Home
 }
 
+/**
+ * 検証結果の区分。
+ * - error: 公開前に修正が必要（pnpm validate が失敗する）
+ * - warning: 内容を確認する必要がある
+ * - info: 改善候補（孤立ページなど。ビルドには影響しない）
+ */
 export type ValidationIssue = {
-  level: "error" | "warning"
+  level: "error" | "warning" | "info"
   file: string
   message: string
 }
@@ -88,6 +94,8 @@ export const validateContent = (
     issues.push({ level: "error", file: file ?? "(unknown)", message })
   const warn = (file: string | undefined, message: string) =>
     issues.push({ level: "warning", file: file ?? "(unknown)", message })
+  const info = (file: string | undefined, message: string) =>
+    issues.push({ level: "info", file: file ?? "(unknown)", message })
 
   // --- ID 重複チェック -------------------------------------------------------
   const indexOf = <T extends { id: string; __file?: string }>(
@@ -318,6 +326,9 @@ export const validateContent = (
     })
   }
 
+  /** 本文中の内部リンクの被リンク元（リンク先パス → リンク元パス） */
+  const inboundLinks = new Map<string, Set<string>>()
+
   /** 内部リンクの検証（リンク切れ・下書きへのリンク・同じページへの過剰なリンク） */
   const checkLinks = (
     f: string | undefined,
@@ -328,6 +339,12 @@ export const validateContent = (
     const report = published ? error : warn
     const counts = new Map<string, number>()
     for (const link of links) {
+      const target = link.href.split("#")[0]
+      if (selfPath && target !== selfPath) {
+        const from = inboundLinks.get(target) ?? new Set<string>()
+        from.add(selfPath)
+        inboundLinks.set(target, from)
+      }
       const problem = checkInternalLink(link.href, routes)
       const label = `${link.at}: リンク「${link.text}」(${link.href})`
       if (problem?.kind === "not-found")
@@ -700,6 +717,63 @@ export const validateContent = (
   for (const source of data.sources) {
     if (!usedSources.has(source.id))
       warn(source.__file, `出典「${source.id}」はどこからも参照されていません`)
+  }
+
+  // --- 検索結果に出る title・description の重複 -----------------------------
+  // 同じ title / description のページが複数あると、検索結果で区別がつかず
+  // 同じ検索語句で競合しやすい。自動生成の title は対象外（明示指定のみ）。
+  const seoTexts: {
+    kind: string
+    file?: string
+    title?: string
+    description?: string
+  }[] = [
+    ...data.articles
+      .filter((a) => a.status === "published")
+      .map((a) => ({
+        kind: "title",
+        file: a.__file,
+        title: a.title,
+        description: a.description,
+      })),
+    ...data.works.map((w) => ({
+      kind: "seoTitle",
+      file: w.__file,
+      title: w.seoTitle,
+      description: w.seoDescription,
+    })),
+    ...data.characters.map((c) => ({
+      kind: "seoTitle",
+      file: c.__file,
+      title: c.seoTitle,
+      description: c.seoDescription,
+    })),
+  ]
+  for (const field of ["title", "description"] as const) {
+    const seen = new Map<string, string | undefined>()
+    for (const item of seoTexts) {
+      const value = item[field]?.trim()
+      if (!value) continue
+      if (seen.has(value))
+        warn(
+          item.file,
+          `${field} が ${seen.get(value)} と重複しています: ${value}`
+        )
+      else seen.set(value, item.file)
+    }
+  }
+
+  // --- 孤立した記事（改善候補） ----------------------------------------------
+  // 本文中の内部リンクで一度も参照されていない公開記事は、関連付け（figureIds など）で
+  // 一覧には出るものの、読者が本文からたどれない。改善候補として info で知らせる。
+  for (const article of data.articles) {
+    if (article.status !== "published") continue
+    const path = `/articles/${article.slug}/`
+    if (!inboundLinks.has(path))
+      info(
+        article.__file,
+        "ほかのページの本文から内部リンクされていません（孤立記事の可能性）"
+      )
   }
 
   // --- トップページ設定 --------------------------------------------------------

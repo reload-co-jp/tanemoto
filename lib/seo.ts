@@ -90,6 +90,20 @@ export const metaDescription = (text: string, max = 120) => {
   return cut >= max / 2 ? head.slice(0, cut + 1) : `${head.slice(0, max - 1)}…`
 }
 
+/**
+ * 人物・怪物ページの title。
+ * 同じ人物を主題にした解説記事がある場合、人物ページはプロフィールと登場作品の
+ * 一覧を担い、「〇〇とは」の検索意図は記事に任せる（同じ検索語句での競合を避ける）。
+ */
+export const figurePageTitle = (
+  name: string,
+  mythologyName: string | undefined,
+  hasMainArticle: boolean
+) => {
+  const label = `${name}（${mythologyName ?? "神話"}）`
+  return hasMainArticle ? `${label}のプロフィール・登場作品` : `${label}とは`
+}
+
 // --- 構造化データ（JSON-LD） ---------------------------------------------------
 
 const organizationId = `${absoluteUrl("/")}#organization`

@@ -1,10 +1,10 @@
 {
   "id": "persona-4-japanese-mythology",
   "slug": "persona-4-japanese-mythology",
-  "title": "『ペルソナ4』の元ネタ｜イザナギ・イザナミと黄泉比良坂、仲間たちのペルソナと日本神話",
+  "title": "『ペルソナ4』の元ネタ・モチーフ｜主人公のイザナギと黒幕イザナミ、黄泉比良坂と仲間のペルソナを日本神話から解説",
   "shortTitle": "『ペルソナ4』の元ネタ",
   "eyecatchText": "ペルソナ4",
-  "description": "『ペルソナ4』の主人公のペルソナ・イザナギと、黒幕イザナミ、最終決戦の地・黄泉比良坂。陽介のスサノオ、雪子のアマテラス、直斗のヤマトタケルまで、物語の核にある日本神話を『古事記』の記述から解説します。",
+  "description": "『ペルソナ4』の主人公のペルソナ・イザナギと黒幕イザナミ、最終決戦の地・黄泉比良坂。イザナギの禊から生まれたアマテラスとスサノオ、直斗のヤマトタケルまで、作品のモチーフになった日本神話を『古事記』の記述から解説します。",
   "lead": "『ペルソナ4』は、主人公が最初に呼び出すペルソナがイザナギで、最後に対峙する黒幕がイザナミ、決戦の地が黄泉比良坂という、日本神話の夫婦神の物語を骨格にした作品です。原典のイザナギとイザナミはどのような神で、黄泉比良坂では何が起きたのでしょうか。",
   "category": "character-origins",
   "tags": [
@@ -16,7 +16,7 @@
     "日本神話"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-05",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -71,7 +71,7 @@
     },
     {
       "type": "paragraph",
-      "text": "『ペルソナ4』の主人公が最初に覚醒したペルソナはイザナギです。そして一連の事件の「すべての元凶」は、ガソリンスタンドの店員の姿で正体を隠していたイザナミでした。最終決戦の地・黄泉比良坂で、イザナミは真の姿「伊耶那美大神」を現し、主人公はイザナギを伊邪那岐大神へと転生させてこれを倒します。",
+      "text": "『ペルソナ4』の[主人公（鳴上悠）](/characters/persona-4-protagonist/)が最初に覚醒したペルソナはイザナギです。そして一連の事件の「すべての元凶」は、ガソリンスタンドの店員の姿で正体を隠していたイザナミでした。最終決戦の地・黄泉比良坂で、イザナミは真の姿「伊耶那美大神」を現し、主人公はイザナギを伊邪那岐大神へと転生させてこれを倒します。",
       "claimIds": ["p4a-work-final"]
     },
     {
@@ -118,6 +118,29 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "イザナギの禊と三貴子——主人公と仲間たちをつなぐ系譜",
+      "anchor": "mihashira"
+    },
+    {
+      "type": "paragraph",
+      "text": "黄泉国から逃げ帰ったイザナギは、筑紫の日向の橘の小門の阿波岐原で禊をします。このとき左の目を洗って生まれたのが天照大御神、右の目を洗って生まれたのが月読命、鼻を洗って生まれたのが建速須佐之男命でした。イザナギはこの三柱を得たことを大いに喜び、それぞれに高天原、夜の食国、海原を治めるよう命じます。",
+      "claimIds": ["p4a-myth-mihashira"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "ペルソナの関係を神話の系譜で読むと",
+      "text": "原典では、アマテラスとスサノオはイザナギの禊から生まれた子にあたります。『ペルソナ4』で主人公のペルソナがイザナギ、雪子と陽介のペルソナがアマテラスとスサノオへ変化することは、神話の上では「父」と「子」の関係に重なります。ただし、制作側がこの系譜を意図して配置したことを示す資料は確認できていません。",
+      "claimIds": [
+        "p4a-myth-mihashira",
+        "p4a-work-yosuke",
+        "p4a-work-yukiko",
+        "p4a-cmp-lineage"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "仲間たちのペルソナ",
       "anchor": "party"
     },
@@ -155,6 +178,11 @@
       "claimIds": ["p4a-work-naoto", "p4a-myth-yamatotakeru", "p4a-cmp-naoto"]
     },
     {
+      "type": "paragraph",
+      "text": "シリーズ前作『ペルソナ3』のギリシア神話のモチーフは[『ペルソナ3』の元ネタ解説](/articles/persona-3-greek-mythology/)で紹介しています。",
+      "claimIds": []
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "まとめ",
@@ -167,7 +195,9 @@
         "主人公のペルソナ・イザナギと黒幕イザナミは、国を生んだ夫婦神に由来する",
         "原典の黄泉比良坂は、イザナギとイザナミが千引の石をはさんで決別した場所",
         "作品はこの坂を最終決戦の舞台に置き換えている",
-        "陽介のタケハヤスサノオは『古事記』の神名「建速須佐之男命」に由来する"
+        "アマテラスとスサノオは、原典ではイザナギの禊から生まれた子にあたる",
+        "陽介のタケハヤスサノオは『古事記』の神名「建速須佐之男命」に由来する",
+        "主人公（鳴上悠）とペルソナ「イザナギ」は[主人公のキャラクターページ](/characters/persona-4-protagonist/)で詳しく解説している"
       ],
       "claimIds": []
     }
@@ -178,32 +208,32 @@
       "text": "主人公が最初に覚醒したペルソナはイザナギ。事件の元凶イザナミはガソリンスタンドの店員の姿で正体を隠していた。最後の決戦の地・黄泉比良坂で伊耶那美大神が真の姿を現し、主人公はイザナギを伊邪那岐大神へ転生させて撃破した。",
       "classification": "creative",
       "sourceIds": ["work-persona-4"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p4a-work-yosuke",
       "text": "花村陽介のペルソナはジライヤ → スサノオ → タケハヤスサノオと変化する。",
       "classification": "creative",
       "sourceIds": ["work-persona-4"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p4a-work-yukiko",
       "text": "天城雪子のペルソナはコノハナサクヤ → アマテラス → スメオオミカミと変化する。",
       "classification": "creative",
       "sourceIds": ["work-persona-4"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p4a-work-naoto",
       "text": "白鐘直斗のペルソナはスクナヒコナ → ヤマトタケル → ヤマトスメラミコトと変化する。直斗は男性として振る舞っていた女性である。",
       "classification": "creative",
       "sourceIds": ["work-persona-4"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ4」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p4a-myth-death",
@@ -283,6 +313,22 @@
       "sourceIds": [],
       "verificationStatus": "verified",
       "note": "作品の意図は確認できないため、共通点の指摘にとどめる。"
+    },
+    {
+      "id": "p4a-myth-mihashira",
+      "text": "伊耶那岐命は竺紫の日向の橘の小門の阿波岐原で禊をし、左の目を洗って天照大御神、右の目を洗って月読命、鼻を洗って建速須佐之男命が生まれた。伊耶那岐命は三柱の貴き子を得たと喜び、それぞれ高天原・夜の食国・海原を治めるよう命じた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊〜三貴子の分治）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "p4a-cmp-lineage",
+      "text": "主人公のイザナギと、雪子・陽介のアマテラス・スサノオは、原典では父と子の関係にあたる。制作側の意図を示す資料は未確認。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "系譜上の対応を指摘するもので、作品が意図したと断定するものではない。"
     }
   ]
 }

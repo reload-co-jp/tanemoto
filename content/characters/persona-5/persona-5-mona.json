@@ -49,8 +49,8 @@
       "text": "モルガナ（コードネーム：モナ）は異世界のパレスで主人公と竜司が偶然助け出した謎の黒猫だが、本人は猫であることを否定している。自分の本来の姿や記憶について強い興味と不安を抱く。怪盗としての手解きをする。ペルソナはゾロ→メリクリウス→ディエゴ。",
       "classification": "creative",
       "sourceIds": ["work-persona-5"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「ペルソナ5」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ5」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "p5-mona-myth",
